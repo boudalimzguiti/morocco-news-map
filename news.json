@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T11:30:00.000Z",
+  "last_updated": "2026-12-03T11:45:00.000Z",
   "articles": [
     {
       "id": "taounate-flood-preparedness-committee",
@@ -120,6 +120,30 @@
       "date": "2026-12-02",
       "source_name": "Filaha Magazine",
       "url": "https://filaha.ma/13304/"
+    },
+    {
+      "id": "oujda-lille-twinning-21-years",
+      "title": "Oujda and Lille Mark 21 Years of Twinning with Sustainable Development Projects",
+      "summary": "Hibapress reports that Oujda is hosting a three-day programme marking 21 years of twinning with Lille, beginning with a steering-committee meeting at Oujda Commune headquarters. The programme includes cooperation on energy transition and climate governance, visits to local innovation institutions, and cultural and sporting exchanges.",
+      "category": "Society",
+      "city": "Oujda Commune headquarters, Oujda",
+      "lat": 34.68362,
+      "lng": -1.91506,
+      "date": "2026-12-02",
+      "source_name": "Hibapress",
+      "url": "https://en.hibapress.com/130443.html"
+    },
+    {
+      "id": "rabat-matecc-cybersecurity-conference",
+      "title": "Rabat Hosts MaTeCC Conference on Cybersecurity and Personal Data Protection",
+      "summary": "Darb24 reports that the fourth MaTeCC conference is taking place at the National Agency for Land Conservation, Cadastre and Cartography headquarters in Rabat on 2 and 3 December. The programme addresses cybersecurity, personal-data protection, AI-related identity impersonation and digital trust.",
+      "category": "Tech",
+      "city": "ANCFCC headquarters, Hay Riad, Rabat",
+      "lat": 33.9627,
+      "lng": -6.86102,
+      "date": "2026-12-03",
+      "source_name": "Darb24",
+      "url": "https://darb24.com/%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D8%B3%D9%8A%D8%A8%D8%B1%D8%A7%D9%86%D9%8A-%D9%88%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%B9%D8%B7%D9%8A%D8%A7%D8%AA-%D9%88-%D8%A7%D9%86%D8%AA/"
     }
   ]
 }
