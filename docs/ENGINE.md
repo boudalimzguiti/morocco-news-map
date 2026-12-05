@@ -14,7 +14,7 @@ The registry records the evidence page and verification method for each endpoint
 
 ## Coverage semantics — important
 The report distinguishes **regional feed polling** from **municipality-level search**:
-- A successful RSS poll records one source × region × language check.
+- A successful regional feed poll records one source × region × language check. A national or multi-region feed is recorded once with its declared region scope.
 - It does not claim that every municipality in that region was searched.
 - `locality_hits` lists only municipality names explicitly matched in recent feed titles/summaries. These are observed story mentions, not completed municipality searches.
 - `municipality_searches_completed` remains zero until a dedicated locality-specific search adapter is implemented and logged.
