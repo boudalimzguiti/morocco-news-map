@@ -1,0 +1,5 @@
+{
+  "schema_version": 1,
+  "policy": "Only add source URLs after confirming they are public, accessible, relevant to Morocco, and permitted for automated retrieval. An empty registry is intentional; the engine must not invent feeds.",
+  "sources": []
+}

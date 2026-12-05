@@ -1,0 +1,27 @@
+name: Morocco News Engine (dry run)
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 8 * * *'
+permissions:
+  contents: read
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -v
+      - name: Run dry-run discovery
+        run: python -m engine.collector --dry-run
+      - name: Upload dry-run report
+        uses: actions/upload-artifact@v4
+        with:
+          name: morocco-news-dry-run-${{ github.run_id }}
+          path: reports/*.json
+          if-no-files-found: error
+          retention-days: 14
