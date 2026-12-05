@@ -41,9 +41,16 @@ class EngineTests(unittest.TestCase):
         now=dt.datetime(2026,12,5,tzinfo=dt.timezone.utc)
         self.assertTrue(is_within_live_window('2026-12-03T00:00:00Z',now))
         self.assertFalse(is_within_live_window('2026-12-01T00:00:00Z',now))
-    def test_coverage_requires_explicit_attempt_and_failure_reason(self):
-        self.assertEqual(validate_coverage([{'source_id':'s','region_id':'r','locality':'X','method':'rss','language':'fr','success':True}]),[])
-        self.assertTrue(validate_coverage([{'source_id':'s','region_id':'r','locality':'X','method':'rss','language':'es','success':False}]))
+    def test_coverage_requires_explicit_region_feed_scope(self):
+        row={'source_id':'s','coverage_level':'region_feed_poll','region_id':'r','method':'rss_feed','language':'fr','success':True,'locality_search_completed':False,'locality_hits':['Rabat']}
+        self.assertEqual(validate_coverage([row]),[])
+        self.assertTrue(validate_coverage([{'source_id':'s','region_id':'r','method':'rss_feed','language':'fr','success':True}]))
+    def test_regional_feed_cannot_claim_municipality_search(self):
+        row={'source_id':'s','coverage_level':'region_feed_poll','region_id':'r','method':'rss_feed','language':'fr','success':True,'locality_search_completed':True}
+        self.assertTrue(any('cannot claim municipality' in e for e in validate_coverage([row])))
+    def test_failed_poll_needs_error(self):
+        row={'source_id':'s','coverage_level':'region_feed_poll','region_id':'r','method':'rss_feed','language':'es','success':False,'locality_search_completed':False}
+        self.assertTrue(validate_coverage([row]))
     def test_live_stories_must_exist_in_archive_fixture(self):
         live={'articles':[{'id':'live-1'}]}
         monthly={'archive/2026/12.json':{'articles':[{'id':'live-1'}]}}
