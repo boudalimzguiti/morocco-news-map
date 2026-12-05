@@ -1,7 +1,8 @@
 import json, sys, unittest
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
-from engine.collector import match_localities, parse_date
+from engine.collector import match_localities, parse_date, entry_link
+import xml.etree.ElementTree as ET
 from engine.validate import validate_live, validate_archive, validate_coverage, validate_live_archive_coverage, is_within_live_window, ARTICLE_FIELDS
 import datetime as dt
 ROOT=Path(__file__).resolve().parents[1]
@@ -16,6 +17,9 @@ class EngineTests(unittest.TestCase):
     def test_date_parsing(self):
         self.assertIsNotNone(parse_date('2026-12-01T10:00:00Z'))
         self.assertIsNone(parse_date('not a date'))
+    def test_atom_link_extraction(self):
+        node=ET.fromstring('<entry xmlns="http://www.w3.org/2005/Atom"><link href="https://example.org/story" /></entry>')
+        self.assertEqual(entry_link(node),'https://example.org/story')
     def test_live_schema_fixture(self):
         a={k:'x' for k in ARTICLE_FIELDS}; a.update(lat=33.5,lng=-7.6,date='2026-12-01',category='Society',url='https://example.org/story')
         self.assertEqual(validate_live({'last_updated':'2026-12-01T00:00:00Z','articles':[a]}),[])

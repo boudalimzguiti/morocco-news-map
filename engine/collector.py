@@ -36,7 +36,7 @@ def text_of(node, names):
     return ""
 
 def entry_link(node):
-    for link in node.findall("link"):
+    for link in node.findall("link") + node.findall("{*}link"):
         href = link.attrib.get("href")
         if href: return href
         if link.text and link.text.strip(): return link.text.strip()
@@ -77,8 +77,11 @@ def run(dry_run=True, now=None):
     seen = set()
     for source in registry["sources"]:
         required = {"id", "name", "url", "language", "region_ids"}
-        if not required.issubset(source) or source["language"] not in LANGUAGES:
-            coverage.append({"source_id":source.get("id","unknown"),"method":"rss","language":source.get("language"),"success":False,"error":"Invalid source configuration"})
+        known_region_ids = {r["id"] for r in regions["regions"]}
+        if (not required.issubset(source) or source["language"] not in LANGUAGES
+                or not isinstance(source["region_ids"], list) or not source["region_ids"]
+                or not set(source["region_ids"]).issubset(known_region_ids)):
+            coverage.append({"source_id":source.get("id","unknown"),"method":"rss","language":source.get("language"),"success":False,"error":"Invalid source configuration or unknown/empty region_ids"})
             continue
         try:
             entries = fetch_feed(source)
@@ -89,7 +92,7 @@ def run(dry_run=True, now=None):
             for item in entries:
                 published = parse_date(item["date_raw"])
                 if not published or published > now + dt.timedelta(hours=12) or published < now - dt.timedelta(hours=48): continue
-                evidence = match_localities(item["title"] + " " + item["summary"], regions)
+                evidence = match_localities(item["title"] + " " + item["summary"], {"regions": selected_regions})
                 if not evidence: continue
                 canonical = item["url"].split("#",1)[0].rstrip("/")
                 key = hashlib.sha256(canonical.encode()).hexdigest()
