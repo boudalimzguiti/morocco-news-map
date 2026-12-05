@@ -1,5 +1,7 @@
 name: Morocco News Engine (dry run)
 on:
+  pull_request:
+    branches: [main]
   workflow_dispatch:
   schedule:
     - cron: '0 8 * * *'
@@ -18,10 +20,12 @@ jobs:
         run: python -m unittest discover -s tests -v
       - name: Run dry-run discovery
         run: python -m engine.collector --dry-run
+      - name: Run read-only live/archive validation
+        run: python -m engine.validate
       - name: Upload dry-run report
         uses: actions/upload-artifact@v4
         with:
-          name: morocco-news-dry-run-${{ github.run_id }}
+          name: morocco-news-map-dry-run-${{ github.run_id }}
           path: reports/*.json
           if-no-files-found: error
           retention-days: 14
