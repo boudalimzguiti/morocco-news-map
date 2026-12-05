@@ -1,4 +1,4 @@
-"""Read-only validation for the live map and archive JSON contracts."""
+"""Read-only validation for live map, archive JSON and discovery coverage contracts."""
 from __future__ import annotations
 import argparse, datetime as dt, json, re
 from pathlib import Path
@@ -40,10 +40,16 @@ def validate_coverage(rows):
     errors=[]
     if not isinstance(rows,list): return ["Coverage must be an array"]
     for i,row in enumerate(rows):
-        for field in ("source_id","region_id","locality","method","language","success"):
+        if not isinstance(row,dict): errors.append(f"coverage[{i}]: row must be an object"); continue
+        for field in ("source_id","coverage_level","method","language","success","locality_search_completed"):
             if field not in row: errors.append(f"coverage[{i}]: missing {field}")
         if row.get("language") not in {"ar","fr","en","es"}: errors.append(f"coverage[{i}]: unsupported language")
+        if row.get("coverage_level") != "region_feed_poll": errors.append(f"coverage[{i}]: unsupported coverage_level")
+        if row.get("method") == "rss_feed" and row.get("locality_search_completed") is not False:
+            errors.append(f"coverage[{i}]: regional RSS polling cannot claim municipality-level search")
         if row.get("success") is False and not row.get("error"): errors.append(f"coverage[{i}]: failed search needs an error")
+        if row.get("success") is True and not row.get("region_id"): errors.append(f"coverage[{i}]: successful regional poll needs region_id")
+        if row.get("locality_hits") is not None and not isinstance(row.get("locality_hits"),list): errors.append(f"coverage[{i}]: locality_hits must be an array")
     return errors
 
 def validate_live_archive_coverage(live, monthly):
