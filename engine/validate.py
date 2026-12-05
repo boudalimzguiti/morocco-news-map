@@ -44,11 +44,12 @@ def validate_coverage(rows):
         for field in ("source_id","coverage_level","method","language","success","locality_search_completed"):
             if field not in row: errors.append(f"coverage[{i}]: missing {field}")
         if row.get("language") not in {"ar","fr","en","es"}: errors.append(f"coverage[{i}]: unsupported language")
-        if row.get("coverage_level") != "region_feed_poll": errors.append(f"coverage[{i}]: unsupported coverage_level")
+        if row.get("coverage_level") not in {"national_feed_poll","multi_region_feed_poll","regional_feed_poll"}: errors.append(f"coverage[{i}]: unsupported coverage_level")
         if row.get("method") == "rss_feed" and row.get("locality_search_completed") is not False:
             errors.append(f"coverage[{i}]: regional RSS polling cannot claim municipality-level search")
         if row.get("success") is False and not row.get("error"): errors.append(f"coverage[{i}]: failed search needs an error")
-        if row.get("success") is True and not row.get("region_id"): errors.append(f"coverage[{i}]: successful regional poll needs region_id")
+        if row.get("success") is True and row.get("coverage_level") == "regional_feed_poll" and not row.get("region_id"): errors.append(f"coverage[{i}]: successful regional poll needs region_id")
+        if row.get("success") is True and row.get("coverage_level") in {"national_feed_poll","multi_region_feed_poll"} and not row.get("scope_region_ids"): errors.append(f"coverage[{i}]: broad feed poll needs scope_region_ids")
         if row.get("locality_hits") is not None and not isinstance(row.get("locality_hits"),list): errors.append(f"coverage[{i}]: locality_hits must be an array")
     return errors
 
