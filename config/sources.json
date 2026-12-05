@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "policy": "RSS endpoints below are discovery candidates backed by a publisher RSS directory or an independent feed listing. Each scheduled run tests HTTP access and XML parsing. A successful feed poll is regional-source coverage only, never proof that every municipality was searched. Do not infer coordinates or publish candidates automatically.",
+  "sources": [
+    {
+      "id": "hespress-ar",
+      "name": "Hespress",
+      "url": "https://www.hespress.com/feed",
+      "language": "ar",
+      "region_ids": [
+        "tanger-tetouan-al_hoceima",
+        "oriental",
+        "fes-meknes",
+        "rabat-sale-kenitra",
+        "beni-mellal-khenifra",
+        "casablanca-settat",
+        "marrakech-safi",
+        "draa-tafilalet",
+        "souss-massa",
+        "guelmim-oued-noun",
+        "laayoune-sakia-el-hamra",
+        "dakhla-oued-ed-dahab"
+      ],
+      "verification": {
+        "type": "independent_feed_listing",
+        "evidence_url": "https://feeder.co/discover/c5fc4a75ca/hespress-com",
+        "verified_on": "2026-12-05",
+        "note": "Feed URL and Arabic language are listed; runtime reachability must still be checked by the collector."
+      },
+      "scope": "national"
+    },
+    {
+      "id": "hespress-en",
+      "name": "Hespress English",
+      "url": "https://en.hespress.com/feed",
+      "language": "en",
+      "region_ids": [
+        "tanger-tetouan-al_hoceima",
+        "oriental",
+        "fes-meknes",
+        "rabat-sale-kenitra",
+        "beni-mellal-khenifra",
+        "casablanca-settat",
+        "marrakech-safi",
+        "draa-tafilalet",
+        "souss-massa",
+        "guelmim-oued-noun",
+        "laayoune-sakia-el-hamra",
+        "dakhla-oued-ed-dahab"
+      ],
+      "verification": {
+        "type": "independent_feed_listing",
+        "evidence_url": "https://feeder.co/discover/e88056a449/en-hespress-com",
+        "verified_on": "2026-12-05",
+        "note": "Feed URL and English language are listed; runtime reachability must still be checked by the collector."
+      },
+      "scope": "national"
+    },
+    {
+      "id": "lematin-regions-fr",
+      "name": "Le Matin — Régions",
+      "url": "https://lematin.ma/rssFeed/2",
+      "language": "fr",
+      "region_ids": [
+        "tanger-tetouan-al_hoceima",
+        "oriental",
+        "fes-meknes",
+        "rabat-sale-kenitra",
+        "beni-mellal-khenifra",
+        "casablanca-settat",
+        "marrakech-safi",
+        "draa-tafilalet",
+        "souss-massa",
+        "guelmim-oued-noun",
+        "laayoune-sakia-el-hamra",
+        "dakhla-oued-ed-dahab"
+      ],
+      "verification": {
+        "type": "publisher_rss_directory",
+        "evidence_url": "https://lematin.ma/index.php/rss/",
+        "verified_on": "2026-12-05",
+        "note": "Publisher lists this endpoint as its Régions RSS feed; runtime reachability must still be checked by the collector."
+      },
+      "scope": "multi_region"
+    },
+    {
+      "id": "kech24-ar",
+      "name": "Kech24",
+      "url": "https://kech24.com/feed",
+      "language": "ar",
+      "region_ids": [
+        "marrakech-safi"
+      ],
+      "verification": {
+        "type": "independent_feed_listing",
+        "evidence_url": "https://feeder.co/discover/0f98b950bc/kech24-com",
+        "verified_on": "2026-12-05",
+        "note": "Feed URL is listed for a Marrakech-based Moroccan news outlet; runtime reachability must still be checked by the collector."
+      },
+      "scope": "regional"
+    },
+    {
+      "id": "babsabta-north-ar",
+      "name": "Baba Sabta — Northern News",
+      "url": "https://babsabta.ma/northern-news/feed/gn",
+      "language": "ar",
+      "region_ids": [
+        "tanger-tetouan-al_hoceima"
+      ],
+      "verification": {
+        "type": "publisher_rss_directory",
+        "evidence_url": "https://babsabta.ma/feeds/",
+        "verified_on": "2026-12-05",
+        "note": "Publisher lists this endpoint under Northern News; runtime reachability must still be checked by the collector."
+      },
+      "scope": "regional"
+    }
+  ]
+}
