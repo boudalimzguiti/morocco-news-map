@@ -2,7 +2,6 @@
 from __future__ import annotations
 import argparse, datetime as dt, hashlib, json, re, unicodedata, urllib.error, urllib.request, xml.etree.ElementTree as ET
 from pathlib import Path
-
 ROOT = Path(__file__).resolve().parents[1]
 LANGUAGES = ("ar", "fr", "en", "es")
 
@@ -52,8 +51,8 @@ def match_localities(text: str, regions: dict):
                 found.append({"region_id": region["id"], "region": region["name"], "locality": locality["name"]})
     return found
 
-def fetch_feed(source, timeout=15):
-    request = urllib.request.Request(source["url"], headers={"User-Agent":"MoroccoNewsMapResearch/0.1 (+public RSS reader)"})
+def fetch_feed(source, timeout=20):
+    request = urllib.request.Request(source["url"], headers={"User-Agent":"MoroccoNewsMapResearch/0.2 (+public RSS reader)"})
     with urllib.request.urlopen(request, timeout=timeout) as response:
         if response.status != 200: raise RuntimeError(f"HTTP {response.status}")
         payload = response.read(3_000_001)
@@ -75,20 +74,20 @@ def run(dry_run=True, now=None):
     registry = load_json(ROOT / "config/sources.json")
     candidates, coverage = [], []
     seen = set()
+    known_region_ids = {r["id"] for r in regions["regions"]}
     for source in registry["sources"]:
         required = {"id", "name", "url", "language", "region_ids"}
-        known_region_ids = {r["id"] for r in regions["regions"]}
+        region_ids = source.get("region_ids", []) if isinstance(source, dict) else []
         if (not required.issubset(source) or source["language"] not in LANGUAGES
-                or not isinstance(source["region_ids"], list) or not source["region_ids"]
-                or not set(source["region_ids"]).issubset(known_region_ids)):
-            coverage.append({"source_id":source.get("id","unknown"),"method":"rss","language":source.get("language"),"success":False,"error":"Invalid source configuration or unknown/empty region_ids"})
+                or not isinstance(region_ids, list) or not region_ids
+                or not set(region_ids).issubset(known_region_ids)):
+            coverage.append({"source_id":source.get("id","unknown"),"coverage_level":"region_feed_poll","method":"rss_feed","language":source.get("language"),"success":False,"locality_search_completed":False,"error":"Invalid source configuration or unknown/empty region_ids","checked_at":now.isoformat()})
             continue
+        selected_regions = [r for r in regions["regions"] if r["id"] in region_ids]
         try:
             entries = fetch_feed(source)
-            selected_regions = [r for r in regions["regions"] if r["id"] in source["region_ids"]]
-            for region in selected_regions:
-                for locality in region["localities"]:
-                    coverage.append({"source_id":source["id"],"source_name":source["name"],"region_id":region["id"],"locality":locality["name"],"method":"rss","language":source["language"],"success":True,"entries_seen":len(entries),"candidate_count":0,"checked_at":now.isoformat()})
+            region_hits = {r["id"]:set() for r in selected_regions}
+            region_candidate_counts = {r["id"]:0 for r in selected_regions}
             for item in entries:
                 published = parse_date(item["date_raw"])
                 if not published or published > now + dt.timedelta(hours=12) or published < now - dt.timedelta(hours=48): continue
@@ -100,15 +99,14 @@ def run(dry_run=True, now=None):
                 seen.add(key)
                 candidates.append({"candidate_id":key[:20],"title_original":item["title"],"summary_original":item["summary"],"url":canonical,"published_at":published.isoformat(),"source_id":source["id"],"source_name":source["name"],"language":source["language"],"location_matches":evidence,"location_evidence":"Matched locality alias in feed title/summary; coordinates not inferred","status":"needs_review","rejection_reasons":[]})
                 for match in evidence:
-                    for row in coverage:
-                        if row.get("source_id")==source["id"] and row.get("region_id")==match["region_id"] and row.get("locality")==match["locality"]:
-                            row["candidate_count"] += 1
-        except (urllib.error.URLError, TimeoutError, ET.ParseError, RuntimeError, OSError) as exc:
-            selected_regions = [r for r in regions["regions"] if r["id"] in source.get("region_ids", [])]
+                    region_hits[match["region_id"]].add(match["locality"])
+                    region_candidate_counts[match["region_id"]] += 1
             for region in selected_regions:
-                for locality in region["localities"]:
-                    coverage.append({"source_id":source.get("id","unknown"),"source_name":source.get("name"),"region_id":region["id"],"locality":locality["name"],"method":"rss","language":source.get("language"),"success":False,"candidate_count":0,"error":str(exc)[:300],"checked_at":now.isoformat()})
-    report = {"generated_at":now.isoformat(),"dry_run":dry_run,"sources_configured":len(registry["sources"]),"candidates_found":len(candidates),"coverage":coverage,"locality_coverage_note":"Only source/locality searches actually performed can count as coverage. A feed fetch is not proof that every locality was searched."}
+                coverage.append({"source_id":source["id"],"source_name":source["name"],"coverage_level":"region_feed_poll","region_id":region["id"],"region":region["name"],"method":"rss_feed","language":source["language"],"success":True,"entries_seen":len(entries),"candidate_count":region_candidate_counts[region["id"]],"locality_hits":sorted(region_hits[region["id"]]),"locality_search_completed":False,"checked_at":now.isoformat()})
+        except (urllib.error.URLError, TimeoutError, ET.ParseError, RuntimeError, OSError) as exc:
+            for region in selected_regions:
+                coverage.append({"source_id":source["id"],"source_name":source["name"],"coverage_level":"region_feed_poll","region_id":region["id"],"region":region["name"],"method":"rss_feed","language":source["language"],"success":False,"locality_search_completed":False,"error":str(exc)[:300],"checked_at":now.isoformat()})
+    report = {"generated_at":now.isoformat(),"dry_run":dry_run,"sources_configured":len(registry["sources"]),"candidates_found":len(candidates),"region_feed_polls":len(coverage),"successful_region_feed_polls":sum(1 for row in coverage if row.get("success")),"municipality_searches_completed":0,"coverage":coverage,"coverage_note":"A successful regional RSS feed poll is not a municipality-level search. locality_hits records only municipalities explicitly named in matched feed entries; it does not claim those municipalities were independently searched."}
     outdir = ROOT / "reports"
     outdir.mkdir(exist_ok=True)
     stamp = now.strftime("%Y%m%dT%H%M%SZ")
