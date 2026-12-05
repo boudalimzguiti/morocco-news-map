@@ -26,7 +26,8 @@
         "evidence_url": "https://feeder.co/discover/c5fc4a75ca/hespress-com",
         "verified_on": "2026-12-05",
         "note": "Feed URL and Arabic language are listed; runtime reachability must still be checked by the collector."
-      }
+      },
+      "scope": "national"
     },
     {
       "id": "hespress-en",
@@ -52,7 +53,8 @@
         "evidence_url": "https://feeder.co/discover/e88056a449/en-hespress-com",
         "verified_on": "2026-12-05",
         "note": "Feed URL and English language are listed; runtime reachability must still be checked by the collector."
-      }
+      },
+      "scope": "national"
     },
     {
       "id": "lematin-regions-fr",
@@ -78,7 +80,8 @@
         "evidence_url": "https://lematin.ma/index.php/rss/",
         "verified_on": "2026-12-05",
         "note": "Publisher lists this endpoint as its Régions RSS feed; runtime reachability must still be checked by the collector."
-      }
+      },
+      "scope": "multi_region"
     },
     {
       "id": "kech24-ar",
@@ -93,7 +96,8 @@
         "evidence_url": "https://feeder.co/discover/0f98b950bc/kech24-com",
         "verified_on": "2026-12-05",
         "note": "Feed URL is listed for a Marrakech-based Moroccan news outlet; runtime reachability must still be checked by the collector."
-      }
+      },
+      "scope": "regional"
     },
     {
       "id": "babsabta-north-ar",
@@ -108,7 +112,8 @@
         "evidence_url": "https://babsabta.ma/feeds/",
         "verified_on": "2026-12-05",
         "note": "Publisher lists this endpoint under Northern News; runtime reachability must still be checked by the collector."
-      }
+      },
+      "scope": "regional"
     }
   ]
 }
