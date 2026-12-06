@@ -1,7 +1,7 @@
 {
   "year": 2026,
   "month": "12",
-  "archived_at": "2026-12-04T08:50:45.000Z",
+  "archived_at": "2026-12-06T19:36:00.000Z",
   "articles": [
     {
       "id": "agadir-stade-adrar-fifa-inspection",
@@ -146,6 +146,18 @@
       "date": "2026-12-03",
       "source_name": "Darb24",
       "url": "https://darb24.com/%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D8%B3%D9%8A%D8%A8%D8%B1%D8%A7%D9%86%D9%8A-%D9%88%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%B9%D8%B7%D9%8A%D8%A7%D8%AA-%D9%88-%D8%A7%D9%86%D8%AA/"
+    },
+    {
+      "id": "dakhla-atlantic-port-76-percent-complete",
+      "title": "Dakhla Atlantic Port Reaches 76% Completion",
+      "summary": "Hespress English reports that construction of Dakhla Atlantic Port at Ntireft, north of Dakhla, reached 76% completion, with operations planned for 2029. The project site is identified by the construction location mapped for Dakhla Atlantic Port.",
+      "category": "Economy",
+      "city": "Dakhla Atlantic Port construction site, Ntireft, El Argoub",
+      "lat": 23.98807,
+      "lng": -15.6859,
+      "date": "2026-12-05",
+      "source_name": "Hespress English",
+      "url": "https://en.hespress.com/150558-dakhla-atlantic-port-76-complete-set-to-begin-operations-in-2029.html"
     }
   ]
 }
