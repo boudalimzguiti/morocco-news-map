@@ -86,6 +86,10 @@
 
   <script>
   (()=>{'use strict';
+    const views=['map-view','analysis-view'];
+    document.querySelectorAll('.nav-tab').forEach(btn=>btn.addEventListener('click',()=>{const target=btn.dataset.view;views.forEach(id=>{const el=document.getElementById(id);if(el){el.style.display=id===target?(id==='map-view'?'flex':'block'):'none';el.classList.toggle('active',id===target)}});document.querySelectorAll('.nav-tab').forEach(b=>b.classList.toggle('active',b===btn));if(target==='map-view')window.dispatchEvent(new Event('resize'))}));
+  })();
+  (()=>{'use strict';
     const $=id=>document.getElementById(id);
     const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
     let allArticles=[];
