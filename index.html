@@ -63,7 +63,35 @@
       L.control.zoom({position:'bottomright'}).addTo(map);
       L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a>'}).addTo(map);
       const sidebar=document.getElementById('sidebar'),list=document.getElementById('story-list'),search=document.getElementById('search'),categoryFilter=document.getElementById('category-filter'),backdrop=document.getElementById('drawer-backdrop'),toggle=document.getElementById('sidebar-toggle');
-      const markers=new Map();let articles=[],activeId=null;
+      const markers=new Map();let articles=[],historicalArticles=[],activeId=null;
+      const loadHistoricalArticles=async()=>{
+        try{
+          const response=await fetch('archive/index.json?v='+Date.now(),{cache:'no-store'});
+          if(!response.ok)throw new Error('Archive index unavailable');
+          const index=await response.json();
+          const months=Array.isArray(index.months)?index.months:[];
+          const batches=await Promise.all(months.map(async month=>{
+            const path=String(month.path||'');
+            if(!path.startsWith('archive/')||!path.endsWith('.json'))return [];
+            const result=await fetch(path+'?v='+Date.now(),{cache:'no-store'});
+            if(!result.ok)throw new Error('Could not load '+path);
+            const data=await result.json();
+            return Array.isArray(data.articles)?data.articles:[];
+          }));
+          const seen=new Set();
+          historicalArticles=batches.flat().filter(article=>{
+            if(!article||article.id==null)return false;
+            const id=String(article.id);
+            if(seen.has(id))return false;
+            seen.add(id);
+            return true;
+          });
+        }catch(error){
+          historicalArticles=[];
+          console.warn('Historical map data could not be preloaded:',error);
+        }
+      };
+      loadHistoricalArticles();
       const escapeHtml=value=>String(value??'').replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
       const categoryClass=category=>String(category||'').toLowerCase().replace(/[^a-z0-9-]/g,'-');
       const formatDate=value=>{const d=new Date(value);return Number.isNaN(d.getTime())?String(value||'Date unavailable'):new Intl.DateTimeFormat(undefined,{year:'numeric',month:'short',day:'numeric'}).format(d)};
