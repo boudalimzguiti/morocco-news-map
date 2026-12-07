@@ -1,0 +1,45 @@
+name: Collect Morocco News Candidates
+
+on:
+  schedule:
+    # Run before the ChatGPT verification task (08:00 Africa/Casablanca).
+    - cron: "0 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: morocco-news-candidate-collection
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: true
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Collect multilingual regional RSS leads
+        run: python scripts/collect_candidates.py
+
+      - name: Commit candidate feed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add candidates/latest.json
+          if git diff --cached --quiet; then
+            echo "Candidate feed unchanged; no commit needed."
+          else
+            git commit -m "Update multilingual Morocco news candidates"
+            git push origin HEAD:main
+          fi
