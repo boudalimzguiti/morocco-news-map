@@ -1,18 +1,6 @@
 {
-  "last_updated": "2026-12-06T19:36:00.000Z",
+  "last_updated": "2026-12-07T08:53:17.000Z",
   "articles": [
-    {
-      "id": "rabat-matecc-cybersecurity-conference",
-      "title": "Rabat Hosts MaTeCC Conference on Cybersecurity and Personal Data Protection",
-      "summary": "Darb24 reports that the fourth MaTeCC conference is taking place at the National Agency for Land Conservation, Cadastre and Cartography headquarters in Rabat on 2 and 3 December. The programme addresses cybersecurity, personal-data protection, AI-related identity impersonation and digital trust.",
-      "category": "Tech",
-      "city": "ANCFCC headquarters, Hay Riad, Rabat",
-      "lat": 33.9627,
-      "lng": -6.86102,
-      "date": "2026-12-03",
-      "source_name": "Darb24",
-      "url": "https://darb24.com/%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D8%B3%D9%8A%D8%A8%D8%B1%D8%A7%D9%86%D9%8A-%D9%88%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%B9%D8%B7%D9%8A%D8%A7%D8%AA-%D9%88-%D8%A7%D9%86%D8%AA/"
-    },
     {
       "id": "dakhla-atlantic-port-76-percent-complete",
       "title": "Dakhla Atlantic Port Reaches 76% Completion",
@@ -24,6 +12,18 @@
       "date": "2026-12-05",
       "source_name": "Hespress English",
       "url": "https://en.hespress.com/150558-dakhla-atlantic-port-76-complete-set-to-begin-operations-in-2029.html"
+    },
+    {
+      "id": "rabat-iramo-jidar-grand-prix-shell-chellah",
+      "title": "Rabat Artist Iramo Wins 2026 JIDAR Grand Prix for Hassan District Mural",
+      "summary": "Yabiladi reports that Moroccan artist Iramo won the 2026 JIDAR Grand Prix for a mural at the Shell station on the corner of Avenue Chellah and Avenue Hassan II in Rabat. Shell's official station listing identifies the CHELLAH location on Avenue Hassan II and publishes its coordinates.",
+      "category": "Society",
+      "city": "Shell CHELLAH station, Hassan district, Rabat",
+      "lat": 34.023916,
+      "lng": -6.83256,
+      "date": "2026-12-06",
+      "source_name": "Yabiladi",
+      "url": "https://en.yabiladi.com/articles/details/209803/moroccan-artist-iramo-wins-2026.html"
     }
   ]
 }
