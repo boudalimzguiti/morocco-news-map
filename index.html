@@ -24,7 +24,7 @@
 </head>
 <body>
   <main class="app">
-    <header class="topbar"><div class="brand"><div class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 21s7-6.1 7-12a7 7 0 1 0-14 0c0 5.9 7 12 7 12Z" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="9" r="2.5" stroke="currentColor" stroke-width="1.8"/><path d="m9 16 3-2 3 2-3 2-3-2Z" fill="currentColor" opacity=".8"/></svg></div><div><h1>Morocco Live News Map</h1><p class="subtitle">The stories shaping Morocco today</p></div></div><nav class="main-nav" aria-label="Main navigation"><button class="nav-tab active" type="button" data-view="map-view">Live Map</button><button class="nav-tab" type="button" data-view="analysis-view">Data Analysis</button><button class="nav-tab" type="button" data-view="archive-view">Archive</button></nav><div class="updated" title="Timestamp supplied by news.json"><span class="live-dot" aria-hidden="true"></span><div><span class="updated-label">Last updated</span><span id="last-updated">Loading…</span></div></div></header>
+    <header class="topbar"><div class="brand"><div class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 21s7-6.1 7-12a7 7 0 1 0-14 0c0 5.9 7 12 7 12Z" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="9" r="2.5" stroke="currentColor" stroke-width="1.8"/><path d="m9 16 3-2 3 2-3 2-3-2Z" fill="currentColor" opacity=".8"/></svg></div><div><h1>Morocco Live News Map</h1><p class="subtitle">The stories shaping Morocco today</p></div></div><nav class="main-nav" aria-label="Main navigation"><button class="nav-tab active" type="button" data-view="map-view">Live Map</button><button class="nav-tab" type="button" data-view="analysis-view">Data Analysis</button></nav><div class="updated" title="Timestamp supplied by news.json"><span class="live-dot" aria-hidden="true"></span><div><span class="updated-label">Last updated</span><span id="last-updated">Loading…</span></div></div></header>
     <section class="workspace app-view" id="map-view"><div class="drawer-backdrop" id="drawer-backdrop" aria-hidden="true"></div>
       <aside class="sidebar" id="sidebar" aria-label="Today's news stories"><div class="side-head"><div class="side-title-row"><h2 class="side-title">Today in Morocco</h2><span class="story-count" id="story-count">0 stories</span></div><div class="filters"><label class="search-wrap"><svg class="search-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 4.2 4.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><input class="search" id="search" type="search" placeholder="Search headlines…" aria-label="Search headlines"></label><select class="category-select" id="category-filter" aria-label="Filter by category"><option value="all">All categories</option><option>Economy</option><option>Politics</option><option>Sports</option><option>Tech</option><option>Weather/Society</option><option>Society</option></select><div class="date-range"><label for="date-from">From</label><input id="date-from" type="date" aria-label="Start date"><label for="date-to">To</label><input id="date-to" type="date" aria-label="End date"></div></div></div><p class="list-caption" id="list-caption">Stories in selected date range</p><div class="story-list" id="story-list" aria-live="polite"><div class="empty-state">Loading the latest stories…</div></div></aside>
       <section class="map-area" aria-label="Interactive map of Morocco news"><button class="map-toggle" id="sidebar-toggle" type="button" aria-label="Show story list" aria-expanded="false" title="Show stories"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6.5h16M4 12h16M4 17.5h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span class="mobile-label">Stories</span></button><div id="map" role="application" aria-label="Map showing news stories across Morocco"></div><div class="map-hint">Tap a pin or Stories to explore</div></section>
@@ -44,13 +44,6 @@
           <article class="panel wide"><div class="panel-heading"><div><h3>What the data suggests</h3><p>Descriptive observations, not causal conclusions</p></div></div><div id="analysis-insights" class="insight-list"></div></article>
         </div>
         <p class="method-note">Methodology: counts are calculated from archived articles and their existing category, source and location fields. City and regional groupings are approximate text-based classifications. The dataset reflects this project's source selection and editorial rules; it is not a census of all Moroccan news or real-world activity.</p>
-      </div>
-    </section>
-    <section class="data-view app-view" id="archive-view" aria-label="Historical news archive">
-      <div class="view-shell">
-        <div class="view-heading"><div><p class="eyebrow">HISTORICAL RECORD</p><h2>News Archive</h2><p class="view-subtitle">Search and revisit previously collected local stories.</p></div><div class="archive-total" id="archive-total">Loading archive…</div></div>
-        <div class="archive-filters"><input id="archive-search" type="search" placeholder="Search titles, places, summaries or sources…" aria-label="Search archive"><select id="archive-year"><option value="all">All years</option></select><select id="archive-category"><option value="all">All categories</option><option>Economy</option><option>Politics</option><option>Sports</option><option>Tech</option><option>Society</option></select></div>
-        <div id="archive-list" class="archive-list"><div class="empty-state">Loading archived stories…</div></div>
       </div>
     </section>
   </main>
@@ -114,7 +107,7 @@
   <script>
   (()=>{'use strict';
     const $=id=>document.getElementById(id);
-    const views=['map-view','analysis-view','archive-view'];
+    const views=['map-view','analysis-view'];
     document.querySelectorAll('.nav-tab').forEach(btn=>btn.addEventListener('click',()=>{
       const target=btn.dataset.view;
       views.forEach(id=>{const el=$(id);if(el){el.style.display=id===target?(id==='map-view'?'flex':'block'):'none';el.classList.toggle('active',id===target)}});
@@ -156,24 +149,16 @@
       $('analysis-insights').innerHTML=insights.map(([h,p])=>'<article class="insight"><strong>'+esc(h)+'</strong><p>'+esc(p)+'</p></article>').join('');
       $('analysis-status').textContent=allArticles.length+' archived records loaded. '+rows.length+' fall within the selected period.';
     };
-    const renderArchive=()=>{
-      const term=($('archive-search').value||'').trim().toLocaleLowerCase(),year=$('archive-year').value,cat=$('archive-category').value;
-      const rows=allArticles.filter(a=>(year==='all'||String(a.date||'').slice(0,4)===year)&&(cat==='all'||a.category===cat)&&(!term||[a.title,a.city,a.summary,a.source_name,a.category].join(' ').toLocaleLowerCase().includes(term))).sort((a,b)=>String(b.date).localeCompare(String(a.date)));
-      $('archive-total').textContent=rows.length+' of '+allArticles.length+' stories';
-      $('archive-list').innerHTML=rows.length?rows.map(a=>'<article class="archive-item"><div><div class="archive-meta"><span>'+esc(a.date)+'</span><span>·</span><span>'+esc(a.category||'News')+'</span><span>·</span><span>'+esc(a.source_name||'Unknown source')+'</span></div><h3>'+esc(a.title)+'</h3><p>'+esc(a.summary)+'</p><div class="archive-place">'+esc(a.city||'Morocco')+'</div></div><a href="'+esc(safeUrl(a.url))+'" target="_blank" rel="noopener noreferrer">Open source ↗</a></article>').join(''):'<div class="archive-empty">No archived stories match these filters.</div>';
-    };
     ['analysis-range'].forEach(id=>$(id)?.addEventListener('change',renderAnalysis));
-    ['archive-search','archive-year','archive-category'].forEach(id=>$(id)?.addEventListener(id==='archive-search'?'input':'change',renderArchive));
     const load=async()=>{
       try{
         const liveResponse=await fetch('news.json?v='+Date.now(),{cache:'no-store'});if(!liveResponse.ok)throw new Error('Live news data could not be loaded');const live=await liveResponse.json();
         let archived=[],archiveWarning='';
         try{const ir=await fetch('archive/index.json?v='+Date.now(),{cache:'no-store'});if(!ir.ok)throw new Error('Archive index unavailable');const ix=await ir.json();const files=Array.isArray(ix.months)?ix.months:[];const results=await Promise.all(files.map(async m=>{const r=await fetch(String(m.path)+'?v='+Date.now(),{cache:'no-store'});if(!r.ok)throw new Error('Could not load '+m.path);const data=await r.json();return Array.isArray(data.articles)?data.articles:[]}));archived=results.flat()}catch(e){archiveWarning='Archive is not fully available: '+e.message+'. Showing the current live stories only.'}
         allArticles=distinct([...archived,...(Array.isArray(live.articles)?live.articles:[])]);
-        const years=[...new Set(allArticles.map(a=>String(a.date||'').slice(0,4)).filter(y=>/^\d{4}$/.test(y)))].sort().reverse();$('archive-year').innerHTML='<option value="all">All years</option>'+years.map(y=>'<option value="'+esc(y)+'">'+esc(y)+'</option>').join('');
         $('analysis-status').textContent=archiveWarning||allArticles.length+' archived records loaded.';if(archiveWarning)$('analysis-status').classList.add('warning');
-        renderAnalysis();renderArchive();
-      }catch(e){$('analysis-status').textContent=e.message;$('analysis-status').classList.add('warning');$('archive-list').innerHTML='<div class="archive-empty">'+esc(e.message)+'</div>'}
+        renderAnalysis();
+      }catch(e){$('analysis-status').textContent=e.message;$('analysis-status').classList.add('warning')}
     };
     load();
   })();
