@@ -1,6 +1,10 @@
 name: Collect Morocco News Candidates
 
 on:
+  push:
+    paths:
+      - 'scripts/collect_candidates.py'
+      - '.github/workflows/collect-candidates.yml'
   schedule:
     # Run before the ChatGPT verification task (08:00 Africa/Casablanca).
     - cron: "0 4 * * *"
