@@ -123,25 +123,25 @@ def main() -> int:
                                 continue
                         source_node = item.find("source")
                         source = (source_node.text or "").strip() if source_node is not None else ""
+                        if source.lower().startswith(("http://", "https://")):
+                            source = ""
                         key = canonical_url(link)
+                        evidence = {"search_region": region, "query_language": language, "query": query}
                         if key not in found:
                             found[key] = {
                                 "title": title,
                                 "url": link,
-                                "source_name": source or None,
+                                "feed_source_hint": source or None,
                                 "published_at": published,
-                                "region": region,
-                                "language": language,
                                 "discovered_at": now.isoformat().replace("+00:00", "Z"),
-                                "discovery_query": query,
+                                "discovered_in": [evidence],
                             }
                         else:
-                            # Preserve multi-region/language discovery evidence.
+                            # Preserve every search bucket that surfaced this lead.
                             old = found[key]
-                            old.setdefault("also_found_in", [])
-                            evidence = {"region": region, "language": language}
-                            if evidence not in old["also_found_in"]:
-                                old["also_found_in"].append(evidence)
+                            old.setdefault("discovered_in", [])
+                            if evidence not in old["discovered_in"]:
+                                old["discovered_in"].append(evidence)
                 except Exception as exc:
                     feed_errors.append({"region": region, "language": language, "query": query, "error": str(exc)[:240]})
 
@@ -150,6 +150,16 @@ def main() -> int:
         key=lambda x: x.get("published_at") or "",
         reverse=True,
     )[:MAX_ITEMS]
+    for candidate in items:
+        evidence = candidate.get("discovered_in", [])
+        candidate["search_regions"] = sorted({e["search_region"] for e in evidence})
+        candidate["query_languages"] = sorted({e["query_language"] for e in evidence})
+    region_candidate_counts = Counter(
+        region for item in items for region in item.get("search_regions", [])
+    )
+    language_query_candidate_counts = Counter(
+        language for item in items for language in item.get("query_languages", [])
+    )
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     payload = {
         "schema_version": 1,
@@ -159,8 +169,8 @@ def main() -> int:
         "feed_count_attempted": feed_count,
         "feed_count_failed": len(feed_errors),
         "candidate_count": len(items),
-        "language_counts": dict(Counter(x["language"] for x in items)),
-        "region_counts": dict(Counter(x["region"] for x in items)),
+        "region_candidate_counts": dict(region_candidate_counts),
+        "language_query_candidate_counts": dict(language_query_candidate_counts),
         "feed_errors": feed_errors[:50],
         "candidates": items,
     }
@@ -169,8 +179,8 @@ def main() -> int:
         "feed_count_attempted": feed_count,
         "feed_count_failed": len(feed_errors),
         "candidate_count": len(items),
-        "language_counts": payload["language_counts"],
-        "region_counts": payload["region_counts"],
+        "region_candidate_counts": payload["region_candidate_counts"],
+        "language_query_candidate_counts": payload["language_query_candidate_counts"],
         "output": str(OUTPUT.relative_to(ROOT)),
     }, ensure_ascii=False))
     return 0 if feed_count and len(feed_errors) < feed_count else 1
