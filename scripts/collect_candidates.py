@@ -104,7 +104,7 @@ def main() -> int:
     for region, places in REGIONS:
         # Google News supports OR terms; split to avoid excessively long URLs.
         chunks = [places[i:i + 7] for i in range(0, len(places), 7)]
-        for language, _, _ in LANGUAGES:
+        for language, _, _, _ in LANGUAGES:
             for chunk in chunks:
                 query = " OR ".join('"' + place + '"' for place in chunk)
                 url = google_news_url(query, language)
