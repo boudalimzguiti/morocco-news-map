@@ -43,16 +43,16 @@ REGIONS = [
 ]
 
 LANGUAGES = [
-    ("ar", "ar", "أخبار"),
-    ("fr", "fr", "actualités"),
-    ("en", "en", "news"),
-    ("es", "es", "noticias"),
+    ("ar", "ar", "أخبار", "المغرب"),
+    ("fr", "fr", "actualités", "Maroc"),
+    ("en", "en", "news", "Morocco"),
+    ("es", "es", "noticias", "Marruecos"),
 ]
 
 def google_news_url(query: str, language: str) -> str:
-    hl, ceid_lang, keyword = next(x for x in LANGUAGES if x[0] == language)
+    hl, ceid_lang, keyword, country_name = next(x for x in LANGUAGES if x[0] == language)
     params = {
-        "q": f'({query}) Morocco {keyword}',
+        "q": f'({query}) {country_name} {keyword}',
         "hl": hl,
         "gl": "MA",
         "ceid": f"MA:{ceid_lang}",
