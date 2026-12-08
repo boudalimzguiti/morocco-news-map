@@ -21,7 +21,7 @@ from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from html.parser import HTMLParser
 
-COLLECTOR_VERSION = "2026-12-08-screening-v2"
+COLLECTOR_VERSION = "2026-12-08-gemini-expanded-v3"
 MAX_ENRICH = 800
 ENRICH_WORKERS = 10
 ARTICLE_TEXT_LIMIT = 12000
@@ -255,6 +255,27 @@ LANGUAGES = [
     ("es", "es", "noticias", "Marruecos"),
 ]
 
+# Additional focused searches improve discovery beyond broad place-name queries.
+# Each phrase is ORed within its own bucket, while locality terms remain required.
+TOPIC_BUCKETS = {
+    "ar": [
+        "جماعة OR مجلس جماعي OR تدشين OR مشروع OR خدمات",
+        "حادثة OR حريق OR فيضان OR مهرجان OR مباراة OR بطولة",
+    ],
+    "fr": [
+        "commune OR conseil communal OR inauguration OR projet OR services",
+        "accident OR incendie OR inondation OR festival OR match OR championnat",
+    ],
+    "en": [
+        "municipality OR municipal council OR inauguration OR project OR services",
+        "accident OR fire OR flood OR festival OR match OR tournament",
+    ],
+    "es": [
+        "municipio OR consejo municipal OR inauguración OR proyecto OR servicios",
+        "accidente OR incendio OR inundación OR festival OR partido OR torneo",
+    ],
+}
+
 def google_news_url(query: str, language: str) -> str:
     hl, ceid_lang, keyword, country_name = next(x for x in LANGUAGES if x[0] == language)
     params = {
@@ -312,44 +333,48 @@ def main() -> int:
         chunks = [places[i:i + 7] for i in range(0, len(places), 7)]
         for language, _, _, _ in LANGUAGES:
             for chunk in chunks:
-                query = " OR ".join('"' + place + '"' for place in chunk)
-                url = google_news_url(query, language)
-                feed_count += 1
-                try:
-                    root = ET.fromstring(fetch_feed(url))
-                    for item in root.findall("./channel/item"):
-                        title = (item.findtext("title") or "").strip()
-                        link = (item.findtext("link") or "").strip()
-                        if not title or not link:
-                            continue
-                        published = parse_date(item.findtext("pubDate"))
-                        if published:
-                            published_dt = datetime.fromisoformat(published.replace("Z", "+00:00"))
-                            if published_dt < cutoff or published_dt > now + timedelta(hours=6):
+                place_query = " OR ".join('"' + place + '"' for place in chunk)
+                query_variants = [("general", place_query)]
+                for topic_index, topic_terms in enumerate(TOPIC_BUCKETS.get(language, []), start=1):
+                    query_variants.append((f"topic_{topic_index}", f"({place_query}) ({topic_terms})"))
+                for query_type, query in query_variants:
+                    url = google_news_url(query, language)
+                    feed_count += 1
+                    try:
+                        root = ET.fromstring(fetch_feed(url))
+                        for item in root.findall("./channel/item"):
+                            title = (item.findtext("title") or "").strip()
+                            link = (item.findtext("link") or "").strip()
+                            if not title or not link:
                                 continue
-                        source_node = item.find("source")
-                        source = (source_node.text or "").strip() if source_node is not None else ""
-                        if source.lower().startswith(("http://", "https://")):
-                            source = ""
-                        key = canonical_url(link)
-                        evidence = {"search_region": region, "query_language": language, "query": query}
-                        if key not in found:
-                            found[key] = {
-                                "title": title,
-                                "url": link,
-                                "feed_source_hint": source or None,
-                                "published_at": published,
-                                "discovered_at": now.isoformat().replace("+00:00", "Z"),
-                                "discovered_in": [evidence],
-                            }
-                        else:
-                            # Preserve every search bucket that surfaced this lead.
-                            old = found[key]
-                            old.setdefault("discovered_in", [])
-                            if evidence not in old["discovered_in"]:
-                                old["discovered_in"].append(evidence)
-                except Exception as exc:
-                    feed_errors.append({"region": region, "language": language, "query": query, "error": str(exc)[:240]})
+                            published = parse_date(item.findtext("pubDate"))
+                            if published:
+                                published_dt = datetime.fromisoformat(published.replace("Z", "+00:00"))
+                                if published_dt < cutoff or published_dt > now + timedelta(hours=6):
+                                    continue
+                            source_node = item.find("source")
+                            source = (source_node.text or "").strip() if source_node is not None else ""
+                            if source.lower().startswith(("http://", "https://")):
+                                source = ""
+                            key = canonical_url(link)
+                            evidence = {"search_region": region, "query_language": language, "query_type": query_type, "query": query}
+                            if key not in found:
+                                found[key] = {
+                                    "title": title,
+                                    "url": link,
+                                    "feed_source_hint": source or None,
+                                    "published_at": published,
+                                    "discovered_at": now.isoformat().replace("+00:00", "Z"),
+                                    "discovered_in": [evidence],
+                                }
+                            else:
+                                # Preserve every search bucket that surfaced this lead.
+                                old_item = found[key]
+                                old_item.setdefault("discovered_in", [])
+                                if evidence not in old_item["discovered_in"]:
+                                    old_item["discovered_in"].append(evidence)
+                    except Exception as exc:
+                        feed_errors.append({"region": region, "language": language, "query_type": query_type, "query": query, "error": str(exc)[:240]})
 
     items = sorted(
         found.values(),
