@@ -17,6 +17,160 @@ from collections import Counter
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
+from concurrent.futures import ThreadPoolExecutor, as_completed
+from html.parser import HTMLParser
+
+MAX_ENRICH = 350
+ENRICH_WORKERS = 10
+ARTICLE_TEXT_LIMIT = 12000
+
+class ArticlePageParser(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.meta = {}
+        self.canonical = None
+        self.title_parts = []
+        self.paragraphs = []
+        self.jsonld = []
+        self._in_title = False
+        self._in_p = False
+        self._in_jsonld = False
+        self._skip_depth = 0
+        self._current = []
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag == "meta":
+            key = (attrs.get("property") or attrs.get("name") or "").lower()
+            if key and attrs.get("content"):
+                self.meta[key] = attrs["content"].strip()
+        elif tag == "link" and "canonical" in (attrs.get("rel") or "").lower():
+            self.canonical = attrs.get("href")
+        elif tag == "title":
+            self._in_title = True
+        elif tag == "script" and "ld+json" in (attrs.get("type") or "").lower():
+            self._in_jsonld = True
+            self._current = []
+        elif tag in ("nav", "footer", "header", "aside", "style", "noscript"):
+            self._skip_depth += 1
+        elif tag == "p" and self._skip_depth == 0:
+            self._in_p = True
+            self._current = []
+
+    def handle_endtag(self, tag):
+        if tag == "title":
+            self._in_title = False
+        elif tag == "script" and self._in_jsonld:
+            raw = "".join(self._current).strip()
+            if raw:
+                try:
+                    self.jsonld.append(json.loads(raw))
+                except Exception:
+                    pass
+            self._in_jsonld = False
+            self._current = []
+        elif tag == "p" and self._in_p:
+            value = " ".join("".join(self._current).split())
+            if len(value) > 35:
+                self.paragraphs.append(value)
+            self._in_p = False
+            self._current = []
+        elif tag in ("nav", "footer", "header", "aside", "style", "noscript") and self._skip_depth:
+            self._skip_depth -= 1
+
+    def handle_data(self, data):
+        if self._in_jsonld:
+            self._current.append(data)
+        elif self._in_title:
+            self.title_parts.append(data)
+        elif self._in_p and self._skip_depth == 0:
+            self._current.append(data)
+
+def walk_jsonld(value, out):
+    if isinstance(value, dict):
+        for key, item in value.items():
+            if key in ("articleBody", "headline", "description", "datePublished", "dateModified", "author", "publisher"):
+                if isinstance(item, (str, int, float)):
+                    out.setdefault(key, item)
+                elif isinstance(item, dict) and key in ("author", "publisher"):
+                    out.setdefault(key, item.get("name"))
+            walk_jsonld(item, out)
+    elif isinstance(value, list):
+        for item in value:
+            walk_jsonld(item, out)
+
+def enrich_candidate(candidate):
+    url = candidate.get("url", "")
+    result = {
+        "page_fetch_status": "failed",
+        "page_fetch_error": None,
+        "publisher_url": None,
+        "page_title": None,
+        "page_description": None,
+        "page_published_at": None,
+        "article_text": None,
+    }
+    try:
+        request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "text/html,application/xhtml+xml"})
+        with urllib.request.urlopen(request, timeout=15) as response:
+            final_url = response.geturl()
+            content_type = response.headers.get("Content-Type", "")
+            if "html" not in content_type.lower():
+                raise ValueError("Resolved URL did not return HTML")
+            raw = response.read(2_000_000)
+        charset = "utf-8"
+        match = re.search(br"charset=[\"']?([\w-]+)", raw[:4096], re.I)
+        if match:
+            try:
+                charset = match.group(1).decode("ascii")
+            except Exception:
+                pass
+        html = raw.decode(charset, errors="replace")
+        parser = ArticlePageParser()
+        parser.feed(html)
+        structured = {}
+        for block in parser.jsonld:
+            walk_jsonld(block, structured)
+        description = (parser.meta.get("og:description") or parser.meta.get("description") or structured.get("description") or "").strip()
+        title = (parser.meta.get("og:title") or structured.get("headline") or " ".join(parser.title_parts)).strip()
+        article_body = structured.get("articleBody")
+        if isinstance(article_body, str):
+            body = " ".join(article_body.split())
+        else:
+            body = " ".join(parser.paragraphs)
+        result.update({
+            "page_fetch_status": "ok",
+            "publisher_url": parser.canonical or final_url,
+            "page_title": title[:500] or None,
+            "page_description": description[:2000] or None,
+            "page_published_at": structured.get("datePublished") or parser.meta.get("article:published_time") or parser.meta.get("date"),
+            "article_text": body[:ARTICLE_TEXT_LIMIT] or None,
+        })
+        if not result["article_text"] and not result["page_description"]:
+            result["page_fetch_status"] = "partial"
+            result["page_fetch_error"] = "Page opened, but no usable article text or description was extracted"
+    except Exception as exc:
+        result["page_fetch_error"] = str(exc)[:240]
+    return result
+
+def enrich_candidates(items):
+    selected = items[:MAX_ENRICH]
+    completed = 0
+    successful = 0
+    with ThreadPoolExecutor(max_workers=ENRICH_WORKERS) as pool:
+        futures = {pool.submit(enrich_candidate, item): item for item in selected}
+        for future in as_completed(futures):
+            item = futures[future]
+            try:
+                details = future.result()
+            except Exception as exc:
+                details = {"page_fetch_status": "failed", "page_fetch_error": str(exc)[:240]}
+            item.update(details)
+            completed += 1
+            if details.get("page_fetch_status") in ("ok", "partial"):
+                successful += 1
+    return completed, successful
+
 
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "candidates" / "latest.json"
@@ -154,6 +308,10 @@ def main() -> int:
         evidence = candidate.get("discovered_in", [])
         candidate["search_regions"] = sorted({e["search_region"] for e in evidence})
         candidate["query_languages"] = sorted({e["query_language"] for e in evidence})
+    # Fetch the original publisher pages in parallel so the verifier receives
+    # article-level evidence, not just RSS headlines. This remains discovery
+    # support: extracted text is not automatic editorial approval.
+    enriched_count, enriched_success_count = enrich_candidates(items)
     region_candidate_counts = Counter(
         region for item in items for region in item.get("search_regions", [])
     )
@@ -169,6 +327,9 @@ def main() -> int:
         "feed_count_attempted": feed_count,
         "feed_count_failed": len(feed_errors),
         "candidate_count": len(items),
+        "enrichment_attempted": enriched_count,
+        "enrichment_pages_usable": enriched_success_count,
+        "enrichment_workers": ENRICH_WORKERS,
         "region_candidate_counts": dict(region_candidate_counts),
         "language_query_candidate_counts": dict(language_query_candidate_counts),
         "feed_errors": feed_errors[:50],
@@ -179,6 +340,8 @@ def main() -> int:
         "feed_count_attempted": feed_count,
         "feed_count_failed": len(feed_errors),
         "candidate_count": len(items),
+        "enrichment_attempted": enriched_count,
+        "enrichment_pages_usable": enriched_success_count,
         "region_candidate_counts": payload["region_candidate_counts"],
         "language_query_candidate_counts": payload["language_query_candidate_counts"],
         "output": str(OUTPUT.relative_to(ROOT)),
