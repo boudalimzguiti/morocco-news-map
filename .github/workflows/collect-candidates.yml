@@ -33,6 +33,9 @@ jobs:
         with:
           python-version: "3.x"
 
+      - name: Install Google News URL resolver
+        run: pip install googlenewsdecoder==0.2.2
+
       - name: Collect multilingual regional RSS leads
         run: python scripts/collect_candidates.py
 
