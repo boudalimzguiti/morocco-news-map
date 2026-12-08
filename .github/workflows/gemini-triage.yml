@@ -1,0 +1,52 @@
+name: Gemini Candidate Triage
+
+on:
+  workflow_run:
+    workflows: ["Collect Morocco News Candidates"]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: morocco-news-gemini-triage
+  cancel-in-progress: false
+
+jobs:
+  triage:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - name: Check out latest main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: true
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Run batched Gemini triage
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: gemini-2.5-flash-lite
+          GEMINI_BATCH_SIZE: "10"
+          GEMINI_MAX_ARTICLE_CHARS: "4200"
+          GEMINI_PAUSE_SECONDS: "4.5"
+        run: python scripts/gemini_triage.py
+
+      - name: Commit triage ledger and resumable cache
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add candidates/gemini_triage_latest.json candidates/gemini_triage_cache.json
+          if git diff --cached --quiet; then
+            echo "Gemini triage output unchanged; no commit needed."
+          else
+            git commit -m "Add Gemini candidate triage ledger"
+            git push origin HEAD:main
+          fi
