@@ -142,6 +142,16 @@ def resolve_google_news_batch(items):
 
 def enrich_candidate(candidate):
     url = candidate.get("publisher_url") or candidate.get("url", "")
+    if candidate.get("url_resolution_status") == "failed" and "news.google.com" in urllib.parse.urlsplit(url).netloc.lower():
+        return {
+            "page_fetch_status": "failed",
+            "page_fetch_error": candidate.get("url_resolution_error") or "Google News URL could not be resolved to a publisher page",
+            "publisher_url": None,
+            "page_title": None,
+            "page_description": None,
+            "page_published_at": None,
+            "article_text": None,
+        }
     result = {
         "page_fetch_status": "failed",
         "page_fetch_error": None,
