@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T09:59:35.130Z",
+  "last_updated": "2026-12-08T11:05:18.592Z",
   "articles": [
     {
       "id": "dakhla-atlantic-port-76-percent-complete",
@@ -36,6 +36,18 @@
       "date": "2026-12-07",
       "source_name": "TelQuel",
       "url": "https://telquel.ma/instant-t/2026/12/07/foot-sindou-yeo-milieu-du-raja-de-beni-mellal-meurt-a-26-ans-apres-un-malaise-en-plein-match_2021639/"
+    },
+    {
+      "id": "moghreb-tetouan-first-league-win-union-touarga-2026-12-06",
+      "title": "Moghreb Tétouan Secures First League Win at Stade Saniat Rmel",
+      "summary": "Moghreb Tétouan defeated Union Touarga 1–0 at Stade Saniat Rmel in Tétouan on 6 December, earning its first league win of the season. Radio Tétouan reported the result on 7 December and identified Anouar Ousserhane as the scorer of the winning goal.",
+      "category": "Sports",
+      "city": "Stade Saniat Rmel, Tétouan",
+      "lat": 35.57273,
+      "lng": -5.34862,
+      "date": "2026-12-07",
+      "source_name": "Radio Tétouan",
+      "url": "https://radiotetouan.ma/المغرب-التطواني-يحقق-أول-فوز-في-البطول/أخبار-تطوان/"
     }
   ]
 }
