@@ -90,7 +90,7 @@ def prepare(item):
 
 def call_gemini(batch):
     url = ("https://generativelanguage.googleapis.com/v1beta/models/"
-           + MODEL + ":generateContent?key=" + API_KEY)
+           + MODEL + ":generateContent")
     body = {
         "systemInstruction": {"parts": [{"text": SYSTEM}]},
         "contents": [{"role": "user", "parts": [{"text":
@@ -105,7 +105,8 @@ def call_gemini(batch):
     }
     data = json.dumps(body, ensure_ascii=False).encode("utf-8")
     req = urllib.request.Request(url, data=data, headers={
-        "Content-Type": "application/json", "User-Agent": "MoroccoNewsMapGeminiTriage/1.0"
+        "Content-Type": "application/json", "x-goog-api-key": API_KEY,
+        "User-Agent": "MoroccoNewsMapGeminiTriage/1.0"
     }, method="POST")
     for attempt in range(4):
         try:
