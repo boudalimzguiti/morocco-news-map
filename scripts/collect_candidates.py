@@ -8,6 +8,7 @@ Uses only Python's standard library.
 from __future__ import annotations
 
 import json
+import asyncio
 import re
 import time
 import urllib.parse
@@ -99,12 +100,52 @@ def walk_jsonld(value, out):
         for item in value:
             walk_jsonld(item, out)
 
+
+def resolve_google_news_batch(items):
+    """Resolve Google News wrapper URLs to publisher article URLs in one batch."""
+    google_items = [
+        item for item in items
+        if "news.google.com" in urllib.parse.urlsplit(item.get("url", "")).netloc.lower()
+    ]
+    for item in items:
+        if item not in google_items:
+            item["publisher_url"] = item.get("url")
+            item["url_resolution_status"] = "already_direct"
+    if not google_items:
+        return 0, 0
+    try:
+        from googlenewsdecoder import gnews_decoder_async
+        urls = [item["url"] for item in google_items]
+        results = asyncio.run(gnews_decoder_async(
+            urls, interval=0.25, timeout=20.0, concurrency=5
+        ))
+        resolved = failed = 0
+        for item, result in zip(google_items, results):
+            target = result.get("decoded_url") if result.get("success") else None
+            host = urllib.parse.urlsplit(target or "").netloc.lower()
+            if target and host and "google.com" not in host:
+                item["publisher_url"] = target
+                item["url_resolution_status"] = "resolved"
+                resolved += 1
+            else:
+                item["publisher_url"] = None
+                item["url_resolution_status"] = "failed"
+                item["url_resolution_error"] = str(result.get("message") or "No publisher URL returned")[:240]
+                failed += 1
+        return resolved, failed
+    except Exception as exc:
+        for item in google_items:
+            item["publisher_url"] = None
+            item["url_resolution_status"] = "failed"
+            item["url_resolution_error"] = str(exc)[:240]
+        return 0, len(google_items)
+
 def enrich_candidate(candidate):
-    url = candidate.get("url", "")
+    url = candidate.get("publisher_url") or candidate.get("url", "")
     result = {
         "page_fetch_status": "failed",
         "page_fetch_error": None,
-        "publisher_url": None,
+        "publisher_url": candidate.get("publisher_url"),
         "page_title": None,
         "page_description": None,
         "page_published_at": None,
@@ -311,6 +352,7 @@ def main() -> int:
     # Fetch the original publisher pages in parallel so the verifier receives
     # article-level evidence, not just RSS headlines. This remains discovery
     # support: extracted text is not automatic editorial approval.
+    resolved_count, resolver_failed_count = resolve_google_news_batch(items[:MAX_ENRICH])
     enriched_count, enriched_success_count = enrich_candidates(items)
     region_candidate_counts = Counter(
         region for item in items for region in item.get("search_regions", [])
@@ -327,6 +369,8 @@ def main() -> int:
         "feed_count_attempted": feed_count,
         "feed_count_failed": len(feed_errors),
         "candidate_count": len(items),
+        "url_resolution_succeeded": resolved_count,
+        "url_resolution_failed": resolver_failed_count,
         "enrichment_attempted": enriched_count,
         "enrichment_pages_usable": enriched_success_count,
         "enrichment_workers": ENRICH_WORKERS,
@@ -340,6 +384,8 @@ def main() -> int:
         "feed_count_attempted": feed_count,
         "feed_count_failed": len(feed_errors),
         "candidate_count": len(items),
+        "url_resolution_succeeded": resolved_count,
+        "url_resolution_failed": resolver_failed_count,
         "enrichment_attempted": enriched_count,
         "enrichment_pages_usable": enriched_success_count,
         "region_candidate_counts": payload["region_candidate_counts"],
