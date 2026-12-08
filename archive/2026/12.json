@@ -1,7 +1,7 @@
 {
   "year": 2026,
   "month": "12",
-  "archived_at": "2026-12-06T19:36:00.000Z",
+  "archived_at": "2026-12-08T09:59:35.130Z",
   "articles": [
     {
       "id": "agadir-stade-adrar-fifa-inspection",
@@ -170,6 +170,18 @@
       "date": "2026-12-06",
       "source_name": "Yabiladi",
       "url": "https://en.yabiladi.com/articles/details/209803/moroccan-artist-iramo-wins-2026.html"
+    },
+    {
+      "id": "sindou-yeo-chabab-houara-16-november-stadium",
+      "title": "Raja Beni Mellal Player Sindou Yeo Dies After Collapsing During Match in Oulad Teima",
+      "summary": "TelQuel reports that Raja Béni Mellal midfielder Sindou Yeo collapsed during the National Amateur Championship match against Chabab Houara at Stade du 16-Novembre in Oulad Teima and later died after being taken to hospital. The stadium is identified as Chabab Houara's home ground, with its mapped location verified at 30.4055, -9.1937.",
+      "category": "Sports",
+      "city": "Stade du 16-Novembre, Oulad Teima",
+      "lat": 30.4055,
+      "lng": -9.1937,
+      "date": "2026-12-07",
+      "source_name": "TelQuel",
+      "url": "https://telquel.ma/instant-t/2026/12/07/foot-sindou-yeo-milieu-du-raja-de-beni-mellal-meurt-a-26-ans-apres-un-malaise-en-plein-match_2021639/"
     }
   ]
 }
