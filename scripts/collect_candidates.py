@@ -21,7 +21,7 @@ from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from html.parser import HTMLParser
 
-MAX_ENRICH = 350
+MAX_ENRICH = 800
 ENRICH_WORKERS = 10
 ARTICLE_TEXT_LIMIT = 12000
 
