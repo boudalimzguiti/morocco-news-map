@@ -21,6 +21,7 @@ from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from html.parser import HTMLParser
 
+COLLECTOR_VERSION = "2026-12-08-screening-v2"
 MAX_ENRICH = 800
 ENRICH_WORKERS = 10
 ARTICLE_TEXT_LIMIT = 12000
@@ -364,6 +365,9 @@ def main() -> int:
     # support: extracted text is not automatic editorial approval.
     resolved_count, resolver_failed_count = resolve_google_news_batch(items[:MAX_ENRICH])
     enriched_count, enriched_success_count = enrich_candidates(items)
+    page_status_counts = Counter(item.get("page_fetch_status", "not_attempted") for item in items)
+    article_text_count = sum(bool((item.get("article_text") or "").strip()) for item in items)
+    description_count = sum(bool((item.get("page_description") or "").strip()) for item in items)
     region_candidate_counts = Counter(
         region for item in items for region in item.get("search_regions", [])
     )
@@ -373,6 +377,8 @@ def main() -> int:
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     payload = {
         "schema_version": 1,
+        "collector_version": COLLECTOR_VERSION,
+        "enrichment_limit": MAX_ENRICH,
         "collected_at": now.isoformat().replace("+00:00", "Z"),
         "lookback_hours": MAX_AGE_HOURS,
         "collector": "Google News RSS; discovery leads only",
@@ -383,6 +389,9 @@ def main() -> int:
         "url_resolution_failed": resolver_failed_count,
         "enrichment_attempted": enriched_count,
         "enrichment_pages_usable": enriched_success_count,
+        "page_fetch_status_counts": dict(page_status_counts),
+        "article_text_count": article_text_count,
+        "page_description_count": description_count,
         "enrichment_workers": ENRICH_WORKERS,
         "region_candidate_counts": dict(region_candidate_counts),
         "language_query_candidate_counts": dict(language_query_candidate_counts),
@@ -398,6 +407,11 @@ def main() -> int:
         "url_resolution_failed": resolver_failed_count,
         "enrichment_attempted": enriched_count,
         "enrichment_pages_usable": enriched_success_count,
+        "page_fetch_status_counts": dict(page_status_counts),
+        "article_text_count": article_text_count,
+        "page_description_count": description_count,
+        "enrichment_limit": MAX_ENRICH,
+        "collector_version": COLLECTOR_VERSION,
         "region_candidate_counts": payload["region_candidate_counts"],
         "language_query_candidate_counts": payload["language_query_candidate_counts"],
         "output": str(OUTPUT.relative_to(ROOT)),
