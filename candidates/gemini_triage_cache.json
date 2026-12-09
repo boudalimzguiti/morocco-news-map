@@ -1,1 +1,162 @@
-{}
+{
+  "a751e10e9c1bd2a3": {
+    "fingerprint": "e6c02ad045ed2ffccca0e6a46bf46e3648f9a86a38e3412d21b62cb5149924e8",
+    "result": {
+      "candidate_id": "a751e10e9c1bd2a3",
+      "triage": "maybe",
+      "event_type": "courts/public safety",
+      "event_summary": "قضاء الدار البيضاء يدين ثلاثة سائقي سيارات أجرة في واقعة اعتداء.",
+      "event_date": null,
+      "locality": "الدار البيضاء",
+      "venue": null,
+      "evidence_quote": null,
+      "reason": "Page fetch failed with 403 Forbidden, but RSS title indicates a local court case in Casablanca.",
+      "confidence": 0.5,
+      "needs_location_research": false
+    }
+  },
+  "e89cd4479467edc1": {
+    "fingerprint": "66b93ca3dd741126a740d499d4c972a6cc165dab32ec24cde9df43ea8a3ec704",
+    "result": {
+      "candidate_id": "e89cd4479467edc1",
+      "triage": "not_relevant",
+      "event_type": "aggregation page",
+      "event_summary": "هذه الصفحة عبارة عن موقع إخباري عام يضم عناوين متعددة ولا تمثل خبراً محلياً مفرداً بعينه.",
+      "event_date": null,
+      "locality": null,
+      "venue": null,
+      "evidence_quote": null,
+      "reason": "Generic news portal homepage/aggregation feed rather than a single concrete news event.",
+      "confidence": 1.0,
+      "needs_location_research": false
+    }
+  },
+  "615cdd2123ee0876": {
+    "fingerprint": "daf932fec96921f7b0f0261ed1a0365bb10b9954d07582a9ace3daee533f43ae",
+    "result": {
+      "candidate_id": "615cdd2123ee0876",
+      "triage": "promising",
+      "event_type": "sports",
+      "event_summary": "تصدر نادي نهضة بركان الأندية المغربية في تصنيف أوبتا لأفضل 15 نادياً في إفريقيا لسنة 2026.",
+      "event_date": "2026-12-09",
+      "locality": "بركان",
+      "venue": null,
+      "evidence_quote": "تصدر نهضة بركان الأندية المغربية في تصنيف Opta لأفضل 15 نادياً في إفريقيا لسنة 2026",
+      "reason": "Clear sports ranking news involving a Moroccan club.",
+      "confidence": 0.9,
+      "needs_location_research": false
+    }
+  },
+  "3aad1a36ed1d8883": {
+    "fingerprint": "9c5f3f549b79dad68bb78918a66af96637987111b9323ec7b1f6f7214577a056",
+    "result": {
+      "candidate_id": "3aad1a36ed1d8883",
+      "triage": "promising",
+      "event_type": "local economy",
+      "event_summary": "Casablanca is chosen to host the Paper Week Summit on 7–9 June 2027, focusing on Morocco's rising paper imports.",
+      "event_date": "2027-06-07",
+      "locality": "الدار البيضاء",
+      "venue": "Hyatt Regency Casablanca",
+      "evidence_quote": "international suppliers meet North African mills and converters in Casablanca on 7–9 June 2027",
+      "reason": "Specific international business summit scheduled in a specific Moroccan venue.",
+      "confidence": 0.95,
+      "needs_location_research": false
+    }
+  },
+  "6e141eea0a4bd590": {
+    "fingerprint": "05c2992e07d655b8b28348ee6f8e34d79db487d763636dc30afa7084313b42bc",
+    "result": {
+      "candidate_id": "6e141eea0a4bd590",
+      "triage": "promising",
+      "event_type": "culture",
+      "event_summary": "انطلاق فعاليات الدورة الخامسة لمهرجان مكناس للمسرح بمشاركة دولية وعربية واسعة.",
+      "event_date": "2026-12-09",
+      "locality": "مكناس",
+      "venue": "المركز الثقافي محمد المنوني",
+      "evidence_quote": "تنطلق اليوم الأربعاء في مدينة مكناس المغربية فعاليات الدورة الخامسة لمهرجان مكناس للمسرح",
+      "reason": "Concrete cultural event happening in Meknes with explicit venues mentioned.",
+      "confidence": 0.95,
+      "needs_location_research": false
+    }
+  },
+  "02cf75d75d42ca0d": {
+    "fingerprint": "874cce8f035cf4ae6afc6ac27e5c7b59986b6ab45ef56c6a2e5cca7207baa9e1",
+    "result": {
+      "candidate_id": "02cf75d75d42ca0d",
+      "triage": "promising",
+      "event_type": "accidents/incidents",
+      "event_summary": "A passenger bus overturned on a road connecting Guelmim and Tiznit in Sidi Ifni province, resulting in 10 deaths and 45 injuries.",
+      "event_date": "2026-12-06",
+      "locality": "سيدي إفني",
+      "venue": null,
+      "evidence_quote": "The accident happened in Sidi Ifni province, according to local authorities.",
+      "reason": "Major traffic accident with concrete casualties and location details.",
+      "confidence": 0.95,
+      "needs_location_research": false
+    }
+  },
+  "3786f621208bc6d5": {
+    "fingerprint": "43adf09204fc526cfd91fb494c32a31ad2345f5ce990785d462dc5e24c0f5ba5",
+    "result": {
+      "candidate_id": "3786f621208bc6d5",
+      "triage": "promising",
+      "event_type": "public affairs",
+      "event_summary": "أكدت مسؤولة ببعثة الاتحاد الأوروبي بالمغرب أن سنة 2026 تشهد مرحلة جديدة في مسار الشراكة الثنائية وتعزيز التعاون الاقتصادي والاستراتيجي.",
+      "event_date": "2026-12-09",
+      "locality": null,
+      "venue": null,
+      "evidence_quote": "أكدت كريستين كاسييه، رئيسة القسم السياسي والصحافة والإعلام ببعثة الاتحاد الأوروبي لدى المملكة المغربية... الثلاثاء",
+      "reason": "Bilateral policy briefing concerning Morocco-EU relations held in Morocco.",
+      "confidence": 0.8,
+      "needs_location_research": true
+    }
+  },
+  "fc510087f264f360": {
+    "fingerprint": "63a205960ae5fc84b63c962b940b1d68142f7f326cc0e438b677c8eb42787a23",
+    "result": {
+      "candidate_id": "fc510087f264f360",
+      "triage": "not_relevant",
+      "event_type": "aggregation page",
+      "event_summary": "موقع إخباري عام يضم عناوين متفرقة ولا يمثل خبراً تفصيلياً مفرداً.",
+      "event_date": null,
+      "locality": null,
+      "venue": null,
+      "evidence_quote": null,
+      "reason": "General news index page rather than a single article/event.",
+      "confidence": 1.0,
+      "needs_location_research": false
+    }
+  },
+  "a31d433869af4a1a": {
+    "fingerprint": "dd45c5e6fcf6e3460496c5cfaa74411facdc8b48759a036e3ce85cac2c106db9",
+    "result": {
+      "candidate_id": "a31d433869af4a1a",
+      "triage": "promising",
+      "event_type": "local economy",
+      "event_summary": "حصلت شركة «واتيك» المغربية على تأشيرة إدراج أسهمها في بورصة الدار البيضاء في طرح بقيمة 782.7 مليون درهم.",
+      "event_date": "2026-12-09",
+      "locality": "الدار البيضاء",
+      "venue": "بورصة الدار البيضاء",
+      "evidence_quote": "حصلت شركة «واتيك» المغربية المتخصصة في تقنيات المياه على تأشيرة الهيئة المغربية لسوق الرساميل لمشروع إدراج أسهمها في بورصة الدار البيضاء",
+      "reason": "Concrete financial and corporate development involving Casablanca Stock Exchange.",
+      "confidence": 0.95,
+      "needs_location_research": false
+    }
+  },
+  "fbfff5232aa30423": {
+    "fingerprint": "2eaf82b6f41e5cbff98f795ffdd3c2de0037e7d749e363cdd13757493162b8ce",
+    "result": {
+      "candidate_id": "fbfff5232aa30423",
+      "triage": "not_relevant",
+      "event_type": "aggregation page",
+      "event_summary": "صفحة إخبارية عامة تعرض عناوين متعددة لمقالات مختلفة.",
+      "event_date": null,
+      "locality": null,
+      "venue": null,
+      "evidence_quote": null,
+      "reason": "General news aggregation page, not a direct single event report.",
+      "confidence": 1.0,
+      "needs_location_research": false
+    }
+  }
+}
