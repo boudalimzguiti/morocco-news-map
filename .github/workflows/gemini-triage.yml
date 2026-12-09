@@ -84,7 +84,7 @@ jobs:
           GEMINI_WAVE_SIZE: "10"
           GEMINI_WAVE_PAUSE_SECONDS: "0"
           GEMINI_MAX_ARTICLE_CHARS: "4200"
-          GEMINI_PAUSE_SECONDS: "0"
+          GEMINI_PAUSE_SECONDS: "7"
         run: python scripts/gemini_triage.py
 
       - name: Upload this batch's results immediately
