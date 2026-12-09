@@ -10,6 +10,7 @@ import os
 import random
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
@@ -47,6 +48,7 @@ For each candidate return:
 - reason (brief explanation)
 - confidence (0 to 1)
 - needs_location_research (boolean)
+- venue_search_query (short query combining the exact venue and locality, or null)
 Use "promising" only when the supplied material describes a concrete Moroccan event/development.
 Use "maybe" for plausible local news with incomplete evidence or failed page extraction.
 Use "not_relevant" only when the supplied material clearly fails the map's scope.
@@ -120,12 +122,13 @@ def call_gemini(batch):
             return parsed["results"]
         except urllib.error.HTTPError as exc:
             detail = exc.read().decode("utf-8", "replace")[:1200]
-            if exc.code == 429:
+            if exc.code in (429, 500, 502, 503, 504):
                 retry = exc.headers.get("Retry-After")
-                if retry and retry.isdigit() and int(retry) > 90:
+                if retry and retry.isdigit() and int(retry) > 180:
                     raise RuntimeError("Gemini quota/rate limit reached: " + detail)
                 if attempt < 3:
-                    time.sleep(min(60, int(retry) if retry and retry.isdigit() else 15 * (attempt + 1)) + random.random())
+                    delay = min(90, int(retry) if retry and retry.isdigit() else 20 * (2 ** attempt))
+                    time.sleep(delay + random.random())
                     continue
             raise RuntimeError(f"Gemini HTTP {exc.code}: {detail}")
         except (urllib.error.URLError, TimeoutError) as exc:
@@ -134,6 +137,21 @@ def call_gemini(batch):
                 continue
             raise RuntimeError("Gemini network failure: " + str(exc))
     raise RuntimeError("Gemini request retries exhausted")
+
+def geocode_venue(venue, locality):
+    """Return OSM search candidates; never select or approve coordinates automatically."""
+    if not venue or not locality:
+        return {"status": "skipped_missing_venue_or_locality", "query": None, "candidates": []}
+    query = str(venue) + ", " + str(locality) + ", Morocco"
+    params = urllib.parse.urlencode({"q": query, "format": "jsonv2", "limit": 5, "countrycodes": "ma", "addressdetails": 1})
+    req = urllib.request.Request("https://nominatim.openstreetmap.org/search?" + params, headers={"User-Agent": "MoroccoNewsMap/1.0 (public news map geolocation)"})
+    try:
+        with urllib.request.urlopen(req, timeout=25) as response:
+            payload = json.loads(response.read().decode("utf-8"))
+        matches = [{"lat": x.get("lat"), "lng": x.get("lon"), "display_name": x.get("display_name"), "osm_type": x.get("osm_type"), "osm_id": x.get("osm_id"), "category": x.get("category"), "type": x.get("type"), "importance": x.get("importance")} for x in payload if isinstance(payload, list)]
+        return {"status": "matches_found" if matches else "no_match", "query": query, "candidates": matches}
+    except Exception as exc:
+        return {"status": "geocoder_error", "query": query, "error": str(exc), "candidates": []}
 
 def main():
     if not API_KEY:
@@ -210,12 +228,24 @@ def main():
                 "reason": "Not reached because of API quota, rate limit, or request failure"
             })
 
+    # Gemini extracts venue names; Nominatim returns candidate matches only.
+    # A separate editorial check must confirm the exact match before publication.
+    geocoded_count = 0
+    for row in ordered:
+        if row.get("triage") in ("promising", "maybe") and row.get("venue") and row.get("locality"):
+            row["geolocation"] = geocode_venue(row.get("venue"), row.get("locality"))
+            if row["geolocation"].get("status") == "matches_found":
+                geocoded_count += 1
+            time.sleep(1.1)
+        else:
+            row["geolocation"] = {"status": "skipped_no_explicit_venue", "query": row.get("venue_search_query"), "candidates": []}
+
     counts = {}
     for row in ordered:
         key = row.get("triage", "unprocessed")
         counts[key] = counts.get(key, 0) + 1
     report = {
-        "schema_version": 1,
+        "schema_version": 2,
         "created_at": datetime.now(timezone.utc).isoformat(),
         "source_collected_at": source.get("collected_at"),
         "model": MODEL,
@@ -226,7 +256,8 @@ def main():
         "complete": len(ordered) == len(candidates) and all(x.get("triage") != "unprocessed" for x in ordered),
         "status": "complete" if not quota_error and all(x.get("triage") != "unprocessed" for x in ordered) else "partial",
         "error": quota_error,
-        "important": "AI triage only. No source verification, venue validation, coordinate verification, or publication approval is performed.",
+        "geolocation_matches_found": geocoded_count,
+        "important": "Gemini triage plus OSM/Nominatim venue search candidates only. Geocoder matches are unverified suggestions; no source verification, exact venue confirmation, coordinate approval, or publication approval is performed.",
         "results": ordered,
     }
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
