@@ -22,6 +22,7 @@ CACHE = ROOT / "candidates" / "gemini_triage_cache.json"
 MODEL = os.getenv("GEMINI_MODEL", "gemini-2.5-flash-lite")
 BATCH_SIZE = int(os.getenv("GEMINI_BATCH_SIZE", "10"))
 WAVE_SIZE = int(os.getenv("GEMINI_WAVE_SIZE", "50"))
+SHARD_SIZE = int(os.getenv("GEMINI_SHARD_SIZE", "50"))
 WAVE_PAUSE_SECONDS = float(os.getenv("GEMINI_WAVE_PAUSE_SECONDS", "20"))
 MAX_CHARS = int(os.getenv("GEMINI_MAX_ARTICLE_CHARS", "4200"))
 PAUSE_SECONDS = float(os.getenv("GEMINI_PAUSE_SECONDS", "4.5"))
@@ -197,15 +198,39 @@ def geocode_venue(venue, locality, search_query=None):
     }
 
 def main():
-    if not API_KEY:
+    merge_mode = os.getenv("GEMINI_MERGE_SHARDS") == "1"
+    shard_value = os.getenv("GEMINI_SHARD_INDEX")
+    shard_index = int(shard_value) if shard_value is not None else None
+    if not API_KEY and not merge_mode:
         raise SystemExit("GEMINI_API_KEY is missing; no candidates were processed.")
     source = load_json(INPUT, {})
-    candidates = source.get("candidates", [])
-    if not isinstance(candidates, list) or not candidates:
+    all_candidates = source.get("candidates", [])
+    if not isinstance(all_candidates, list) or not all_candidates:
         raise SystemExit("Candidate feed is missing or empty; refusing to create an empty triage.")
+    candidates = all_candidates
+    if shard_index is not None:
+        start = shard_index * SHARD_SIZE
+        candidates = all_candidates[start:start + SHARD_SIZE]
+        print(f"Shard {shard_index}: candidates {start + 1}-{start + len(candidates)} of {len(all_candidates)}", flush=True)
     cache = load_json(CACHE, {})
     if not isinstance(cache, dict):
         cache = {}
+
+    # The merge job imports only successful, fingerprint-matching shard results.
+    # A missing or failed shard remains unprocessed and is retried next run.
+    if merge_mode:
+        source_by_id = {candidate_id(item): item for item in all_candidates}
+        shard_dir = ROOT / "gemini-shards"
+        for shard_path in sorted(shard_dir.glob("shard-*.json")):
+            shard = load_json(shard_path, {})
+            shard_cache = shard.get("cache", {}) if isinstance(shard, dict) else {}
+            for cid, entry in shard_cache.items():
+                item = source_by_id.get(cid)
+                if not item or not isinstance(entry, dict):
+                    continue
+                if entry.get("fingerprint") == fingerprint(item) and entry.get("result"):
+                    cache[cid] = entry
+        print(f"Merged valid results from {len(list(shard_dir.glob('shard-*.json')))} shard artifact(s).", flush=True)
     records = {}
     pending = []
     for item in candidates:
@@ -214,7 +239,7 @@ def main():
         old = cache.get(cid)
         if isinstance(old, dict) and old.get("fingerprint") == fp and old.get("result"):
             records[cid] = old["result"]
-        else:
+        elif not merge_mode:
             pending.append((cid, fp, item))
 
     processed_now = 0
@@ -280,6 +305,37 @@ def main():
         batch_errors = still_failed
 
     quota_error = " | ".join(batch_errors) if batch_errors else None
+
+    # Each matrix worker writes its own durable artifact before exiting. The
+    # artifact is uploaded even when this worker reports a partial failure.
+    if shard_index is not None:
+        shard_cache = {
+            candidate_id(item): cache[candidate_id(item)]
+            for item in candidates
+            if candidate_id(item) in cache
+            and cache[candidate_id(item)].get("fingerprint") == fingerprint(item)
+        }
+        shard_dir = ROOT / "gemini-shards"
+        shard_dir.mkdir(parents=True, exist_ok=True)
+        shard_path = shard_dir / f"shard-{shard_index:02d}.json"
+        shard_report = {
+            "shard_index": shard_index,
+            "start": shard_index * SHARD_SIZE,
+            "candidate_count": len(candidates),
+            "source_candidate_total": len(all_candidates),
+            "processed_this_run": processed_now,
+            "cached_or_processed": len(shard_cache),
+            "failed_batches": batch_errors,
+            "cache": shard_cache,
+        }
+        shard_path.write_text(json.dumps(shard_report, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+        print(json.dumps({k: shard_report[k] for k in (
+            "shard_index", "candidate_count", "processed_this_run",
+            "cached_or_processed", "failed_batches"
+        )}, ensure_ascii=False), flush=True)
+        if quota_error:
+            raise SystemExit("Shard partially failed; successful results were saved for merge.")
+        return
 
     ordered = []
     for item in candidates:
