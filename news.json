@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T14:05:00.000Z",
+  "last_updated": "2026-12-09T14:04:00.000Z",
   "articles": [
     {
       "id": "taroudant-mokhtar-soussi-scanner-equipment-2026-12-09",
@@ -72,6 +72,18 @@
       "date": "2026-12-09",
       "source_name": "LeBrief (MAP)",
       "url": "https://ar.lebrief.ma/11977-%D8%B9%D9%85%D9%84%D9%8A%D8%A9-%D9%86%D9%88%D8%B9%D9%8A%D8%A9-%D8%A8%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89-20-%D8%BA%D8%B4%D8%AA-%D8%A8%D8%A3%D8%B2%D8%B1%D9%88/"
+    },
+    {
+      "id": "berkane-rsb-far-match-municipal-stadium-2026-12-09",
+      "title": "Berkane Hosts FAR Rabat at Municipal Stadium in Rescheduled League Fixture",
+      "summary": "Sport7 reports that Renaissance Sportive de Berkane hosts FAR Rabat at Stade Municipal de Berkane in a rescheduled Botola Pro fixture on 9 December 2026. The match is a local league event at the club’s home ground in Berkane.",
+      "category": "Sports",
+      "city": "Stade Municipal de Berkane, Berkane",
+      "lat": 34.92721,
+      "lng": -2.32639,
+      "date": "2026-12-09",
+      "source_name": "Sport7",
+      "url": "https://www.sport7.ma/%D9%86%D9%87%D8%B6%D8%A9-%D8%A8%D8%B1%D9%83%D8%A7%D9%86-%D9%8A%D8%B3%D8%AA%D8%B6%D9%8A%D9%81-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D9%85%D9%84%D9%83%D9%8A-%D9%81%D9%8A-%D9%82%D9%85%D8%A9-%D9%85/"
     }
   ]
 }
