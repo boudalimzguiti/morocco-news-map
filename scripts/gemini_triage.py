@@ -140,21 +140,61 @@ def call_gemini(batch):
             raise RuntimeError("Gemini network failure: " + str(exc))
     raise RuntimeError("Gemini request retries exhausted")
 
-def geocode_venue(venue, locality):
-    """Return OSM search candidates; never select or approve coordinates automatically."""
-    if not venue or not locality:
-        return {"status": "skipped_missing_venue_or_locality", "query": None, "candidates": []}
-    query = str(venue) + ", " + str(locality) + ", Morocco"
-    params = urllib.parse.urlencode({"q": query, "format": "jsonv2", "limit": 5, "countrycodes": "ma", "addressdetails": 1})
-    req = urllib.request.Request("https://nominatim.openstreetmap.org/search?" + params, headers={"User-Agent": "MoroccoNewsMap/1.0 (public news map geolocation)"})
-    try:
-        with urllib.request.urlopen(req, timeout=25) as response:
-            payload = json.loads(response.read().decode("utf-8"))
-        rows = payload if isinstance(payload, list) else []
-        matches = [{"lat": x.get("lat"), "lng": x.get("lon"), "display_name": x.get("display_name"), "osm_type": x.get("osm_type"), "osm_id": x.get("osm_id"), "category": x.get("category"), "type": x.get("type"), "importance": x.get("importance")} for x in rows if isinstance(x, dict)]
-        return {"status": "matches_found" if matches else "no_match", "query": query, "candidates": matches}
-    except Exception as exc:
-        return {"status": "geocoder_error", "query": query, "error": str(exc), "candidates": []}
+def geocode_venue(venue, locality, search_query=None):
+    """Search OSM using venue evidence; return suggestions, never auto-approve coordinates."""
+    venue = str(venue).strip() if venue else ""
+    locality = str(locality).strip() if locality else ""
+    suggested = str(search_query).strip() if search_query else ""
+    if not venue and not suggested:
+        return {"status": "skipped_no_named_venue", "query": None, "queries_attempted": [], "candidates": []}
+
+    queries = []
+    if venue and locality:
+        queries.append(f"{venue}, {locality}, Morocco")
+    if suggested:
+        queries.append(suggested if "morocco" in suggested.lower() else suggested + ", Morocco")
+    if venue:
+        queries.append(f"{venue}, Morocco")
+    queries = list(dict.fromkeys(q for q in queries if q))
+    matches = []
+    errors = []
+    for index, query in enumerate(queries):
+        if index:
+            # Public Nominatim policy: keep requests sequential and at least one second apart.
+            time.sleep(1.1)
+        params = urllib.parse.urlencode({
+            "q": query, "format": "jsonv2", "limit": 5,
+            "countrycodes": "ma", "addressdetails": 1
+        })
+        req = urllib.request.Request(
+            "https://nominatim.openstreetmap.org/search?" + params,
+            headers={"User-Agent": "MoroccoNewsMap/1.0 (public news map geolocation)"}
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=25) as response:
+                payload = json.loads(response.read().decode("utf-8"))
+            rows = payload if isinstance(payload, list) else []
+            for item in rows:
+                if not isinstance(item, dict):
+                    continue
+                candidate = {
+                    "lat": item.get("lat"), "lng": item.get("lon"),
+                    "display_name": item.get("display_name"),
+                    "osm_type": item.get("osm_type"), "osm_id": item.get("osm_id"),
+                    "category": item.get("category"), "type": item.get("type"),
+                    "importance": item.get("importance"), "matched_query": query
+                }
+                identity = (candidate["osm_type"], candidate["osm_id"], candidate["lat"], candidate["lng"])
+                if not any((x["osm_type"], x["osm_id"], x["lat"], x["lng"]) == identity for x in matches):
+                    matches.append(candidate)
+        except Exception as exc:
+            errors.append({"query": query, "error": str(exc)[:300]})
+
+    status = "matches_found" if matches else ("geocoder_error" if errors else "no_match")
+    return {
+        "status": status, "query": queries[0] if queries else None,
+        "queries_attempted": queries, "candidates": matches, "errors": errors
+    }
 
 def main():
     if not API_KEY:
@@ -268,17 +308,28 @@ def main():
                 "reason": "Not reached because of API quota, rate limit, or request failure"
             })
 
-    # Gemini extracts venue names; Nominatim returns candidate matches only.
-    # A separate editorial check must confirm the exact match before publication.
+    # Gemini extracts venue names and may suggest a venue query. Search a named
+    # venue even when the article omits a separate locality field; never geocode
+    # a locality alone because that would risk publishing a city-centre pin.
+    # OSM results remain unverified suggestions, not publication approval.
     geocoded_count = 0
+    geolocation_attempts = 0
     for row in ordered:
-        if row.get("triage") in ("promising", "maybe") and row.get("venue") and row.get("locality"):
-            row["geolocation"] = geocode_venue(row.get("venue"), row.get("locality"))
+        venue = row.get("venue")
+        venue_query = row.get("venue_search_query")
+        if row.get("triage") in ("promising", "maybe") and (venue or venue_query):
+            geolocation_attempts += 1
+            row["geolocation"] = geocode_venue(venue, row.get("locality"), venue_query)
             if row["geolocation"].get("status") == "matches_found":
                 geocoded_count += 1
             time.sleep(1.1)
         else:
-            row["geolocation"] = {"status": "skipped_no_explicit_venue", "query": row.get("venue_search_query"), "candidates": []}
+            row["geolocation"] = {
+                "status": "skipped_no_named_venue",
+                "query": None,
+                "queries_attempted": [],
+                "candidates": []
+            }
 
     counts = {}
     for row in ordered:
@@ -299,6 +350,7 @@ def main():
         "wave_size": WAVE_SIZE,
         "batch_size": BATCH_SIZE,
         "failed_batches": batch_errors,
+        "geolocation_attempts": geolocation_attempts,
         "geolocation_matches_found": geocoded_count,
         "important": "Gemini triage plus OSM/Nominatim venue search candidates only. Geocoder matches are unverified suggestions; no source verification, exact venue confirmation, coordinate approval, or publication approval is performed.",
         "results": ordered,
