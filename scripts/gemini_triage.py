@@ -215,6 +215,7 @@ def main():
     cache = load_json(CACHE, {})
     if not isinstance(cache, dict):
         cache = {}
+    preexisting_cache = dict(cache)
 
     # The merge job imports only successful, fingerprint-matching shard results.
     # A missing or failed shard remains unprocessed and is retried next run.
@@ -247,6 +248,15 @@ def main():
         elif not merge_mode:
             pending.append((cid, fp, item))
 
+    reused_cached_results = (
+        sum(
+            1 for item in candidates
+            if isinstance(preexisting_cache.get(candidate_id(item)), dict)
+            and preexisting_cache[candidate_id(item)].get("fingerprint") == fingerprint(item)
+            and preexisting_cache[candidate_id(item)].get("result")
+        )
+        if merge_mode else len(candidates) - len(pending)
+    )
     processed_now = 0
     failed_batches = []
 
@@ -401,7 +411,7 @@ def main():
         "source_collected_at": source.get("collected_at"),
         "model": MODEL,
         "candidate_total": len(candidates),
-        "reused_cached_results": len(candidates) - len(pending),
+        "reused_cached_results": reused_cached_results,
         "newly_processed_this_run": processed_now + shard_processed_this_run,
         "triage_counts": counts,
         "complete": len(ordered) == len(candidates) and all(x.get("triage") != "unprocessed" for x in ordered),
