@@ -328,7 +328,7 @@ def main():
             "failed_batches": batch_errors,
             "cache": shard_cache,
         }
-        shard_path.write_text(json.dumps(shard_report, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+        shard_path.write_text(json.dumps(shard_report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         print(json.dumps({k: shard_report[k] for k in (
             "shard_index", "candidate_count", "processed_this_run",
             "cached_or_processed", "failed_batches"
