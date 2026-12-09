@@ -41,6 +41,9 @@ jobs:
         with:
           python-version: "3.x"
 
+      - name: Validate Python syntax
+        run: python -m py_compile scripts/gemini_triage.py
+
       - name: Run one resumable Gemini shard
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -51,7 +54,7 @@ jobs:
           GEMINI_WAVE_SIZE: "50"
           GEMINI_WAVE_PAUSE_SECONDS: "20"
           GEMINI_MAX_ARTICLE_CHARS: "4200"
-          GEMINI_PAUSE_SECONDS: "4.5"
+          GEMINI_PAUSE_SECONDS: "7"
         run: python scripts/gemini_triage.py
 
       - name: Upload this shard's successful results
@@ -87,6 +90,9 @@ jobs:
           pattern: gemini-shard-*
           path: gemini-shards
           merge-multiple: true
+
+      - name: Validate Python syntax
+        run: python -m py_compile scripts/gemini_triage.py
 
       - name: Merge saved results, retry status and venue suggestions
         env:
