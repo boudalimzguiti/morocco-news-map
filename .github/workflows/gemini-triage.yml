@@ -33,7 +33,7 @@ jobs:
       - name: Run batched Gemini triage
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODEL: gemini-2.5-flash-lite
+          GEMINI_MODEL: gemini-3.5-flash-lite
           GEMINI_BATCH_SIZE: "10"
           GEMINI_MAX_ARTICLE_CHARS: "4200"
           GEMINI_PAUSE_SECONDS: "4.5"
