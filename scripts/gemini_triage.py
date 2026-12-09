@@ -148,7 +148,8 @@ def geocode_venue(venue, locality):
     try:
         with urllib.request.urlopen(req, timeout=25) as response:
             payload = json.loads(response.read().decode("utf-8"))
-        matches = [{"lat": x.get("lat"), "lng": x.get("lon"), "display_name": x.get("display_name"), "osm_type": x.get("osm_type"), "osm_id": x.get("osm_id"), "category": x.get("category"), "type": x.get("type"), "importance": x.get("importance")} for x in payload if isinstance(payload, list)]
+        rows = payload if isinstance(payload, list) else []
+        matches = [{"lat": x.get("lat"), "lng": x.get("lon"), "display_name": x.get("display_name"), "osm_type": x.get("osm_type"), "osm_id": x.get("osm_id"), "category": x.get("category"), "type": x.get("type"), "importance": x.get("importance")} for x in rows if isinstance(x, dict)]
         return {"status": "matches_found" if matches else "no_match", "query": query, "candidates": matches}
     except Exception as exc:
         return {"status": "geocoder_error", "query": query, "error": str(exc), "candidates": []}
