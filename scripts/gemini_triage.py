@@ -218,11 +218,15 @@ def main():
 
     # The merge job imports only successful, fingerprint-matching shard results.
     # A missing or failed shard remains unprocessed and is retried next run.
+    shard_processed_this_run = 0
     if merge_mode:
         source_by_id = {candidate_id(item): item for item in all_candidates}
         shard_dir = ROOT / "gemini-shards"
         for shard_path in sorted(shard_dir.glob("shard-*.json")):
             shard = load_json(shard_path, {})
+            if isinstance(shard, dict):
+                shard_processed_this_run += int(shard.get("processed_this_run", 0) or 0)
+                batch_errors.extend(str(x) for x in shard.get("failed_batches", []))
             shard_cache = shard.get("cache", {}) if isinstance(shard, dict) else {}
             for cid, entry in shard_cache.items():
                 item = source_by_id.get(cid)
@@ -398,7 +402,7 @@ def main():
         "model": MODEL,
         "candidate_total": len(candidates),
         "reused_cached_results": len(candidates) - len(pending),
-        "newly_processed_this_run": processed_now,
+        "newly_processed_this_run": processed_now + shard_processed_this_run,
         "triage_counts": counts,
         "complete": len(ordered) == len(candidates) and all(x.get("triage") != "unprocessed" for x in ordered),
         "status": "complete" if not quota_error and all(x.get("triage") != "unprocessed" for x in ordered) else "partial",
