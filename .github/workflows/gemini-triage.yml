@@ -13,6 +13,7 @@ on:
 
 permissions:
   contents: write
+  actions: read
 
 concurrency:
   group: morocco-news-gemini-triage
@@ -20,7 +21,51 @@ concurrency:
 
 jobs:
   triage:
-    if: github.event_name == 'workflow_dispatch' || github.event_name == 'push' || github.event.workflow_run.conclusion == 'success'
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+    steps:
+      - name: Check out latest main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: true
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Run one resumable Gemini shard
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: gemini-3.5-flash-lite
+          GEMINI_BATCH_SIZE: "10"
+          GEMINI_SHARD_SIZE: "50"
+          GEMINI_SHARD_INDEX: ${{ matrix.shard }}
+          GEMINI_WAVE_SIZE: "50"
+          GEMINI_WAVE_PAUSE_SECONDS: "20"
+          GEMINI_MAX_ARTICLE_CHARS: "4200"
+          GEMINI_PAUSE_SECONDS: "4.5"
+        run: python scripts/gemini_triage.py
+
+      - name: Upload this shard's successful results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: gemini-shard-${{ matrix.shard }}
+          path: gemini-shards/shard-${{ format('{0:02d}', matrix.shard) }}.json
+          if-no-files-found: warn
+          retention-days: 7
+
+  merge:
+    if: always() && (github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success')
+    needs: [triage]
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
@@ -35,25 +80,27 @@ jobs:
         with:
           python-version: "3.x"
 
-      - name: Run batched Gemini triage
+      - name: Download every available shard result
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          pattern: gemini-shard-*
+          path: gemini-shards
+          merge-multiple: true
+
+      - name: Merge saved results, retry status and venue suggestions
         env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODEL: gemini-3.5-flash-lite
-          GEMINI_BATCH_SIZE: "10"
-          GEMINI_WAVE_SIZE: "50"
-          GEMINI_WAVE_PAUSE_SECONDS: "20"
-          GEMINI_MAX_ARTICLE_CHARS: "4200"
-          GEMINI_PAUSE_SECONDS: "4.5"
+          GEMINI_MERGE_SHARDS: "1"
         run: python scripts/gemini_triage.py
 
-      - name: Commit triage ledger and resumable cache
+      - name: Commit merged ledger and resumable cache
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add candidates/gemini_triage_latest.json candidates/gemini_triage_cache.json
           if git diff --cached --quiet; then
-            echo "Gemini triage output unchanged; no commit needed."
+            echo "Merged Gemini output unchanged; no commit needed."
           else
-            git commit -m "Add Gemini candidate triage ledger"
+            git commit -m "Merge resumable Gemini candidate triage"
             git push origin HEAD:main
           fi
