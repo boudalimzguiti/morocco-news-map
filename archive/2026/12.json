@@ -1,7 +1,7 @@
 {
   "year": 2026,
   "month": "12",
-  "archived_at": "2026-12-09T13:55:00.000Z",
+  "archived_at": "2026-12-09T14:05:00.000Z",
   "articles": [
     {
       "id": "agadir-stade-adrar-fifa-inspection",
@@ -206,6 +206,42 @@
       "date": "2026-12-09",
       "source_name": "LeBrief (MAP)",
       "url": "https://ar.lebrief.ma/11977-%D8%B9%D9%85%D9%84%D9%8A%D8%A9-%D9%86%D9%88%D8%B9%D9%8A%D8%A9-%D8%A8%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89-20-%D8%BA%D8%B4%D8%AA-%D8%A8%D8%A3%D8%B2%D8%B1%D9%88/"
+    },
+    {
+      "id": "taroudant-mokhtar-soussi-scanner-equipment-2026-12-09",
+      "title": "Taroudant Residents Call for a Second CT Scanner at Mokhtar Soussi Hospital",
+      "summary": "Local groups have called for a second CT scanner at Taroudant’s provincial Mokhtar Soussi Hospital, which currently relies on a single machine to serve patients across the province. They warn that breakdowns can interrupt urgent diagnostics and force patients to seek costly private alternatives.",
+      "category": "Society",
+      "city": "Taroudant",
+      "lat": 30.473611,
+      "lng": -8.875722,
+      "date": "2026-12-09",
+      "source_name": "Agadir24",
+      "url": "https://agadir24.info/page/8535"
+    },
+    {
+      "id": "agadir-mein-schiff-relax-port-call-2026-12-08",
+      "title": "Mein Schiff Relax Makes a 14-Hour Cruise Stop at Agadir Port",
+      "summary": "The 333-metre Mein Schiff Relax called at Agadir Port on 8 December during an international cruise linking the Canary Islands and Morocco. The stop made Agadir the route’s only Moroccan port of call and offered passengers an opportunity to visit the city and its surroundings.",
+      "category": "Economy",
+      "city": "Agadir",
+      "lat": 30.4221,
+      "lng": -9.6359,
+      "date": "2026-12-09",
+      "source_name": "Agadir24",
+      "url": "https://agadir24.info/%D8%B9%D9%85%D9%84%D8%A7%D9%82%D8%A9-%D8%A7%D9%84%D8%A8%D8%AD%D8%A7%D8%B1-%D8%AA%D8%AD%D8%B7-%D8%A7%D9%84%D8%B1%D8%AD%D8%A7%D9%84-%D8%A8%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D8%B1-%D8%B3%D9%81%D9%8A%D9%86.html"
+    },
+    {
+      "id": "casablanca-mottex-international-tourism-expo-2026-12-09",
+      "title": "Casablanca Hosts Its First International Travel and Tourism Expo",
+      "summary": "The first edition of the Morocco Travel and Tourism Expo opened at the Foire Internationale de Casablanca on 8 December and runs through 10 December 2026. More than 80 exhibitors from seven countries are participating in the event, which focuses on tourism-sector development and international business connections.",
+      "category": "Economy",
+      "city": "Casablanca",
+      "lat": 33.60452245,
+      "lng": -7.62940491,
+      "date": "2026-12-09",
+      "source_name": "LeBrief",
+      "url": "https://www.lebrief.ma/100176111-casablanca-salon-international-du-voyage/"
     }
   ]
 }
