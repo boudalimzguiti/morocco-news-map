@@ -21,6 +21,8 @@ OUTPUT = ROOT / "candidates" / "gemini_triage_latest.json"
 CACHE = ROOT / "candidates" / "gemini_triage_cache.json"
 MODEL = os.getenv("GEMINI_MODEL", "gemini-2.5-flash-lite")
 BATCH_SIZE = int(os.getenv("GEMINI_BATCH_SIZE", "10"))
+WAVE_SIZE = int(os.getenv("GEMINI_WAVE_SIZE", "50"))
+WAVE_PAUSE_SECONDS = float(os.getenv("GEMINI_WAVE_PAUSE_SECONDS", "20"))
 MAX_CHARS = int(os.getenv("GEMINI_MAX_ARTICLE_CHARS", "4200"))
 PAUSE_SECONDS = float(os.getenv("GEMINI_PAUSE_SECONDS", "4.5"))
 API_KEY = os.getenv("GEMINI_API_KEY")
@@ -110,7 +112,7 @@ def call_gemini(batch):
         "Content-Type": "application/json", "x-goog-api-key": API_KEY,
         "User-Agent": "MoroccoNewsMapGeminiTriage/1.0"
     }, method="POST")
-    for attempt in range(4):
+    for attempt in range(3):
         try:
             with urllib.request.urlopen(req, timeout=90) as response:
                 payload = json.loads(response.read().decode("utf-8"))
@@ -126,13 +128,13 @@ def call_gemini(batch):
                 retry = exc.headers.get("Retry-After")
                 if retry and retry.isdigit() and int(retry) > 180:
                     raise RuntimeError("Gemini quota/rate limit reached: " + detail)
-                if attempt < 3:
-                    delay = min(90, int(retry) if retry and retry.isdigit() else 20 * (2 ** attempt))
+                if attempt < 2:
+                    delay = min(60, int(retry) if retry and retry.isdigit() else 15 * (2 ** attempt))
                     time.sleep(delay + random.random())
                     continue
             raise RuntimeError(f"Gemini HTTP {exc.code}: {detail}")
         except (urllib.error.URLError, TimeoutError) as exc:
-            if attempt < 3:
+            if attempt < 2:
                 time.sleep(8 * (attempt + 1))
                 continue
             raise RuntimeError("Gemini network failure: " + str(exc))
@@ -176,31 +178,68 @@ def main():
             pending.append((cid, fp, item))
 
     processed_now = 0
-    quota_error = None
-    for start in range(0, len(pending), BATCH_SIZE):
-        batch_items = pending[start:start + BATCH_SIZE]
+    batch_errors = []
+    failed_batches = []
+
+    def process_batch(batch_items, wave_number, batch_number, retry_pass=False):
+        nonlocal processed_now
+        label = f"wave {wave_number}, batch {batch_number}" + (" (recovery)" if retry_pass else "")
+        print(f"Starting {label}: {len(batch_items)} candidates", flush=True)
         payload = [prepare(item) for _, _, item in batch_items]
-        try:
-            results = call_gemini(payload)
-            by_id = {str(x.get("candidate_id")): x for x in results if isinstance(x, dict)}
-            for cid, fp, item in batch_items:
-                result = by_id.get(cid)
-                if not result:
-                    result = {
-                        "candidate_id": cid, "triage": "maybe", "event_type": None,
-                        "event_summary": None, "event_date": None, "locality": None,
-                        "venue": None, "evidence_quote": None,
-                        "reason": "Gemini omitted this candidate; requires manual review",
-                        "confidence": 0, "needs_location_research": True,
-                    }
-                result["candidate_id"] = cid
-                records[cid] = result
-                cache[cid] = {"fingerprint": fp, "result": result}
-            processed_now += len(batch_items)
-            time.sleep(PAUSE_SECONDS)
-        except Exception as exc:
-            quota_error = str(exc)
-            break
+        results = call_gemini(payload)
+        by_id = {str(x.get("candidate_id")): x for x in results if isinstance(x, dict)}
+        for cid, fp, item in batch_items:
+            result = by_id.get(cid)
+            if not result:
+                result = {
+                    "candidate_id": cid, "triage": "maybe", "event_type": None,
+                    "event_summary": None, "event_date": None, "locality": None,
+                    "venue": None, "evidence_quote": None,
+                    "reason": "Gemini omitted this candidate; requires manual review",
+                    "confidence": 0, "needs_location_research": True,
+                }
+            result["candidate_id"] = cid
+            records[cid] = result
+            cache[cid] = {"fingerprint": fp, "result": result}
+        processed_now += len(batch_items)
+        print(f"Finished {label}: {len(batch_items)} candidates", flush=True)
+
+    # Process the queue in waves (50 candidates by default), with sequential
+    # requests inside each wave to respect free-tier rate limits.
+    waves = [pending[i:i + WAVE_SIZE] for i in range(0, len(pending), WAVE_SIZE)]
+    for wave_index, wave_items in enumerate(waves, start=1):
+        batches = [wave_items[i:i + BATCH_SIZE] for i in range(0, len(wave_items), BATCH_SIZE)]
+        print(f"\n=== Gemini wave {wave_index}/{len(waves)}: {len(wave_items)} candidates ===", flush=True)
+        for batch_index, batch_items in enumerate(batches, start=1):
+            try:
+                process_batch(batch_items, wave_index, batch_index)
+                time.sleep(PAUSE_SECONDS)
+            except Exception as exc:
+                message = f"wave {wave_index}, batch {batch_index}: {exc}"
+                print("BATCH FAILED; continuing queue: " + message, flush=True)
+                batch_errors.append(message)
+                failed_batches.append((wave_index, batch_index, batch_items))
+        if wave_index < len(waves):
+            print(f"Wave {wave_index} complete; cooling down {WAVE_PAUSE_SECONDS}s.", flush=True)
+            time.sleep(WAVE_PAUSE_SECONDS)
+
+    # Give failed batches one separate recovery pass after a cooldown. A failed
+    # batch never blocks later batches; anything still failing remains resumable.
+    if failed_batches:
+        print(f"\n=== Recovery wave: retrying {len(failed_batches)} failed batches ===", flush=True)
+        time.sleep(45)
+        still_failed = []
+        for retry_index, (original_wave, original_batch, batch_items) in enumerate(failed_batches, start=1):
+            try:
+                process_batch(batch_items, original_wave, original_batch, retry_pass=True)
+                time.sleep(PAUSE_SECONDS)
+            except Exception as exc:
+                message = f"recovery for wave {original_wave}, batch {original_batch}: {exc}"
+                print("RECOVERY FAILED; leaving candidates resumable: " + message, flush=True)
+                still_failed.append(message)
+        batch_errors = still_failed
+
+    quota_error = " | ".join(batch_errors) if batch_errors else None
 
     ordered = []
     for item in candidates:
@@ -257,6 +296,9 @@ def main():
         "complete": len(ordered) == len(candidates) and all(x.get("triage") != "unprocessed" for x in ordered),
         "status": "complete" if not quota_error and all(x.get("triage") != "unprocessed" for x in ordered) else "partial",
         "error": quota_error,
+        "wave_size": WAVE_SIZE,
+        "batch_size": BATCH_SIZE,
+        "failed_batches": batch_errors,
         "geolocation_matches_found": geocoded_count,
         "important": "Gemini triage plus OSM/Nominatim venue search candidates only. Geocoder matches are unverified suggestions; no source verification, exact venue confirmation, coordinate approval, or publication approval is performed.",
         "results": ordered,
@@ -266,7 +308,7 @@ def main():
     CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps({k: report[k] for k in (
         "source_collected_at", "model", "candidate_total", "reused_cached_results",
-        "newly_processed_this_run", "triage_counts", "complete", "status", "error"
+        "newly_processed_this_run", "wave_size", "batch_size", "triage_counts", "complete", "status", "error"
     )}, ensure_ascii=False))
     # Partial results are deliberately saved and committed; don't hide quota exhaustion.
     if quota_error:
