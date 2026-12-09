@@ -219,6 +219,7 @@ def main():
     # The merge job imports only successful, fingerprint-matching shard results.
     # A missing or failed shard remains unprocessed and is retried next run.
     shard_processed_this_run = 0
+    batch_errors = []
     if merge_mode:
         source_by_id = {candidate_id(item): item for item in all_candidates}
         shard_dir = ROOT / "gemini-shards"
@@ -247,7 +248,6 @@ def main():
             pending.append((cid, fp, item))
 
     processed_now = 0
-    batch_errors = []
     failed_batches = []
 
     def process_batch(batch_items, wave_number, batch_number, retry_pass=False):
