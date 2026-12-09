@@ -20,15 +20,45 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  triage:
+  prepare:
     if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    outputs:
+      shard_matrix: ${{ steps.matrix.outputs.shard_matrix }}
+    steps:
+      - name: Check out latest main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Build one-job-per-request matrix
+        id: matrix
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+
+          source = json.loads(Path("candidates/latest.json").read_text(encoding="utf-8"))
+          candidates = source.get("candidates", [])
+          if not isinstance(candidates, list) or not candidates:
+              raise SystemExit("Candidate feed is empty; refusing to start an empty triage.")
+          batch_size = 10
+          count = (len(candidates) + batch_size - 1) // batch_size
+          matrix = {"shard": list(range(count))}
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
+              output.write("shard_matrix=" + json.dumps(matrix) + "\n")
+          print(json.dumps({"candidate_count": len(candidates), "batch_size": batch_size, "jobs": count}))
+
+  triage:
+    needs: [prepare]
+    if: needs.prepare.result == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
     strategy:
       fail-fast: false
       max-parallel: 1
-      matrix:
-        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+      matrix: ${{ fromJSON(needs.prepare.outputs.shard_matrix) }}
     steps:
       - name: Check out latest main
         uses: actions/checkout@v4
@@ -44,20 +74,20 @@ jobs:
       - name: Validate Python syntax
         run: python -m py_compile scripts/gemini_triage.py
 
-      - name: Run one resumable Gemini shard
+      - name: Triage one independent 10-candidate batch
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: gemini-3.5-flash-lite
           GEMINI_BATCH_SIZE: "10"
-          GEMINI_SHARD_SIZE: "50"
+          GEMINI_SHARD_SIZE: "10"
           GEMINI_SHARD_INDEX: ${{ matrix.shard }}
-          GEMINI_WAVE_SIZE: "50"
-          GEMINI_WAVE_PAUSE_SECONDS: "20"
+          GEMINI_WAVE_SIZE: "10"
+          GEMINI_WAVE_PAUSE_SECONDS: "0"
           GEMINI_MAX_ARTICLE_CHARS: "4200"
-          GEMINI_PAUSE_SECONDS: "7"
+          GEMINI_PAUSE_SECONDS: "0"
         run: python scripts/gemini_triage.py
 
-      - name: Upload this shard's successful results
+      - name: Upload this batch's results immediately
         if: always()
         uses: actions/upload-artifact@v4
         with:
@@ -67,8 +97,8 @@ jobs:
           retention-days: 7
 
   merge:
-    if: always() && (github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success')
-    needs: [triage]
+    if: always() && needs.prepare.result == 'success' && (github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success')
+    needs: [prepare, triage]
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
@@ -83,7 +113,7 @@ jobs:
         with:
           python-version: "3.x"
 
-      - name: Download every available shard result
+      - name: Download every available batch result
         continue-on-error: true
         uses: actions/download-artifact@v4
         with:
