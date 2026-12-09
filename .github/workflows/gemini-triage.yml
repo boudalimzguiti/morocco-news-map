@@ -1,6 +1,11 @@
 name: Gemini Candidate Triage
 
 on:
+  push:
+    branches: ["main"]
+    paths:
+      - "scripts/gemini_triage.py"
+      - ".github/workflows/gemini-triage.yml"
   workflow_run:
     workflows: ["Collect Morocco News Candidates"]
     types: [completed]
