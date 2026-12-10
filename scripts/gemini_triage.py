@@ -273,6 +273,14 @@ def geocode_venue(venue, locality, search_query=None):
                         headers={"User-Agent": "MoroccoNewsMap/1.0 (Morocco local-news venue geolocation)"}
                     )
                     claims = detail.get("entities", {}).get(entity_id, {}).get("claims", {})
+                    # Do not accept a same-name entity outside Morocco.
+                    # Wikidata country (P17) must explicitly identify Morocco (Q1028).
+                    country_ids = {
+                        claim.get("mainsnak", {}).get("datavalue", {}).get("value", {}).get("id")
+                        for claim in claims.get("P17", [])
+                    }
+                    if "Q1028" not in country_ids:
+                        continue
                     for claim in claims.get("P625", []):
                         value = claim.get("mainsnak", {}).get("datavalue", {}).get("value", {})
                         candidate = _normalise_geo_candidate(
