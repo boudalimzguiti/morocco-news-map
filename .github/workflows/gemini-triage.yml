@@ -77,6 +77,7 @@ jobs:
       - name: Triage one independent 10-candidate batch
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GOOGLE_MAPS_API_KEY: ${{ secrets.GOOGLE_MAPS_API_KEY }}
           GEMINI_MODEL: gemini-3.5-flash-lite
           GEMINI_BATCH_SIZE: "10"
           GEMINI_SHARD_SIZE: "10"
@@ -127,13 +128,14 @@ jobs:
       - name: Merge saved results, retry status and venue suggestions
         env:
           GEMINI_MERGE_SHARDS: "1"
+          GOOGLE_MAPS_API_KEY: ${{ secrets.GOOGLE_MAPS_API_KEY }}
         run: python scripts/gemini_triage.py
 
       - name: Commit merged ledger and resumable cache
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add candidates/gemini_triage_latest.json candidates/gemini_triage_cache.json
+          git add candidates/gemini_triage_latest.json candidates/gemini_triage_cache.json data/morocco_venue_cache.json
           if git diff --cached --quiet; then
             echo "Merged Gemini output unchanged; no commit needed."
           else
