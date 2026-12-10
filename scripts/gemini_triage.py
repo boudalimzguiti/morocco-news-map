@@ -19,6 +19,8 @@ ROOT = Path(__file__).resolve().parents[1]
 INPUT = ROOT / "candidates" / "latest.json"
 OUTPUT = ROOT / "candidates" / "gemini_triage_latest.json"
 CACHE = ROOT / "candidates" / "gemini_triage_cache.json"
+VENUE_CACHE = ROOT / "data" / "morocco_venue_cache.json"
+GOOGLE_MAPS_API_KEY = os.getenv("GOOGLE_MAPS_API_KEY")
 MODEL = os.getenv("GEMINI_MODEL", "gemini-2.5-flash-lite")
 BATCH_SIZE = int(os.getenv("GEMINI_BATCH_SIZE", "10"))
 WAVE_SIZE = int(os.getenv("GEMINI_WAVE_SIZE", "50"))
@@ -187,6 +189,19 @@ def geocode_venue(venue, locality, search_query=None):
         queries.append(f"{venue}, Morocco")
     queries = list(dict.fromkeys(q for q in queries if q))
 
+    # Reuse successful venue lookups for up to 180 days. These remain suggestions.
+    cache_key = hashlib.sha256("|".join(x.casefold() for x in queries).encode("utf-8")).hexdigest()
+    venue_cache = load_json(VENUE_CACHE, {})
+    cached_entry = venue_cache.get(cache_key) if isinstance(venue_cache, dict) else None
+    if isinstance(cached_entry, dict) and cached_entry.get("candidates"):
+        try:
+            age_days = (datetime.now(timezone.utc) - datetime.fromisoformat(cached_entry["cached_at"])).total_seconds() / 86400
+        except Exception:
+            age_days = 9999
+        if 0 <= age_days <= 180:
+            return {**cached_entry["geolocation"], "status": "matches_found_cached",
+                    "cache_age_days": round(age_days, 1), "verification_required": True}
+
     matches, errors, providers_attempted = [], [], []
 
     # 1) Photon (Komoot): independent OSM-based search index, useful for
@@ -219,6 +234,42 @@ def geocode_venue(venue, locality, search_query=None):
             time.sleep(1.1)
         except Exception as exc:
             errors.append({"provider": "Photon", "query": query, "error": str(exc)[:300]})
+
+    # Optional Google Places (New), enabled only by a repository secret.
+    if GOOGLE_MAPS_API_KEY:
+        providers_attempted.append("Google Places")
+        for query in queries[:2]:
+            try:
+                body = json.dumps({"textQuery": query}).encode("utf-8")
+                request = urllib.request.Request(
+                    "https://places.googleapis.com/v1/places:searchText",
+                    data=body, method="POST",
+                    headers={
+                        "Content-Type": "application/json",
+                        "X-Goog-Api-Key": GOOGLE_MAPS_API_KEY,
+                        "X-Goog-FieldMask": "places.id,places.displayName,places.formattedAddress,places.location,places.types"
+                    }
+                )
+                with urllib.request.urlopen(request, timeout=25) as response:
+                    payload = json.loads(response.read().decode("utf-8"))
+                for place in payload.get("places", []):
+                    address = str(place.get("formattedAddress") or "")
+                    if not any(token in address.casefold() for token in ("morocco", "maroc", "المغرب")):
+                        continue
+                    location = place.get("location", {}) or {}
+                    display = (place.get("displayName", {}) or {}).get("text") or address
+                    candidate = _normalise_geo_candidate(
+                        location.get("latitude"), location.get("longitude"),
+                        display + (", " + address if address else ""),
+                        "Google Places", place_id=place.get("id"),
+                        formatted_address=address, types=place.get("types", []),
+                        matched_query=query
+                    )
+                    if candidate:
+                        matches.append(candidate)
+                time.sleep(0.2)
+            except Exception as exc:
+                errors.append({"provider": "Google Places", "query": query, "error": str(exc)[:300]})
 
     # 2) Nominatim: OSM's primary geocoder, retained as an independent index.
     providers_attempted.append("Nominatim")
@@ -310,12 +361,22 @@ def geocode_venue(venue, locality, search_query=None):
                 current.setdefault("provider_details", []).append(candidate["provider"])
     candidates = list(deduped.values())
     status = "matches_found" if candidates else ("geocoder_error" if errors else "no_match")
-    return {
+    geolocation = {
         "status": status, "query": queries[0] if queries else None,
         "queries_attempted": queries, "providers_attempted": providers_attempted,
         "candidates": candidates, "errors": errors,
         "verification_required": True
     }
+    if candidates:
+        venue_cache = venue_cache if isinstance(venue_cache, dict) else {}
+        venue_cache[cache_key] = {
+            "cached_at": datetime.now(timezone.utc).isoformat(),
+            "venue": venue, "locality": locality, "queries": queries,
+            "geolocation": geolocation, "approved": False
+        }
+        VENUE_CACHE.parent.mkdir(parents=True, exist_ok=True)
+        VENUE_CACHE.write_text(json.dumps(venue_cache, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    return geolocation
 
 def main():
     merge_mode = os.getenv("GEMINI_MERGE_SHARDS") == "1"
@@ -542,7 +603,7 @@ def main():
         "failed_batches": batch_errors,
         "geolocation_attempts": geolocation_attempts,
         "geolocation_matches_found": geocoded_count,
-        "important": "Gemini triage plus Photon, Nominatim, and Wikidata venue search candidates. Geocoder matches are unverified suggestions; no source verification, exact venue confirmation, coordinate approval, or publication approval is performed.",
+        "important": "Gemini triage plus Google Places (optional), Photon, Nominatim, and Wikidata venue search candidates. Geocoder matches are unverified suggestions; no source verification, exact venue confirmation, coordinate approval, or publication approval is performed.",
         "results": ordered,
     }
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
