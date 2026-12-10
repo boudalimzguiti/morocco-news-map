@@ -141,13 +141,42 @@ def call_gemini(batch):
             raise RuntimeError("Gemini network failure: " + str(exc))
     raise RuntimeError("Gemini request retries exhausted")
 
+def _http_json(url, headers=None, timeout=25):
+    request = urllib.request.Request(url, headers=headers or {
+        "User-Agent": "MoroccoNewsMap/1.0 (Morocco local-news venue geolocation)"
+    })
+    with urllib.request.urlopen(request, timeout=timeout) as response:
+        return json.loads(response.read().decode("utf-8"))
+
+
+def _normalise_geo_candidate(lat, lng, name, provider, **extra):
+    try:
+        lat_value, lng_value = float(lat), float(lng)
+    except (TypeError, ValueError):
+        return None
+    if not (-90 <= lat_value <= 90 and -180 <= lng_value <= 180):
+        return None
+    return {
+        "lat": lat_value, "lng": lng_value,
+        "display_name": str(name or "").strip(),
+        "provider": provider, **extra
+    }
+
+
 def geocode_venue(venue, locality, search_query=None):
-    """Search OSM using venue evidence; return suggestions, never auto-approve coordinates."""
+    """Find venue candidates across independent open geographic sources.
+
+    Results are suggestions only. They are never auto-approved or published.
+    """
     venue = str(venue).strip() if venue else ""
     locality = str(locality).strip() if locality else ""
     suggested = str(search_query).strip() if search_query else ""
     if not venue and not suggested:
-        return {"status": "skipped_no_named_venue", "query": None, "queries_attempted": [], "candidates": []}
+        return {
+            "status": "skipped_no_named_venue", "query": None,
+            "queries_attempted": [], "providers_attempted": [],
+            "candidates": [], "errors": []
+        }
 
     queries = []
     if venue and locality:
@@ -157,44 +186,127 @@ def geocode_venue(venue, locality, search_query=None):
     if venue:
         queries.append(f"{venue}, Morocco")
     queries = list(dict.fromkeys(q for q in queries if q))
-    matches = []
-    errors = []
-    for index, query in enumerate(queries):
-        if index:
-            # Public Nominatim policy: keep requests sequential and at least one second apart.
-            time.sleep(1.1)
-        params = urllib.parse.urlencode({
-            "q": query, "format": "jsonv2", "limit": 5,
-            "countrycodes": "ma", "addressdetails": 1
-        })
-        req = urllib.request.Request(
-            "https://nominatim.openstreetmap.org/search?" + params,
-            headers={"User-Agent": "MoroccoNewsMap/1.0 (public news map geolocation)"}
-        )
+
+    matches, errors, providers_attempted = [], [], []
+
+    # 1) Photon (Komoot): independent OSM-based search index, useful for
+    # alternate spellings and multilingual place-name matching.
+    providers_attempted.append("Photon")
+    for query in queries[:2]:
         try:
-            with urllib.request.urlopen(req, timeout=25) as response:
-                payload = json.loads(response.read().decode("utf-8"))
-            rows = payload if isinstance(payload, list) else []
-            for item in rows:
+            params = urllib.parse.urlencode({"q": query, "limit": 5, "lang": "en"})
+            payload = _http_json(
+                "https://photon.komoot.io/api/?" + params,
+                headers={"User-Agent": "MoroccoNewsMap/1.0 (Morocco local-news venue geolocation)"}
+            )
+            for feature in payload.get("features", []):
+                props = feature.get("properties", {}) or {}
+                coords = (feature.get("geometry", {}) or {}).get("coordinates", [])
+                if len(coords) < 2:
+                    continue
+                country = str(props.get("country") or "").lower()
+                if country and country not in ("morocco", "maroc", "المغرب"):
+                    continue
+                candidate = _normalise_geo_candidate(
+                    coords[1], coords[0],
+                    ", ".join(str(props.get(k)) for k in ("name", "street", "city", "state", "country") if props.get(k)),
+                    "Photon", matched_query=query,
+                    osm_type=props.get("osm_type"), osm_id=props.get("osm_id"),
+                    category=props.get("osm_value"), country=props.get("country")
+                )
+                if candidate:
+                    matches.append(candidate)
+            time.sleep(1.1)
+        except Exception as exc:
+            errors.append({"provider": "Photon", "query": query, "error": str(exc)[:300]})
+
+    # 2) Nominatim: OSM's primary geocoder, retained as an independent index.
+    providers_attempted.append("Nominatim")
+    for query in queries:
+        try:
+            params = urllib.parse.urlencode({
+                "q": query, "format": "jsonv2", "limit": 5,
+                "countrycodes": "ma", "addressdetails": 1
+            })
+            payload = _http_json(
+                "https://nominatim.openstreetmap.org/search?" + params,
+                headers={"User-Agent": "MoroccoNewsMap/1.0 (Morocco local-news venue geolocation)"}
+            )
+            for item in payload if isinstance(payload, list) else []:
                 if not isinstance(item, dict):
                     continue
-                candidate = {
-                    "lat": item.get("lat"), "lng": item.get("lon"),
-                    "display_name": item.get("display_name"),
-                    "osm_type": item.get("osm_type"), "osm_id": item.get("osm_id"),
-                    "category": item.get("category"), "type": item.get("type"),
-                    "importance": item.get("importance"), "matched_query": query
-                }
-                identity = (candidate["osm_type"], candidate["osm_id"], candidate["lat"], candidate["lng"])
-                if not any((x["osm_type"], x["osm_id"], x["lat"], x["lng"]) == identity for x in matches):
+                candidate = _normalise_geo_candidate(
+                    item.get("lat"), item.get("lon"), item.get("display_name"),
+                    "Nominatim", matched_query=query,
+                    osm_type=item.get("osm_type"), osm_id=item.get("osm_id"),
+                    category=item.get("category"), type=item.get("type"),
+                    importance=item.get("importance")
+                )
+                if candidate:
                     matches.append(candidate)
+            time.sleep(1.1)
         except Exception as exc:
-            errors.append({"query": query, "error": str(exc)[:300]})
+            errors.append({"provider": "Nominatim", "query": query, "error": str(exc)[:300]})
 
-    status = "matches_found" if matches else ("geocoder_error" if errors else "no_match")
+    # 3) Wikidata: independent named-entity database. Search French, Arabic,
+    # and English labels, then retrieve coordinates (P625) for matching items.
+    providers_attempted.append("Wikidata")
+    search_terms = list(dict.fromkeys(x for x in (venue, suggested.split(",")[0] if suggested else "") if x))
+    for term in search_terms[:2]:
+        for language in ("fr", "ar", "en"):
+            try:
+                params = urllib.parse.urlencode({
+                    "action": "wbsearchentities", "search": term,
+                    "language": language, "uselang": language,
+                    "type": "item", "limit": 4, "format": "json"
+                })
+                payload = _http_json(
+                    "https://www.wikidata.org/w/api.php?" + params,
+                    headers={"User-Agent": "MoroccoNewsMap/1.0 (Morocco local-news venue geolocation)"}
+                )
+                for entity in payload.get("search", []):
+                    entity_id = entity.get("id")
+                    if not entity_id:
+                        continue
+                    detail = _http_json(
+                        "https://www.wikidata.org/wiki/Special:EntityData/" + urllib.parse.quote(entity_id) + ".json",
+                        headers={"User-Agent": "MoroccoNewsMap/1.0 (Morocco local-news venue geolocation)"}
+                    )
+                    claims = detail.get("entities", {}).get(entity_id, {}).get("claims", {})
+                    for claim in claims.get("P625", []):
+                        value = claim.get("mainsnak", {}).get("datavalue", {}).get("value", {})
+                        candidate = _normalise_geo_candidate(
+                            value.get("latitude"), value.get("longitude"),
+                            entity.get("label") or entity.get("description") or entity_id,
+                            "Wikidata", entity_id=entity_id,
+                            entity_description=entity.get("description"),
+                            matched_query=term, language=language
+                        )
+                        if candidate:
+                            matches.append(candidate)
+                time.sleep(1.1)
+            except Exception as exc:
+                errors.append({"provider": "Wikidata", "query": term, "language": language, "error": str(exc)[:300]})
+
+    # Deduplicate identical coordinates while retaining all independent sources.
+    deduped = {}
+    for candidate in matches:
+        key = (round(candidate["lat"], 6), round(candidate["lng"], 6))
+        if key not in deduped:
+            deduped[key] = {**candidate, "supporting_sources": [candidate["provider"]]}
+        else:
+            current = deduped[key]
+            if candidate["provider"] not in current["supporting_sources"]:
+                current["supporting_sources"].append(candidate["provider"])
+            if candidate["provider"] not in current.get("provider_details", []):
+                current.setdefault("provider_details", []).append(candidate["provider"])
+    candidates = list(deduped.values())
+    status = "matches_found" if candidates else ("geocoder_error" if errors else "no_match")
     return {
         "status": status, "query": queries[0] if queries else None,
-        "queries_attempted": queries, "candidates": matches, "errors": errors
+        "queries_attempted": queries, "providers_attempted": providers_attempted,
+        "candidates": candidates, "errors": errors,
+        "verification_required": True
     }
 
 def main():
@@ -422,7 +534,7 @@ def main():
         "failed_batches": batch_errors,
         "geolocation_attempts": geolocation_attempts,
         "geolocation_matches_found": geocoded_count,
-        "important": "Gemini triage plus OSM/Nominatim venue search candidates only. Geocoder matches are unverified suggestions; no source verification, exact venue confirmation, coordinate approval, or publication approval is performed.",
+        "important": "Gemini triage plus Photon, Nominatim, and Wikidata venue search candidates. Geocoder matches are unverified suggestions; no source verification, exact venue confirmation, coordinate approval, or publication approval is performed.",
         "results": ordered,
     }
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
