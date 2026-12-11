@@ -1,6 +1,18 @@
 {
-  "last_updated": "2026-12-10T08:36:32.000Z",
+  "last_updated": "2026-12-11T08:42:00.000Z",
   "articles": [
+    {
+      "id": "crocoparc-agadir-three-green-anacondas-2026-12-10",
+      "title": "Crocoparc Agadir Announces the Birth of Three Green Anacondas",
+      "summary": "Morocco World News reports that three green anacondas were born at Crocoparc on 7 December. The park says specialists are monitoring the newborns, which also provide an opportunity for public education and scientific observation.",
+      "category": "Society",
+      "city": "Crocoparc, Drarga (Agadir)",
+      "lat": 30.3891791,
+      "lng": -9.4839527,
+      "date": "2026-12-10",
+      "source_name": "Morocco World News",
+      "url": "https://www.moroccoworldnews.com/2026/12/350602/moroccos-crocoparc-agadir-announces-birth-of-three-green-anacondas/"
+    },
     {
       "id": "taroudant-mokhtar-soussi-scanner-equipment-2026-12-09",
       "title": "Taroudant Residents Call for a Second CT Scanner at Mokhtar Soussi Hospital",
