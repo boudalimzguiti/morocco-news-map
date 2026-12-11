@@ -131,11 +131,18 @@ jobs:
           GOOGLE_MAPS_API_KEY: ${{ secrets.GOOGLE_MAPS_API_KEY }}
         run: python scripts/gemini_triage.py
 
+      - name: Publish recent geolocated stories to the live map
+        env:
+          NEWS_LIVE_WINDOW_HOURS: "48"
+          NEWS_MAX_LIVE_ARTICLES: "120"
+        run: python scripts/publish_news.py
+
       - name: Commit merged ledger and resumable cache
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add candidates/gemini_triage_latest.json candidates/gemini_triage_cache.json data/morocco_venue_cache.json
+          git pull --rebase origin main
+          git add candidates/gemini_triage_latest.json candidates/gemini_triage_cache.json data/morocco_venue_cache.json news.json
           if git diff --cached --quiet; then
             echo "Merged Gemini output unchanged; no commit needed."
           else
