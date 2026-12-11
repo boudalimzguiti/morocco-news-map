@@ -6,10 +6,11 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import publish_news
+import gemini_triage
 
 
 class PublishNewsTests(unittest.TestCase):
-    def test_geolocation_prefers_verified_candidate(self):
+    def test_geolocation_accepts_candidate_near_named_locality(self):
         row = {
             "locality": "Agadir",
             "geolocation": {"candidates": [{"lat": 30.3893786, "lng": -9.4840294}]},
@@ -34,6 +35,68 @@ class PublishNewsTests(unittest.TestCase):
         lat, lng = publish_news.geolocation_for(row)
         self.assertAlmostEqual(lat, 34.2133)
         self.assertAlmostEqual(lng, -4.0103)
+
+    def test_wrong_city_candidate_falls_back_to_named_locality(self):
+        row = {
+            "locality": "Taza",
+            "geolocation": {
+                "candidates": [{
+                    "lat": 33.57311,
+                    "lng": -7.589843,
+                    "display_name": "Casablanca, Morocco",
+                    "country": "Morocco",
+                }]
+            },
+            "search_regions": ["Casablanca-Settat"],
+        }
+        lat, lng = publish_news.geolocation_for(row)
+        self.assertAlmostEqual(lat, 34.2133)
+        self.assertAlmostEqual(lng, -4.0103)
+
+    def test_unknown_locality_requires_matching_geocoder_label(self):
+        good = {
+            "lat": 33.9, "lng": -6.3, "display_name": "Tiflet, Morocco",
+            "country": "Morocco",
+        }
+        bad = {
+            "lat": 33.57311, "lng": -7.589843,
+            "display_name": "Casablanca, Morocco", "country": "Morocco",
+        }
+        self.assertTrue(publish_news.candidate_matches_locality(good, "Tiflet"))
+        self.assertFalse(publish_news.candidate_matches_locality(bad, "Tiflet"))
+
+    def test_candidate_outside_morocco_is_rejected(self):
+        candidate = {
+            "lat": 48.8566, "lng": 2.3522,
+            "display_name": "Casablanca, France", "country": "France",
+        }
+        self.assertFalse(publish_news.candidate_matches_locality(candidate, "Casablanca"))
+
+    def test_without_locality_candidate_needs_provider_consensus(self):
+        candidate = {"lat": 33.57311, "lng": -7.589843}
+        self.assertFalse(publish_news.candidate_matches_locality(candidate, None))
+        candidate["supporting_sources"] = ["Photon", "Nominatim"]
+        self.assertTrue(publish_news.candidate_matches_locality(candidate, None))
+
+    def test_triage_does_not_receive_search_bucket_as_location_evidence(self):
+        prepared = gemini_triage.prepare({
+            "title": "A story from Taza",
+            "search_regions": ["Casablanca-Settat"],
+        })
+        self.assertNotIn("search_regions", prepared)
+
+    def test_merge_drops_stale_automated_pins_but_keeps_verified_entries(self):
+        merged = publish_news.merge_articles(
+            [
+                {"id": "auto-stale", "title": "Old incorrect pin"},
+                {"id": "verified-story", "title": "Verified story"},
+            ],
+            [{"id": "auto-current", "title": "Current validated pin"}],
+        )
+        self.assertEqual(
+            {article["id"] for article in merged},
+            {"verified-story", "auto-current"},
+        )
 
     def test_search_region_alone_never_sets_coordinates(self):
         row = {
