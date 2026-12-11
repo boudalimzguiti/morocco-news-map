@@ -6,8 +6,8 @@ on:
       - 'scripts/collect_candidates.py'
       - '.github/workflows/collect-candidates.yml'
   schedule:
-    # Run before the ChatGPT verification task (08:00 Africa/Casablanca).
-    - cron: "0 4 * * *"
+    # Refresh the candidate feed four times a day for rolling 48-hour coverage.
+    - cron: "0 */6 * * *"
   workflow_dispatch:
 
 permissions:
