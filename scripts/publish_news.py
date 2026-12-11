@@ -3,7 +3,9 @@
 from __future__ import annotations
 
 import json
+import math
 import os
+import unicodedata
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import urlparse
@@ -14,6 +16,16 @@ TRIAGE = ROOT / "candidates" / "gemini_triage_latest.json"
 NEWS = ROOT / "news.json"
 LIVE_WINDOW_HOURS = int(os.getenv("NEWS_LIVE_WINDOW_HOURS", "48"))
 MAX_LIVE_ARTICLES = int(os.getenv("NEWS_MAX_LIVE_ARTICLES", "120"))
+MOROCCO_BOUNDS = (20.5, 36.2, -17.5, -0.8)
+MAX_LOCALITY_DISTANCE_KM = 50
+
+def normalize_place(value):
+    value = unicodedata.normalize("NFKD", str(value or "").casefold())
+    value = "".join(char for char in value if not unicodedata.combining(char))
+    value = value.translate(str.maketrans({
+        "أ": "ا", "إ": "ا", "آ": "ا", "ة": "ه", "ى": "ي",
+    }))
+    return " ".join("".join(char if char.isalnum() else " " for char in value).split())
 
 LOCALITY_COORDINATES = {
     "agadir": (30.42018, -9.59815), "casablanca": (33.57311, -7.58984),
@@ -40,6 +52,51 @@ LOCALITY_COORDINATES = {
     "temara": (33.9278, -6.906), "témara": (33.9278, -6.906),
     "sidi ifni": (29.3792, -10.173),
 }
+NORMALIZED_LOCALITY_COORDINATES = {
+    normalize_place(name): coordinates
+    for name, coordinates in LOCALITY_COORDINATES.items()
+}
+
+
+def inside_morocco(lat, lng):
+    south, north, west, east = MOROCCO_BOUNDS
+    return south <= lat <= north and west <= lng <= east
+
+
+def distance_km(first, second):
+    lat1, lng1 = map(math.radians, first)
+    lat2, lng2 = map(math.radians, second)
+    delta_lat, delta_lng = lat2 - lat1, lng2 - lng1
+    haversine = (
+        math.sin(delta_lat / 2) ** 2
+        + math.cos(lat1) * math.cos(lat2) * math.sin(delta_lng / 2) ** 2
+    )
+    return 6371 * 2 * math.asin(math.sqrt(haversine))
+
+
+def candidate_matches_locality(candidate, locality):
+    try:
+        lat, lng = float(candidate["lat"]), float(candidate["lng"])
+    except (KeyError, TypeError, ValueError):
+        return False
+    if not math.isfinite(lat) or not math.isfinite(lng) or not inside_morocco(lat, lng):
+        return False
+
+    country = normalize_place(candidate.get("country"))
+    if country and country not in {"morocco", "maroc", "المغرب"}:
+        return False
+
+    normalized_locality = normalize_place(locality)
+    locality_center = NORMALIZED_LOCALITY_COORDINATES.get(normalized_locality)
+    if locality_center:
+        return distance_km((lat, lng), locality_center) <= MAX_LOCALITY_DISTANCE_KM
+
+    display_name = normalize_place(candidate.get("display_name"))
+    if normalized_locality and display_name:
+        return f" {normalized_locality} " in f" {display_name} "
+
+    sources = candidate.get("supporting_sources", [])
+    return isinstance(sources, (list, tuple, set)) and len(set(sources)) >= 2
 
 
 def load_json(path: Path, fallback):
@@ -93,19 +150,15 @@ def geolocation_for(row):
     candidates = geolocation.get("candidates", [])
     if isinstance(candidates, list):
         for candidate in candidates:
-            if not isinstance(candidate, dict):
-                continue
-            try:
-                lat, lng = float(candidate["lat"]), float(candidate["lng"])
-            except (KeyError, TypeError, ValueError):
-                continue
-            if -90 <= lat <= 90 and -180 <= lng <= 180:
-                return lat, lng
+            if isinstance(candidate, dict) and candidate_matches_locality(
+                candidate, row.get("locality")
+            ):
+                return float(candidate["lat"]), float(candidate["lng"])
 
     locality = str(row.get("locality") or "").strip()
-    exact = locality.casefold()
-    if exact in LOCALITY_COORDINATES:
-        return LOCALITY_COORDINATES[exact]
+    locality_center = NORMALIZED_LOCALITY_COORDINATES.get(normalize_place(locality))
+    if locality_center:
+        return locality_center
 
     return None
 
@@ -142,6 +195,19 @@ def make_article(row, coords):
     }
 
 
+def merge_articles(existing, generated):
+    by_id = {
+        str(article["id"]): article
+        for article in existing
+        if isinstance(article, dict)
+        and article.get("id")
+        and not str(article["id"]).startswith("auto-")
+    }
+    for article in generated:
+        by_id[article["id"]] = article
+    return list(by_id.values())
+
+
 def main():
     triage = load_json(TRIAGE, {})
     news = load_json(NEWS, {"articles": []})
@@ -176,14 +242,7 @@ def main():
 
     candidates.sort(key=lambda item: item[0], reverse=True)
     existing = news.get("articles", []) if isinstance(news.get("articles"), list) else []
-    by_id = {}
-    for article in existing:
-        if isinstance(article, dict) and article.get("id"):
-            by_id[str(article["id"])] = article
-    for _, article in candidates:
-        by_id[article["id"]] = article
-
-    live_articles = list(by_id.values())
+    live_articles = merge_articles(existing, [article for _, article in candidates])
     live_articles = [
         article for article in live_articles
         if isinstance(article, dict)

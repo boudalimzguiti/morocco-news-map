@@ -90,7 +90,6 @@ def prepare(item):
         "published_at": item.get("page_published_at") or item.get("published_at"),
         "page_fetch_status": item.get("page_fetch_status"),
         "page_fetch_error": item.get("page_fetch_error"),
-        "search_regions": item.get("search_regions", []),
         "page_description": (item.get("page_description") or "")[:1200],
         "article_text": (item.get("article_text") or "")[:MAX_CHARS],
     }
