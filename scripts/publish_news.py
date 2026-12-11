@@ -15,22 +15,6 @@ NEWS = ROOT / "news.json"
 LIVE_WINDOW_HOURS = int(os.getenv("NEWS_LIVE_WINDOW_HOURS", "48"))
 MAX_LIVE_ARTICLES = int(os.getenv("NEWS_MAX_LIVE_ARTICLES", "120"))
 
-REGION_COORDINATES = {
-    "Tanger-Tétouan-Al Hoceïma": (35.76727, -5.79975),
-    "Oriental": (34.68137, -1.90858),
-    "Fès-Meknès": (34.03313, -5.00028),
-    "Rabat-Salé-Kénitra": (34.020882, -6.84165),
-    "Casablanca-Settat": (33.57311, -7.589843),
-    "Marrakech-Safi": (31.629472, -7.981084),
-    "Béni Mellal-Khénifra": (32.33725, -6.34983),
-    "Beni Mellal-Khénifra": (32.33725, -6.34983),
-    "Drâa-Tafilalet": (31.93115, -4.42625),
-    "Souss-Massa": (30.427754, -9.598107),
-    "Guelmim-Oued Noun": (28.987, -10.05738),
-    "Laâyoune-Sakia El Hamra": (27.15337, -13.20333),
-    "Dakhla-Oued Ed-Dahab": (23.68477, -15.95798),
-}
-
 LOCALITY_COORDINATES = {
     "agadir": (30.42018, -9.59815), "casablanca": (33.57311, -7.58984),
     "rabat": (34.02088, -6.84165), "tanger": (35.76727, -5.79975),
@@ -51,6 +35,7 @@ LOCALITY_COORDINATES = {
     "tan-tan": (28.438, -11.103), "laayoune": (27.15337, -13.20333),
     "laâyoune": (27.15337, -13.20333), "dakhla": (23.68477, -15.95798),
     "settat": (33.001, -7.618), "azrou": (33.434, -5.224),
+    "taza": (34.2133, -4.0103),
     "oued zem": (32.8627, -6.57359), "khémisset": (33.8172, -6.0663),
     "temara": (33.9278, -6.906), "témara": (33.9278, -6.906),
     "sidi ifni": (29.3792, -10.173),
@@ -103,25 +88,7 @@ def category_for(row):
     return "Society"
 
 
-def build_existing_location_lookup(news):
-    lookup = {}
-    for article in news.get("articles", []):
-        city = str(article.get("city") or "")
-        lat, lng = article.get("lat"), article.get("lng")
-        try:
-            lat, lng = float(lat), float(lng)
-        except (TypeError, ValueError):
-            continue
-        exact = city.casefold().strip()
-        if exact:
-            lookup[exact] = (lat, lng)
-        for part in (piece.strip().casefold() for piece in city.split(",")):
-            if part:
-                lookup.setdefault(part, (lat, lng))
-    return lookup
-
-
-def geolocation_for(row, existing_lookup):
+def geolocation_for(row):
     geolocation = row.get("geolocation") if isinstance(row.get("geolocation"), dict) else {}
     candidates = geolocation.get("candidates", [])
     if isinstance(candidates, list):
@@ -137,21 +104,9 @@ def geolocation_for(row, existing_lookup):
 
     locality = str(row.get("locality") or "").strip()
     exact = locality.casefold()
-    if exact in existing_lookup:
-        return existing_lookup[exact]
     if exact in LOCALITY_COORDINATES:
         return LOCALITY_COORDINATES[exact]
 
-    for known, coords in existing_lookup.items():
-        if known and (known in exact or exact in known):
-            return coords
-    for known, coords in LOCALITY_COORDINATES.items():
-        if known and (known in exact or exact in known):
-            return coords
-
-    for region in row.get("search_regions", []):
-        if region in REGION_COORDINATES:
-            return REGION_COORDINATES[region]
     return None
 
 
@@ -193,7 +148,6 @@ def main():
     if not isinstance(triage, dict) or not isinstance(triage.get("results"), list):
         raise SystemExit("gemini_triage_latest.json is missing or invalid")
 
-    existing_lookup = build_existing_location_lookup(news)
     cutoff = datetime.now(timezone.utc) - timedelta(hours=LIVE_WINDOW_HOURS)
     candidates = []
     for row in triage["results"]:
@@ -212,7 +166,7 @@ def main():
             event_date = parse_timestamp(row.get("event_date"))
             if event_date is not None and event_date < cutoff:
                 continue
-        coords = geolocation_for(row, existing_lookup)
+        coords = geolocation_for(row)
         if coords is None:
             continue
         article = make_article(row, coords)
