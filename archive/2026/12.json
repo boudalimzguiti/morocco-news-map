@@ -1,7 +1,7 @@
 {
   "year": 2026,
   "month": "12",
-  "archived_at": "2026-12-09T14:14:00.000Z",
+  "archived_at": "2026-12-11T08:42:00.000Z",
   "articles": [
     {
       "id": "agadir-stade-adrar-fifa-inspection",
@@ -278,6 +278,18 @@
       "date": "2026-12-09",
       "source_name": "Le Matin",
       "url": "https://lematin.ma/enseignement/al-akhawayn-teste-une-autre-facon-dapprendre-la-cybersecurite/380067"
+    },
+    {
+      "id": "crocoparc-agadir-three-green-anacondas-2026-12-10",
+      "title": "Crocoparc Agadir Announces the Birth of Three Green Anacondas",
+      "summary": "Morocco World News reports that three green anacondas were born at Crocoparc on 7 December. The park says specialists are monitoring the newborns, which also provide an opportunity for public education and scientific observation.",
+      "category": "Society",
+      "city": "Crocoparc, Drarga (Agadir)",
+      "lat": 30.3891791,
+      "lng": -9.4839527,
+      "date": "2026-12-10",
+      "source_name": "Morocco World News",
+      "url": "https://www.moroccoworldnews.com/2026/12/350602/moroccos-crocoparc-agadir-announces-birth-of-three-green-anacondas/"
     }
   ]
 }
