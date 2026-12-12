@@ -2,6 +2,7 @@ import json
 import sys
 import unittest
 from pathlib import Path
+from datetime import datetime, timezone
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
@@ -122,6 +123,26 @@ class PublishNewsTests(unittest.TestCase):
         self.assertEqual(article["city"], "Rabat")
         self.assertEqual(article["lat"], 34.02088)
         self.assertEqual(article["category"], "Society")
+        self.assertEqual(article["published_at"], "2026-12-11T08:00:00Z")
+
+    def test_live_window_uses_publication_timestamp_before_calendar_date(self):
+        cutoff = datetime(2026, 12, 10, 8, 0, tzinfo=timezone.utc)
+        recent = {
+            "date": "2026-12-10",
+            "published_at": "2026-12-10T19:00:00Z",
+        }
+        stale = {
+            "date": "2026-12-10",
+            "published_at": "2026-12-10T07:59:00Z",
+        }
+        self.assertTrue(publish_news.is_recent_article(recent, cutoff))
+        self.assertFalse(publish_news.is_recent_article(stale, cutoff))
+
+    def test_live_window_falls_back_to_date_when_publication_time_is_missing(self):
+        cutoff = datetime(2026, 12, 10, 8, 0, tzinfo=timezone.utc)
+        self.assertFalse(
+            publish_news.is_recent_article({"date": "2026-12-10"}, cutoff)
+        )
 
 
 if __name__ == "__main__":

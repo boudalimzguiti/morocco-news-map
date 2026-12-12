@@ -164,25 +164,29 @@
       const dateFrom=document.getElementById('date-from'),dateTo=document.getElementById('date-to'),listCaption=document.getElementById('list-caption');
       const timelineSlider=document.getElementById('timeline-slider'),timelineDate=document.getElementById('timeline-date'),timelinePlay=document.getElementById('timeline-play');
       const localDateString=date=>{const y=date.getFullYear(),m=String(date.getMonth()+1).padStart(2,'0'),d=String(date.getDate()).padStart(2,'0');return `${y}-${m}-${d}`};
-      const today=localDateString(new Date()),yesterdayDate=new Date();yesterdayDate.setDate(yesterdayDate.getDate()-1);dateFrom.value=localDateString(yesterdayDate);dateTo.value=today;
-      let timelineDays=[],timelineTimer=null;
+      const latest48Range=()=>{const end=new Date(),start=new Date(end);start.setDate(start.getDate()-2);return{from:localDateString(start),to:localDateString(end)}};
+      const initialRange=latest48Range();dateFrom.value=initialRange.from;dateTo.value=initialRange.to;
+      let timelineDays=[],timelineTimer=null,latest48Selected=true;
       const setTimelineIndex=index=>{
         const latestIndex=timelineDays.length;
         const safeIndex=Math.max(0,Math.min(Number(index)||0,latestIndex));
         timelineSlider.value=String(safeIndex);
         if(safeIndex===latestIndex){
-          const yesterday=new Date();yesterday.setDate(yesterday.getDate()-1);
-          dateFrom.value=localDateString(yesterday);dateTo.value=localDateString(new Date());
+          const range=latest48Range();
+          latest48Selected=true;
+          dateFrom.value=range.from;dateTo.value=range.to;
           timelineDate.textContent=t('timeline.latest');
         }else{
+          latest48Selected=false;
           dateFrom.value=timelineDays[safeIndex];dateTo.value=timelineDays[safeIndex];
           timelineDate.textContent=formatDate(timelineDays[safeIndex]);
         }
         renderStories();
       };
       const syncTimelineFromDates=()=>{
-        const yesterday=new Date();yesterday.setDate(yesterday.getDate()-1);
-        if(dateFrom.value===localDateString(yesterday)&&dateTo.value===localDateString(new Date())){
+        const range=latest48Range();
+        latest48Selected=dateFrom.value===range.from&&dateTo.value===range.to;
+        if(latest48Selected){
           timelineSlider.value=String(timelineDays.length);
           timelineDate.textContent=t('timeline.latest');
           return;
@@ -199,9 +203,17 @@
       const updateTimelineButton=playing=>{timelinePlay.textContent=t(playing?'timeline.pause':'timeline.play');timelinePlay.setAttribute('aria-label',t(playing?'timeline.pause':'timeline.play'))};
       const renderStories=()=>{
         const term=search.value.trim().toLocaleLowerCase(locale()),category=categoryFilter.value,from=dateFrom.value,to=dateTo.value;
-        const filtered=articles.filter(a=>(!from||String(a.date||'')>=from)&&(!to||String(a.date||'')<=to)&&(category==='all'||a.category===category)&&(!term||`${a.title||''} ${a.city||''} ${a.summary||''}`.toLocaleLowerCase(locale()).includes(term)));
+        const now=Date.now(),cutoff=now-48*60*60*1000;
+        const filtered=articles.filter(a=>{
+          const date=String(a.date||'');
+          const published=Date.parse(a.published_at||`${date}T00:00:00Z`);
+          const inDateRange=latest48Selected
+            ? Number.isFinite(published)&&published>=cutoff&&published<=now
+            : (!from||date>=from)&&(!to||date<=to);
+          return inDateRange&&(category==='all'||a.category===category)&&(!term||`${a.title||''} ${a.city||''} ${a.summary||''}`.toLocaleLowerCase(locale()).includes(term));
+        });
         filteredArticles=filtered;
-        listCaption.textContent=from===to&&from?t('map.captionDate',{date:formatDate(from)}):from||to?t('map.captionRange',{from:from||t('date.any'),to:to||t('date.any')}):t('map.allDates');
+        listCaption.textContent=latest48Selected?t('map.caption'):from===to&&from?t('map.captionDate',{date:formatDate(from)}):from||to?t('map.captionRange',{from:from||t('date.any'),to:to||t('date.any')}):t('map.allDates');
         document.getElementById('story-count').textContent=t('map.storyCount',{count:filtered.length,unit:t(filtered.length===1?'map.story':'map.storiesPlural')});
         list.innerHTML=filtered.length?filtered.map(a=>`<button class="story-card${String(a.id)===activeId?' active':''}" type="button" data-id="${escapeHtml(a.id)}"><span class="card-meta"><span class="badge ${categoryClass(a.category)}">${escapeHtml(categoryLabel(a.category))}</span><span class="card-date">${escapeHtml(formatDate(a.date))}</span></span><span class="card-title">${escapeHtml(a.title)}</span><span class="card-location"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="1.7"/></svg>${escapeHtml(a.city||t('story.morocco'))}</span></button>`).join(''):`<div class="empty-state">${escapeHtml(t('map.empty'))}</div>`;
         list.querySelectorAll('.story-card').forEach(card=>card.addEventListener('click',()=>{const article=articles.find(a=>String(a.id)===card.dataset.id);if(article)selectStory(article)}));

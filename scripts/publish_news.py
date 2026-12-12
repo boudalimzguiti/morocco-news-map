@@ -122,6 +122,13 @@ def parse_timestamp(value):
             return None
 
 
+def is_recent_article(article, cutoff):
+    published = parse_timestamp(article.get("published_at"))
+    if published is None:
+        published = parse_timestamp(article.get("date"))
+    return published is None or published >= cutoff
+
+
 def is_safe_url(value):
     try:
         parsed = urlparse(str(value or "").strip())
@@ -190,6 +197,7 @@ def make_article(row, coords):
         "lat": coords[0],
         "lng": coords[1],
         "date": date,
+        "published_at": published.isoformat().replace("+00:00", "Z") if published else None,
         "source_name": str(row.get("publisher") or "Google News"),
         "url": url,
     }
@@ -246,7 +254,7 @@ def main():
     live_articles = [
         article for article in live_articles
         if isinstance(article, dict)
-        and (parse_timestamp(article.get("date")) is None or parse_timestamp(article.get("date")) >= cutoff)
+        and is_recent_article(article, cutoff)
     ]
     live_articles.sort(key=lambda article: str(article.get("date") or ""), reverse=True)
     live_articles = live_articles[:MAX_LIVE_ARTICLES]
