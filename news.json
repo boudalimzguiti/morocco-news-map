@@ -1,18 +1,6 @@
 {
-  "last_updated": "2026-12-11T09:09:32.634380Z",
+  "last_updated": "2026-12-12T08:39:44.176160Z",
   "articles": [
-    {
-      "id": "crocoparc-agadir-three-green-anacondas-2026-12-10",
-      "title": "Crocoparc Agadir Announces the Birth of Three Green Anacondas",
-      "summary": "Morocco World News reports that three green anacondas were born at Crocoparc on 7 December. The park says specialists are monitoring the newborns, which also provide an opportunity for public education and scientific observation.",
-      "category": "Society",
-      "city": "Crocoparc, Drarga (Agadir)",
-      "lat": 30.3891791,
-      "lng": -9.4839527,
-      "date": "2026-12-10",
-      "source_name": "Morocco World News",
-      "url": "https://www.moroccoworldnews.com/2026/12/350602/moroccos-crocoparc-agadir-announces-birth-of-three-green-anacondas/"
-    },
     {
       "id": "auto-5f73a8fef59e97fa",
       "title": "Chedi Hospitality signs two hotels in Morocco - HOTELS Magazine",
@@ -22,6 +10,7 @@
       "lat": 31.5125,
       "lng": -9.7697,
       "date": "2026-12-10",
+      "published_at": "2026-12-10T19:28:07Z",
       "source_name": "HOTELS Magazine",
       "url": "https://hotelsmag.com/news/chedi-hospitality-signs-two-hotels-in-morocco/"
     },
@@ -34,6 +23,7 @@
       "lat": 30.3893786,
       "lng": -9.4840294,
       "date": "2026-12-10",
+      "published_at": "2026-12-10T19:19:21Z",
       "source_name": "Morocco World News",
       "url": "https://www.moroccoworldnews.com/2026/12/350602/moroccos-crocoparc-agadir-announces-birth-of-three-green-anacondas/"
     },
@@ -46,6 +36,7 @@
       "lat": 34.02088,
       "lng": -6.84165,
       "date": "2026-12-10",
+      "published_at": "2026-12-10T19:16:04Z",
       "source_name": "ANFASPRESS",
       "url": "https://anfaspress.com/news/voir/184063-2026-12-10-07-16-04"
     },
@@ -58,6 +49,7 @@
       "lat": 33.5682072,
       "lng": -7.6638142,
       "date": "2026-12-10",
+      "published_at": "2026-12-10T18:43:00Z",
       "source_name": "أحداث الداخلة",
       "url": "https://ahdatdakhla.com/%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d9%8a%d9%88%d8%b3%d8%b9-%d8%b4%d8%a8%d9%83%d8%a9-%d8%a7%d8%b3%d8%aa%d9%85%d8%b7%d8%a7%d8%b1-%d8%a7%d9%84%d8%b3%d8%ad%d8%a8-%d8%a8%d8%b3%d8%aa%d8%a9-%d9%85%d9%88/"
     },
@@ -70,6 +62,7 @@
       "lat": 33.57311,
       "lng": -7.58984,
       "date": "2026-12-10",
+      "published_at": "2026-12-10T18:30:55Z",
       "source_name": "زنقة 20",
       "url": "https://rue20.com/1052113.html"
     },
@@ -82,6 +75,7 @@
       "lat": 23.68477,
       "lng": -15.95798,
       "date": "2026-12-10",
+      "published_at": "2026-12-10T18:21:26Z",
       "source_name": "أحداث الداخلة",
       "url": "https://ahdatdakhla.com/%d8%ac%d9%85%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d8%af%d8%a7%d8%ae%d9%84%d8%a9-%d8%aa%d9%81%d8%aa%d8%aa%d8%ad-%d8%b3%d9%88%d9%82-%d8%a7%d9%84%d8%b3%d9%85%d9%83-%d8%a8%d8%ad%d9%8a-%d8%a7%d9%84%d9%85%d8%b3/"
     },
@@ -94,6 +88,7 @@
       "lat": 33.57311,
       "lng": -7.58984,
       "date": "2026-12-10",
+      "published_at": "2026-12-10T18:18:27Z",
       "source_name": "La Bandera",
       "url": "https://labandera.es/marruecos-tambien-quiere-en-casablanca-el-centro-televisivo-del-mundial-2030-para-reforzar-su-apuesta-por-la-final/"
     },
@@ -106,6 +101,7 @@
       "lat": 31.5132754,
       "lng": -9.7688179,
       "date": "2026-12-10",
+      "published_at": "2026-12-10T18:12:53Z",
       "source_name": "IndexBox",
       "url": "https://www.indexbox.io/ar/blog/chedi-hospitality-to-open-two-hotels-in-essaouira-morocco-in-2027/"
     },
@@ -118,6 +114,7 @@
       "lat": 31.5125,
       "lng": -9.7697,
       "date": "2026-12-10",
+      "published_at": "2026-12-10T18:12:53Z",
       "source_name": "IndexBox",
       "url": "https://www.indexbox.io/blog/chedi-hospitality-to-open-two-hotels-in-essaouira-morocco-in-2027/"
     },
@@ -130,6 +127,7 @@
       "lat": 30.42018,
       "lng": -9.59815,
       "date": "2026-12-10",
+      "published_at": "2026-12-10T18:00:38Z",
       "source_name": "نيشان الآن",
       "url": "https://www.nichanealane.ma/153061/"
     },
@@ -142,6 +140,7 @@
       "lat": 34.2356822,
       "lng": -3.3474783,
       "date": "2026-12-10",
+      "published_at": "2026-12-10T17:48:03Z",
       "source_name": "بالبلدي",
       "url": "https://belbalady.net/7727660"
     },
@@ -154,6 +153,7 @@
       "lat": 30.42018,
       "lng": -9.59815,
       "date": "2026-12-10",
+      "published_at": "2026-12-10T17:01:08Z",
       "source_name": "La Razón",
       "url": "https://www.larazon.es/espana/estados-unidos-marruecos-ultiman-preparativos-maniobras-africa-lion_202612106b1adad4ecb81f0eaee88a67.html"
     },
@@ -166,6 +166,7 @@
       "lat": 34.2133,
       "lng": -4.0103,
       "date": "2026-12-10",
+      "published_at": "2026-12-10T16:41:31Z",
       "source_name": "Attasiaa",
       "url": "https://www.attasiaa.com/%d8%a7%d9%84%d9%84%d8%ba%d8%a9-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9-%d8%a8%d8%aa%d8%a7%d8%b2%d8%a9/"
     },
@@ -178,6 +179,7 @@
       "lat": 35.6916637,
       "lng": -5.6751195,
       "date": "2026-12-10",
+      "published_at": "2026-12-10T16:20:56Z",
       "source_name": "الاتحاد الاشتراكي",
       "url": "https://alittihad.info/%d8%a8%d9%8a%d9%86-%d8%a8%d8%a7%d8%ae%d8%b1%d8%a9-%d9%88%d8%a3%d8%ae%d8%b1%d9%89-%d9%83%d9%8a%d9%81-%d9%8a%d8%b1%d8%a8%d8%ad-%d8%b7%d9%86%d8%ac%d8%a9-%d8%a7%d9%84%d9%85%d8%aa%d9%88%d8%b3%d8%b7/"
     },
@@ -190,6 +192,7 @@
       "lat": 33.5828249,
       "lng": -7.6468329,
       "date": "2026-12-10",
+      "published_at": "2026-12-10T15:11:10Z",
       "source_name": "LeSiteinfo.com",
       "url": "https://ralia.lesiteinfo.com/celebrites/stormy-يشعل-حماس-جمهور-الدار-البيضاء-قبل-حف-259785.html"
     },
@@ -202,6 +205,7 @@
       "lat": 31.3994347,
       "lng": -9.6828642,
       "date": "2026-12-10",
+      "published_at": "2026-12-10T14:15:20Z",
       "source_name": "CoStar",
       "url": "https://www.costar.com/article/1342226232/two-chedi-hotels-signed-in-moroccos-rebooted-resort-essaouira-mogador"
     },
@@ -214,6 +218,7 @@
       "lat": 34.02088,
       "lng": -6.84165,
       "date": "2026-12-10",
+      "published_at": "2026-12-10T14:12:24Z",
       "source_name": "العيون الآن",
       "url": "https://laayounenow.com/حين-احتضن-المغرب-ثورة-الجزائر-وثائقي-ي/"
     },
@@ -226,6 +231,7 @@
       "lat": 33.5862551,
       "lng": -7.5926296,
       "date": "2026-12-10",
+      "published_at": "2026-12-10T14:10:58Z",
       "source_name": "InfoMaroc",
       "url": "https://www.infomaroc.net/le-danois-jysk-etend-son-reseau-marocain-avec-une-nouvelle-ouverture-a-casablanca/"
     },
@@ -238,6 +244,7 @@
       "lat": 30.42018,
       "lng": -9.59815,
       "date": "2026-12-10",
+      "published_at": "2026-12-10T14:00:37Z",
       "source_name": "24saa.com",
       "url": "https://24saa.com/ميليا-الإسبانية-تدشن-حضورها-في-أكادي/"
     },
@@ -250,6 +257,7 @@
       "lat": 34.02088,
       "lng": -6.84165,
       "date": "2026-12-10",
+      "published_at": "2026-12-10T14:00:33Z",
       "source_name": "Casaoui",
       "url": "https://casaoui.ma/1498071228.html"
     },
@@ -262,6 +270,7 @@
       "lat": 35.8785187,
       "lng": -5.5089143,
       "date": "2026-12-10",
+      "published_at": "2026-12-10T13:31:53.107000Z",
       "source_name": "lopinion.ma",
       "url": "https://lopinion.ma/fr/actu-maroc/rer-de-tanger--loncf-table-sur-plus-de-90-millions-de-voyages-par-an-avec-des-travaux-attendus-des-janvier-2027_a15357?articleId=13e56244-42d0-4298-9ca3-e90763a23f4f"
     },
@@ -274,6 +283,7 @@
       "lat": 35.16813,
       "lng": -2.93352,
       "date": "2026-12-10",
+      "published_at": "2026-12-10T12:42:19Z",
       "source_name": "ABS-CBN",
       "url": "https://www.abs-cbn.com/entertainment/showbiz/music/2026/12/10/-eraserheads-combo-on-the-run-rushes-to-nador-international-film-festival-morocco-one-music-ph-1025"
     },
@@ -286,6 +296,7 @@
       "lat": 31.62947,
       "lng": -7.98108,
       "date": "2026-12-10",
+      "published_at": "2026-12-10T12:31:36Z",
       "source_name": "Almarrakchia",
       "url": "https://www.almarrakchia.net/marrakech-road-accidents-increase-2024/"
     },
@@ -298,6 +309,7 @@
       "lat": 30.42018,
       "lng": -9.59815,
       "date": "2026-12-10",
+      "published_at": "2026-12-10T12:24:03Z",
       "source_name": "KarloBag.eu",
       "url": "https://karlobag.eu/es/viajes/melia-amplia-su-presencia-en-marruecos-con-un-resort-en-agadir-y-mas-habitacione-sr1fd/"
     },
@@ -310,6 +322,7 @@
       "lat": 30.42018,
       "lng": -9.59815,
       "date": "2026-12-10",
+      "published_at": "2026-12-10T12:24:03Z",
       "source_name": "KarloBag.eu",
       "url": "https://karlobag.eu/fr/voyages/melia-renforce-sa-presence-au-maroc-avec-un-resort-a-agadir-et-l-agrandissement-sr1fd/"
     },
@@ -322,6 +335,7 @@
       "lat": 30.42018,
       "lng": -9.59815,
       "date": "2026-12-10",
+      "published_at": "2026-12-10T12:24:03Z",
       "source_name": "KarloBag.eu",
       "url": "https://karlobag.eu/en/travel/melia-expands-its-morocco-hotel-portfolio-with-a-new-agadir-resort-and-sol-marra-sr1fd/"
     },
@@ -334,6 +348,7 @@
       "lat": 34.02088,
       "lng": -6.84165,
       "date": "2026-12-10",
+      "published_at": "2026-12-10T12:20:00Z",
       "source_name": "lematinsports",
       "url": "https://sports.lematin.ma/ar/الأخبار/الشريفة-للا-سمية-الوزاني-تشرف-على-تسليم-كأس-العرش-وكأس-الأميرة-للا-آمنة-للأولمبياد-الخاص-المغربي-تتويج-جمعيتي-الدار-البيضاء-والحاجب/28882"
     },
@@ -346,6 +361,7 @@
       "lat": 33.374848,
       "lng": -7.562822,
       "date": "2026-12-10",
+      "published_at": "2026-12-10T12:15:09Z",
       "source_name": "Envanter Medya",
       "url": "https://envantermedya.com/es/es-marruecos-torres-ut30mk2-30-mm-blindados-whap-8x8/"
     },
@@ -358,6 +374,7 @@
       "lat": 31.0400287,
       "lng": -6.8634831,
       "date": "2026-12-10",
+      "published_at": "2026-12-10T12:05:40Z",
       "source_name": "جورنال 24",
       "url": "https://journal24.ma/2026/12/10/سفراء-نحو-20-دولة-يزورون-نور-ورزازات-للا/"
     },
@@ -370,6 +387,7 @@
       "lat": 31.0400287,
       "lng": -6.8634831,
       "date": "2026-12-10",
+      "published_at": "2026-12-10T11:42:39Z",
       "source_name": "inews.ma",
       "url": "https://inews.ma/article/8853435-%D9%88%D9%81%D8%AF%20%D9%85%D9%86%20%D8%A7%D9%84%D8%AF%D8%A8%D9%84%D9%88%D9%85%D8%A7%D8%B3%D9%8A%D9%8A%D9%86%20%D8%A7%D9%84%D9%85%D8%B9%D8%AA%D9%85%D8%AF%D9%8A%D9%86%20%D8%A8%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%20%D9%8A%D8%B2%D9%88%D8%B1%20%D9%85%D8%B1%D9%83%D8%A8%20%D9%86%D9%88%D8%B1%20%D9%88%D8%B1%D8%B2%D8%A7%D8%B2%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AD%D8%B1%D8%B1"
     },
@@ -382,6 +400,7 @@
       "lat": 34.9185,
       "lng": -2.3229,
       "date": "2026-12-10",
+      "published_at": "2026-12-10T11:20:40Z",
       "source_name": "懂球帝",
       "url": "https://m.dongqiudi.com/en/news/386039"
     },
@@ -394,6 +413,7 @@
       "lat": 30.42018,
       "lng": -9.59815,
       "date": "2026-12-10",
+      "published_at": "2026-12-10T11:10:00Z",
       "source_name": "Yabiladi.com",
       "url": "https://es.yabiladi.com/articles/details/210203/african-lion-2027-agadir-acoge.html"
     },
@@ -406,6 +426,7 @@
       "lat": 35.57109,
       "lng": -5.37242,
       "date": "2026-12-10",
+      "published_at": "2026-12-10T11:09:43Z",
       "source_name": "بريس تطوان",
       "url": "https://presstetouan.com/المغرب-التطواني-يكرم-ثلاثة-مناصرين-مك/"
     },
@@ -418,6 +439,7 @@
       "lat": 30.33025,
       "lng": -5.83856,
       "date": "2026-12-10",
+      "published_at": "2026-12-10T11:06:56Z",
       "source_name": "Detafour",
       "url": "https://detafour.com/%D8%A8%D8%B7%D9%8A%D8%AE-%D8%B2%D8%A7%D9%83%D9%88%D8%B1%D8%A9-%D8%AA%D8%A3%D8%AE%D8%B1-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AE%D9%8A%D8%B5-%D9%85%D9%88%D8%B3%D9%85/"
     },
@@ -430,6 +452,7 @@
       "lat": 31.62947,
       "lng": -7.98108,
       "date": "2026-12-10",
+      "published_at": "2026-12-10T11:05:07Z",
       "source_name": "Almarrakchia",
       "url": "https://www.almarrakchia.net/tramway-marrakech-cour-des-comptes/"
     },
@@ -442,6 +465,7 @@
       "lat": 34.02088,
       "lng": -6.84165,
       "date": "2026-12-10",
+      "published_at": "2026-12-10T11:00:46Z",
       "source_name": "العمق المغربي",
       "url": "https://al3omk.com/1218082.html"
     },
@@ -454,6 +478,7 @@
       "lat": 23.68477,
       "lng": -15.95798,
       "date": "2026-12-10",
+      "published_at": "2026-12-10T10:56:00Z",
       "source_name": "Yabiladi.com",
       "url": "https://ar.yabiladi.com/articles/details/210198/جمعية-إسبانية-تتقدم-بشكاية-ضد.html"
     },
@@ -466,6 +491,7 @@
       "lat": 31.62947,
       "lng": -7.98108,
       "date": "2026-12-10",
+      "published_at": "2026-12-10T10:43:55Z",
       "source_name": "Almarrakchia",
       "url": "https://www.almarrakchia.net/%d9%85%d8%b1%d8%a7%d9%83%d8%b4-%d8%aa%d9%88%d8%a7%d8%ac%d9%87-%d9%81%d9%88%d8%b6%d9%89-%d8%b1%d9%85%d9%8a-%d9%85%d8%ae%d9%84%d9%81%d8%a7%d8%aa-%d8%a7%d9%84%d8%a8%d9%86%d8%a7%d8%a1-%d9%88%d8%a7%d9%84/"
     },
@@ -478,6 +504,7 @@
       "lat": 34.02088,
       "lng": -6.84165,
       "date": "2026-12-10",
+      "published_at": "2026-12-10T10:38:53Z",
       "source_name": "Attasiaa",
       "url": "https://www.attasiaa.com/%d9%85%d8%a8%d8%a7%d8%af%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d8%a8%d8%a5%d9%81%d8%b1%d9%8a%d9%82%d9%8a%d8%a7-%d9%88%d9%85%d9%88%d9%86%d8%af%d9%8a%d8%a7%d9%84-2030-%d8%b9%d9%84/"
     },
@@ -490,6 +517,7 @@
       "lat": 31.0400287,
       "lng": -6.8634831,
       "date": "2026-12-10",
+      "published_at": "2026-12-10T10:29:50Z",
       "source_name": "زنقة 20",
       "url": "https://rue20.com/1051925.html"
     },
@@ -502,6 +530,7 @@
       "lat": 31.5125,
       "lng": -9.7697,
       "date": "2026-12-10",
+      "published_at": "2026-12-10T10:25:04Z",
       "source_name": "Attasiaa",
       "url": "https://www.attasiaa.com/%d8%a7%d9%84%d8%b2%d8%a7%d9%88%d9%8a%d8%a9-%d8%a7%d9%84%d9%82%d8%a7%d8%af%d8%b1%d9%8a%d8%a9-%d8%a8%d8%a7%d9%84%d8%b5%d9%88%d9%8a%d8%b1%d8%a9/"
     },
@@ -514,6 +543,7 @@
       "lat": 31.5118281,
       "lng": -9.7620903,
       "date": "2026-12-10",
+      "published_at": "2026-12-10T10:21:21Z",
       "source_name": "Tourism Daily News",
       "url": "https://tourismdailynews.com/2026/12/10/chedi-%D8%AA%D8%AF%D8%AE%D9%84-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D8%A8%D9%81%D9%86%D8%AF%D9%82%D9%8A%D9%86-%D9%81%D8%A7%D8%AE%D8%B1%D9%8A%D9%86-%D9%88%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1/"
     },
@@ -526,6 +556,7 @@
       "lat": 30.42018,
       "lng": -9.59815,
       "date": "2026-12-10",
+      "published_at": "2026-12-10T10:11:00Z",
       "source_name": "يابلادي",
       "url": "https://ar.yabiladi.com/articles/details/210190/الأسد-الإفريقي-2027-أكادير-تحتضن.html"
     },
@@ -538,6 +569,7 @@
       "lat": 31.0400287,
       "lng": -6.8634831,
       "date": "2026-12-10",
+      "published_at": "2026-12-10T09:33:46Z",
       "source_name": "Google News",
       "url": "https://inews.ma/news/8853337"
     },
@@ -550,6 +582,7 @@
       "lat": 31.5132754,
       "lng": -9.7688179,
       "date": "2026-12-10",
+      "published_at": "2026-12-10T09:31:16.083000Z",
       "source_name": "Zawya",
       "url": "https://www.zawya.com/ar/بيانا-صحفية/أخبار-الشركات/شيدي-للضيافة-تدشن-حضورها-في-المغرب-بتوقيع-اتفاقيتين-لإطلاق-فندقين-في-مدينة-الصويرة-على-ساحل-المحيط-الأطلسي-2904119"
     },
@@ -562,6 +595,7 @@
       "lat": 31.62947,
       "lng": -7.98108,
       "date": "2026-12-10",
+      "published_at": "2026-12-10T09:14:59Z",
       "source_name": "راديو تطوان",
       "url": "https://radiotetouan.ma/المغرب-التطواني-يحل-ضيفاً-على-الكوكب-ا/رياضة/"
     },
@@ -574,6 +608,7 @@
       "lat": 31.0400287,
       "lng": -6.8634831,
       "date": "2026-12-10",
+      "published_at": "2026-12-10T09:14:17Z",
       "source_name": "Almaghreb24",
       "url": "https://www.almaghreb24.com/مركب-نور-ورزازات-يجمع-وفدا-دبلوماسيا-م/"
     },
@@ -586,6 +621,7 @@
       "lat": 33.5631545,
       "lng": -7.6604232,
       "date": "2026-12-10",
+      "published_at": "2026-12-10T09:05:02Z",
       "source_name": "Nuevaradio",
       "url": "https://www.nuevaradio.org/2026/12/10/marruecos-propone-casablanca-como-sede-del-centro-audiovisual-para-el-mundial-2030-compitiendo-con-espana-y-buscando-asegurar-la-final-del-torneo/"
     },
@@ -598,6 +634,7 @@
       "lat": 35.4711261,
       "lng": -6.0303823,
       "date": "2026-12-10",
+      "published_at": "2026-12-10T09:03:19Z",
       "source_name": "Volcano Discovery",
       "url": "https://www.volcanodiscovery.com/earthquakes/quake-info/23841244/mag1quake-Dec-10-2026-Morocco-Strait-OF-Gibraltar.html"
     },
@@ -610,6 +647,7 @@
       "lat": 34.02088,
       "lng": -6.84165,
       "date": "2026-12-10",
+      "published_at": "2026-12-10T09:00:03Z",
       "source_name": "Sabah Agadir",
       "url": "https://sabahagadir.ma/501343.html"
     },
@@ -622,6 +660,7 @@
       "lat": 34.011215,
       "lng": -6.821654,
       "date": "2026-12-10",
+      "published_at": "2026-12-10T08:47:16Z",
       "source_name": "Atalayar",
       "url": "https://www.atalayar.com/en/politics/portugal-and-romania-are-driving-morocco-s-european-axis-through-their-support-for-the-sahara-atlantic-security-and-value-chains/20261210094716231142.html"
     },
@@ -634,140 +673,9 @@
       "lat": 34.02088,
       "lng": -6.84165,
       "date": "2026-12-10",
+      "published_at": "2026-12-10T08:47:16Z",
       "source_name": "Atalayar",
       "url": "https://www.atalayar.com/politica/portugal-rumania-impulsan-eje-europeo-marruecos-respaldo-sahara-seguridad-atlantica-cadenas-valor/20261210094716231142.html"
-    },
-    {
-      "id": "auto-5eddf8fe1c54077d",
-      "title": "Marruecos desafía a España: quiere el centro audiovisual del Mundial 2030 en Casablanca, otra baza para llevarse la final",
-      "summary": "FIFA inspectors visited Casablanca on December 3, 2026, to inspect proposed 2030 World Cup infrastructure including the site for the international broadcast center.",
-      "category": "Economy",
-      "city": "Casablanca",
-      "lat": 33.57311,
-      "lng": -7.58984,
-      "date": "2026-12-10",
-      "source_name": "El Español",
-      "url": "https://www.elespanol.com/deportes/futbol/20261210/marruecos-desafia-espana-quiere-centro-audiovisual-mundial-casablanca-baza-llevarse-final/1003744488205_0.html"
-    },
-    {
-      "id": "auto-bed610422d94aa4f",
-      "title": "Intelligence artificielle : Ahmed Rahhou échange avec l’ambassadeur américain - Lebrief",
-      "summary": "Ahmed Rahhou held discussions with the US ambassador in Rabat concerning artificial intelligence.",
-      "category": "Society",
-      "city": "Rabat",
-      "lat": 34.02088,
-      "lng": -6.84165,
-      "date": "2026-12-10",
-      "source_name": "Lebrief",
-      "url": "https://www.lebrief.ma/100176211-maroc-etats-unis-ahmed-rahhou-recoit-lambassadeur-americain-a-rabat/"
-    },
-    {
-      "id": "auto-6c78e1167ecc51ef",
-      "title": "نور ورزازات: 580 ميغاواط أمام تحدي البطاريات الرخيصة - Detafour",
-      "summary": "An analysis report discusses the Ouarzazate Noor solar power station and storage challenges.",
-      "category": "Society",
-      "city": "محطة نور ورزازات, Ouarzazate",
-      "lat": 31.0400287,
-      "lng": -6.8634831,
-      "date": "2026-12-10",
-      "source_name": "Detafour",
-      "url": "https://detafour.com/%D9%86%D9%88%D8%B1-%D9%88%D8%B1%D8%B2%D8%A7%D8%B2%D8%A7%D8%AA-%D8%A7%D9%84%D8%A8%D8%B7%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%84%D8%AD-%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%87%D8%B1-%D8%A7/"
-    },
-    {
-      "id": "auto-f72312d6e7606e43",
-      "title": "Estadísticas de hanza samoumy: goles, asistencias y partidos por temporada | All Football",
-      "summary": "Football player Hanza Samoumy's career statistics with Mouloudia d'Oujda in the Botola Maroc Telecom were detailed in database records up to December 2026.",
-      "category": "Sports",
-      "city": "Oujda",
-      "lat": 34.68137,
-      "lng": -1.90858,
-      "date": "2026-12-10",
-      "source_name": "懂球帝",
-      "url": "https://m.dongqiudi.com/es/player/50618507"
-    },
-    {
-      "id": "auto-b0399a23fb5a3f2e",
-      "title": "Más de 4.000 marroquíes con DNI español cruzaron la frontera en Melilla para votar cuando sólo hay 378 censados en Nador",
-      "summary": "Thousands of Moroccan citizens with Spanish IDs crossed the border from Nador into Melilla to vote in Spanish general elections, sparking political controversy and legal appeals by Vox.",
-      "category": "Politics",
-      "city": "Paso fronterizo de Beni Enzar, Nador",
-      "lat": 35.2672603,
-      "lng": -2.9335117,
-      "date": "2026-12-10",
-      "source_name": "OkDiario",
-      "url": "https://okdiario.com/espana/mas-4-000-marroquies-dni-espanol-cruzaron-frontera-melilla-votar-cuando-solo-hay-378-censados-nador-21368535"
-    },
-    {
-      "id": "auto-4c976c6d35de36a3",
-      "title": "مدينة فاس تلتفت إلى سينما جيل الرواد",
-      "summary": "The 30th edition of the 'City through the Eyes of Filmmakers' film festival opened in Fes, honoring pioneering Moroccan cinema figures.",
-      "category": "Society",
-      "city": "قاعة مندوبية وزارة الثقافة, Fes",
-      "lat": 34.03313,
-      "lng": -5.00028,
-      "date": "2026-12-10",
-      "source_name": "Hespress",
-      "url": "https://www.hespress.com/مدينة-فاس-تلتفت-إلى-سينما-جيل-الرواد-1853064.html"
-    },
-    {
-      "id": "auto-7984a1f03a0527a5",
-      "title": "Meliá firma nuevos acuerdos en Marruecos para abrir un hotel en Agadir y ampliar Sol Marrakech - Nexotur.com",
-      "summary": "Meliá Hotels International signed new agreements with Foundoukia Holding to open a new four-star resort in Agadir and expand the Sol Marrakech resort by 2028.",
-      "category": "Economy",
-      "city": "Agadir",
-      "lat": 30.42018,
-      "lng": -9.59815,
-      "date": "2026-12-10",
-      "source_name": "Nexotur.com",
-      "url": "https://nexotur.com/melia-firma-dos-nuevos-acuerdos-en-marruecos-para-abrir-un-hotel-en-agadir-y-ampliar-sol-marrakech/"
-    },
-    {
-      "id": "auto-70c7833fa308d72d",
-      "title": "7400 مرآة وملح منصهر لتوليد الكهرباء ليلا.. هل يصمد “نور ورزازات” المغربي أمام ثورة البطاريات الرخيصة",
-      "summary": "An economic report analyzed the operations, technological challenges, and nighttime electricity generation capacity of the Noor Ouarzazate solar power complex.",
-      "category": "Economy",
-      "city": "مركب نور ورزازات, Ouarzazate",
-      "lat": 31.0400287,
-      "lng": -6.8634831,
-      "date": "2026-12-10",
-      "source_name": "العمق المغربي",
-      "url": "https://al3omk.com/1217773.html"
-    },
-    {
-      "id": "auto-912bcd67539bdacf",
-      "title": "الكلام النابي لرئيس مجلس النواب يتجاوز حدود المغرب",
-      "summary": "Qatari network Al Jazeera reported on the controversy surrounding Moroccan House of Representatives President Ahmed Touizi uttering an offensive phrase during a parliamentary session on December 7, 2026.",
-      "category": "Society",
-      "city": "مجلس النواب, Rabat",
-      "lat": 34.02088,
-      "lng": -6.84165,
-      "date": "2026-12-10",
-      "source_name": "Almarrakchia",
-      "url": "https://www.almarrakchia.net/touizi-parliament-controversy-international-media/"
-    },
-    {
-      "id": "auto-ea70fd8b9b43ac9e",
-      "title": "الرباط تحتضن أشغال المنتدى الإماراتي-المغربي الأول للإعلام المسؤول - Medi1 News",
-      "summary": "The first Emirati-Moroccan Responsible Media Forum kicked off in Rabat.",
-      "category": "Society",
-      "city": "Rabat",
-      "lat": 34.02088,
-      "lng": -6.84165,
-      "date": "2026-12-10",
-      "source_name": "Medi1 News",
-      "url": "https://www.medi1news.com/ar/article/419040.html"
-    },
-    {
-      "id": "auto-d6bc570e0bbbd81f",
-      "title": "الزليج المغربي.. وزارة الثقافة توضح خلفيات إنذاراتها لوسائل الإعلام",
-      "summary": "Morocco's Ministry of Youth, Culture and Communication has issued formal warnings to international media outlets for unauthorized use of images of Moroccan artisans and workshops in coverage of Algeria's zellige listing with UNESCO.",
-      "category": "Society",
-      "city": "Rabat",
-      "lat": 34.02088,
-      "lng": -6.84165,
-      "date": "2026-12-10",
-      "source_name": "سكاي نيوز عربية",
-      "url": "https://www.skynewsarabia.com/middle-east/1910402-%D8%A7%D9%84%D8%B2%D9%84%D9%8A%D8%AC-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%D9%8A-%D8%A7%D9%84%D8%B1%D8%A8%D8%A7%D8%B7-%D8%AA%D9%88%D8%B6%D8%AD-%D8%AE%D9%84%D9%81%D9%8A%D8%A7%D8%AA-%D8%A5%D9%86%D8%B0%D8%A7%D8%B1%D8%A7%D8%AA%D9%87%D8%A7-%D9%84%D9%88%D8%B3%D8%A7%D8%A6%D9%84-%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%85"
     }
   ]
 }
