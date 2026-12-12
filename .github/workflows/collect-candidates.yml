@@ -28,6 +28,9 @@ jobs:
           ref: main
           persist-credentials: true
 
+      - name: Sync latest main before collecting
+        run: git pull --rebase origin main
+
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
@@ -43,7 +46,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git pull --rebase origin main
           git add candidates/latest.json
           if git diff --cached --quiet; then
             echo "Candidate feed unchanged; no commit needed."
