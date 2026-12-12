@@ -39,6 +39,37 @@
       .map-legend[open] .map-legend-items{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:14px}
       .map-legend-item{font-size:10px}
     }
+
+    /* Mobile map layout: keep controls out of story popups and give each overlay its own lane. */
+    @media(max-width:700px){
+      .map-toggle{z-index:900;top:12px;left:12px}
+      .timeline-control{
+        top:auto;
+        bottom:calc(112px + env(safe-area-inset-bottom));
+        left:12px;
+        width:calc(100% - 24px);
+        z-index:600;
+        padding:7px 9px;
+        border-radius:11px;
+      }
+      .timeline-row{grid-template-columns:auto minmax(44px,1fr) auto;gap:6px}
+      .timeline-row button{min-height:36px;padding:0 9px}
+      .timeline-row output{min-width:62px;font-size:9px}
+      .map-legend{z-index:600;bottom:calc(48px + env(safe-area-inset-bottom));left:10px}
+      .map-hint{display:none}
+      .news-popup{z-index:1800}
+      .news-popup .leaflet-popup-content{
+        width:min(260px,calc(100vw - 84px))!important;
+        max-width:calc(100vw - 84px);
+        max-height:min(210px,38dvh);
+        overflow-y:auto;
+        overscroll-behavior:contain;
+        -webkit-overflow-scrolling:touch;
+      }
+      .popup-card{padding:11px}
+      .popup-title{font-size:13px;line-height:1.35}
+      .popup-summary{font-size:10px;line-height:1.4;-webkit-line-clamp:2}
+    }
   </style>
 </head>
 <body>
