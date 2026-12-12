@@ -22,6 +22,23 @@
     @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important}}
     .language-control{display:flex;align-items:center;gap:6px;color:#bdccc3;font-size:10px;white-space:nowrap}.language-control select{max-width:110px;min-height:36px;padding:0 8px;border:1px solid #ffffff25;border-radius:8px;background:#ffffff0d;color:#fff;font-size:11px}.language-control option{background:#fff;color:var(--ink)}.timeline-control{position:absolute;z-index:800;top:16px;left:74px;width:min(430px,calc(100% - 96px));padding:10px 12px;border:1px solid #e4e9e5;border-radius:12px;background:#ffffffed;color:var(--ink);box-shadow:0 3px 14px #17251f18;font-size:11px;font-weight:700}.timeline-row{display:grid;grid-template-columns:auto minmax(70px,1fr) auto;align-items:center;gap:9px;margin-top:6px}.timeline-row button{min-height:32px;padding:0 10px;border:1px solid #dfe6e1;border-radius:7px;background:#fff;color:var(--green);font-size:11px;font-weight:700;cursor:pointer}.timeline-row input{width:100%;accent-color:var(--green)}.timeline-row output{min-width:76px;color:var(--muted);font-size:10px;text-align:right}.metric-grid{grid-template-columns:repeat(5,minmax(0,1fr))}[dir=rtl] .sidebar{border-right:0;border-left:1px solid var(--line)}[dir=rtl] .search-icon{left:auto;right:12px}[dir=rtl] .search{padding:0 37px 0 12px}[dir=rtl] .date-range input{text-align:right}
     @media(max-width:700px){.language-control{margin-left:auto}.language-control select{min-height:32px}.timeline-control{top:calc(env(safe-area-inset-top) + 126px);left:12px;width:calc(100% - 24px);padding:8px 10px}.timeline-row{grid-template-columns:auto minmax(48px,1fr) auto;gap:7px}.timeline-row output{min-width:65px}.metric-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    .map-legend{position:absolute;z-index:800;bottom:18px;left:14px;border:1px solid #e4e9e5;border-radius:10px;background:#ffffffed;color:var(--ink);box-shadow:0 3px 14px #17251f18;font-size:11px}
+    .map-legend summary{padding:8px 11px;font-weight:700;cursor:pointer;list-style:none}
+    .map-legend summary::-webkit-details-marker{display:none}
+    .map-legend-items{display:grid;gap:7px;padding:0 11px 10px}
+    .map-legend-item{display:flex;align-items:center;gap:7px;white-space:nowrap}
+    .map-legend-swatch{width:10px;height:10px;border-radius:50%;box-shadow:0 0 0 2px #fff,0 0 0 3px #dfe6e1}
+    .map-legend-note{display:block;padding-top:3px;color:var(--muted);font-size:10px}
+    .news-heatmap{position:absolute;top:0;left:0;pointer-events:none}
+    .news-pin{display:grid;width:34px;height:34px;place-items:center;border:2px solid #fff;border-radius:50%;box-shadow:0 2px 8px #17251f55}
+    .news-pin svg{width:19px;height:19px;overflow:visible}
+    @media(max-width:700px){
+      .map-toggle{position:absolute;top:12px;left:12px}
+      .timeline-control{top:68px;left:12px;width:calc(100% - 24px)}
+      .map-legend{bottom:calc(48px + env(safe-area-inset-bottom));left:10px}
+      .map-legend[open] .map-legend-items{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:14px}
+      .map-legend-item{font-size:10px}
+    }
   </style>
 </head>
 <body>
@@ -29,7 +46,7 @@
     <header class="topbar"><div class="brand"><div class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 21s7-6.1 7-12a7 7 0 1 0-14 0c0 5.9 7 12 7 12Z" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="9" r="2.5" stroke="currentColor" stroke-width="1.8"/><path d="m9 16 3-2 3 2-3 2-3-2Z" fill="currentColor" opacity=".8"/></svg></div><div><h1 data-i18n="brand">Morocco Live News Map</h1><p class="subtitle" data-i18n="tagline">The stories shaping Morocco today</p></div></div><nav class="main-nav" aria-label="Main navigation"><button class="nav-tab active" type="button" data-view="map-view" data-i18n="nav.map">Live Map</button><button class="nav-tab" type="button" data-view="analysis-view" data-i18n="nav.analysis">Data Analysis</button></nav><label class="language-control"><span data-i18n="language.label">Language</span><select id="language-select" data-i18n-aria="language.label" data-i18n-title="language.privacy" aria-label="Language" title="Uses browser language first; IP country is used as fallback"><option value="auto" data-i18n="language.auto">Auto</option><option value="en">English</option><option value="fr">Français</option><option value="ar">العربية</option><option value="es">Español</option></select></label><div class="updated" title="Timestamp supplied by news.json"><span class="live-dot" aria-hidden="true"></span><div><span class="updated-label" data-i18n="updated.label">Last updated</span><span id="last-updated">Loading…</span></div></div></header>
     <section class="workspace app-view" id="map-view"><div class="drawer-backdrop" id="drawer-backdrop" aria-hidden="true"></div>
       <aside class="sidebar" id="sidebar" data-i18n-aria="map.sidebar" aria-label="Latest news stories"><div class="side-head"><div class="side-title-row"><h2 class="side-title" data-i18n="map.latest">Last 48 hours in Morocco</h2><span class="story-count" id="story-count">0 stories</span></div><div class="filters"><label class="search-wrap"><svg class="search-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 4.2 4.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><input class="search" id="search" type="search" data-i18n-placeholder="map.search" data-i18n-aria="map.searchLabel" placeholder="Search headlines…" aria-label="Search headlines"></label><select class="category-select" id="category-filter" aria-label="Filter by category"><option value="all" data-i18n="map.allCategories">All categories</option><option value="Economy" data-i18n="category.economy">Economy</option><option value="Politics" data-i18n="category.politics">Politics</option><option value="Sports" data-i18n="category.sports">Sports</option><option value="Tech" data-i18n="category.tech">Tech</option><option value="Society" data-i18n="category.society">Society</option></select><div class="date-range"><label for="date-from" data-i18n="date.from">From</label><input id="date-from" type="date" data-i18n-aria="date.start" aria-label="Start date"><label for="date-to" data-i18n="date.to">To</label><input id="date-to" type="date" data-i18n-aria="date.end" aria-label="End date"></div></div></div><p class="list-caption" id="list-caption" data-i18n="map.caption">Stories in the last 48 hours</p><div class="story-list" id="story-list" aria-live="polite"><div class="empty-state" data-i18n="map.loading">Loading the latest stories…</div></div></aside>
-      <section class="map-area" data-i18n-aria="map.region" aria-label="Interactive map of Morocco news"><button class="map-toggle" id="sidebar-toggle" type="button" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6.5h16M4 12h16M4 17.5h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span class="mobile-label" data-i18n="map.stories">Stories</span></button><div id="map" role="application" data-i18n-aria="map.application" aria-label="Map showing news stories across Morocco"></div><div class="timeline-control"><label for="timeline-slider" data-i18n="timeline.label">Story timeline</label><div class="timeline-row"><button id="timeline-play" type="button" data-i18n="timeline.play">Play</button><input id="timeline-slider" type="range" min="0" max="0" value="0" data-i18n-aria="timeline.label" aria-label="Story timeline"><output id="timeline-date">Latest 48 hours</output></div></div><div class="map-hint" data-i18n="map.hint">Tap a pin or Stories to explore</div></section>
+      <section class="map-area" data-i18n-aria="map.region" aria-label="Interactive map of Morocco news"><button class="map-toggle" id="sidebar-toggle" type="button" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6.5h16M4 12h16M4 17.5h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span class="mobile-label" data-i18n="map.stories">Stories</span></button><div id="map" role="application" data-i18n-aria="map.application" aria-label="Map showing news stories across Morocco"></div><div class="timeline-control"><label for="timeline-slider" data-i18n="timeline.label">Story timeline</label><div class="timeline-row"><button id="timeline-play" type="button" data-i18n="timeline.play">Play</button><input id="timeline-slider" type="range" min="0" max="0" value="0" data-i18n-aria="timeline.label" aria-label="Story timeline"><output id="timeline-date">Latest 48 hours</output></div></div><details class="map-legend"><summary data-i18n="map.legend">Category colors</summary><div class="map-legend-items"><span class="map-legend-item"><i class="map-legend-swatch" style="background:#16835d"></i><span data-i18n="category.economy">Economy</span></span><span class="map-legend-item"><i class="map-legend-swatch" style="background:#7560cb"></i><span data-i18n="category.politics">Politics</span></span><span class="map-legend-item"><i class="map-legend-swatch" style="background:#e08024"></i><span data-i18n="category.sports">Sports</span></span><span class="map-legend-item"><i class="map-legend-swatch" style="background:#2780c2"></i><span data-i18n="category.tech">Tech</span></span><span class="map-legend-item"><i class="map-legend-swatch" style="background:#d35470"></i><span data-i18n="category.society">Society</span></span><span class="map-legend-note" data-i18n="map.heatLegend">Brighter areas indicate more stories</span></div></details><div class="map-hint" data-i18n="map.hint">Zoom in or open Stories to explore</div></section>
     </section>
 
     <section class="data-view app-view" id="analysis-view" data-i18n-aria="analysis.aria" aria-label="News data analysis">
@@ -55,12 +72,18 @@
   <script>
     (()=>{'use strict';
       const COLORS={Economy:'#16835d',Politics:'#7560cb',Sports:'#e08024',Tech:'#2780c2','Weather/Society':'#d35470',Society:'#d35470'};
+      const ICON_ZOOM=8;
       const mobile=window.matchMedia('(max-width:700px)');
       const map=L.map('map',{zoomControl:false,scrollWheelZoom:false,tap:true,touchZoom:true}).setView([31.7917,-7.0926],6);
       L.control.zoom({position:'bottomright'}).addTo(map);
       L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a>'}).addTo(map);
+      const heatmapPane=map.createPane('newsHeatmapPane');
+      heatmapPane.style.zIndex='450';
+      heatmapPane.style.pointerEvents='none';
+      const heatCanvas=L.DomUtil.create('canvas','news-heatmap',heatmapPane);
+      const heatContext=heatCanvas.getContext('2d');
       const sidebar=document.getElementById('sidebar'),list=document.getElementById('story-list'),search=document.getElementById('search'),categoryFilter=document.getElementById('category-filter'),backdrop=document.getElementById('drawer-backdrop'),toggle=document.getElementById('sidebar-toggle');
-      const markers=new Map();let articles=[],historicalArticles=[],activeId=null,lastUpdatedAt=null;
+      const markers=new Map();let articles=[],historicalArticles=[],activeId=null,lastUpdatedAt=null,filteredArticles=[];
       const loadHistoricalArticles=async()=>{
         try{
           const response=await fetch('archive/index.json?v='+Date.now(),{cache:'no-store'});
@@ -96,7 +119,45 @@
       const categoryLabel=category=>{const keys={Economy:'category.economy',Politics:'category.politics',Sports:'category.sports',Tech:'category.tech',Society:'category.society'};return keys[category]?t(keys[category]):category||'News'};
       const formatDate=value=>{const d=new Date(value);return Number.isNaN(d.getTime())?String(value||'Date unavailable'):new Intl.DateTimeFormat(locale(),{year:'numeric',month:'short',day:'numeric'}).format(d)};
       const safeUrl=value=>{try{const u=new URL(value);return['http:','https:'].includes(u.protocol)?u.href:'#'}catch{return'#'}};
-      const makeIcon=category=>{const color=COLORS[category]||'#69766e';return L.divIcon({className:'',html:`<div class="news-pin"><svg viewBox="0 0 38 46" aria-hidden="true"><path d="M19 1.5C9.5 1.5 2 8.8 2 17.8c0 12 17 26.2 17 26.2s17-14.2 17-26.2C36 8.8 28.5 1.5 19 1.5Z" fill="${color}" stroke="white" stroke-width="2"/><circle cx="19" cy="17.5" r="5.5" fill="white"/></svg></div>`,iconSize:[38,46],iconAnchor:[19,44],popupAnchor:[0,-40]})};
+      const iconPaths={Economy:'<path d="M4 19V5m0 14h16M8 16v-4m4 4V8m4 8v-6m4 6V4"/>',Politics:'<path d="m3 9 9-6 9 6H3Zm2 2v7m5-7v7m4-7v7m5-7v7M3 21h18M2 18h20"/>',Sports:'<circle cx="12" cy="12" r="9"/><path d="m8 4 2 5-4 3m10-8-2 5 4 3m-12 5h5l3 4m5-4h-5l-3 4"/>',Tech:'<rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4m6-4v4M9 18v4m6-4v4M2 9h4m-4 6h4m12-6h4m-4 6h4M10 10h4v4h-4z"/>',Society:'<circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20v-1a6 6 0 0 1 12 0v1H3Zm13-5a5 5 0 0 1 5 5h-4"/>',default:'<path d="M5 3h10l4 4v14H5zM15 3v5h5M8 12h8m-8 4h8"/>'};
+      const makeIcon=category=>{const color=COLORS[category]||'#69766e',path=iconPaths[category]||iconPaths.default;return L.divIcon({className:'',html:`<div class="news-pin" style="background:${color}"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${path}</svg></div>`,iconSize:[34,34],iconAnchor:[17,17],popupAnchor:[0,-19]})};
+      const colorParts=color=>{const hex=color.slice(1);return[parseInt(hex.slice(0,2),16),parseInt(hex.slice(2,4),16),parseInt(hex.slice(4,6),16)]};
+      const drawHeatmap=()=>{
+        const size=map.getSize(),ratio=window.devicePixelRatio||1;
+        heatCanvas.width=Math.round(size.x*ratio);heatCanvas.height=Math.round(size.y*ratio);
+        heatCanvas.style.width=`${size.x}px`;heatCanvas.style.height=`${size.y}px`;
+        L.DomUtil.setPosition(heatCanvas,map.containerPointToLayerPoint([0,0]));
+        heatCanvas.setAttribute('aria-hidden','true');
+        heatContext.setTransform(ratio,0,0,ratio,0,0);
+        heatContext.clearRect(0,0,size.x,size.y);
+        if(map.getZoom()>=ICON_ZOOM)return;
+        const radius=Math.max(26,56-(map.getZoom()-6)*8);
+        heatContext.globalCompositeOperation='screen';
+        for(const article of filteredArticles){
+          const point=map.latLngToContainerPoint([Number(article.lat),Number(article.lng)]);
+          if(point.x < -radius || point.y < -radius || point.x > size.x+radius || point.y > size.y+radius)continue;
+          const [red,green,blue]=colorParts(COLORS[article.category]||'#69766e');
+          const gradient=heatContext.createRadialGradient(point.x,point.y,0,point.x,point.y,radius);
+          gradient.addColorStop(0,`rgba(${red},${green},${blue},0.55)`);
+          gradient.addColorStop(0.35,`rgba(${red},${green},${blue},0.25)`);
+          gradient.addColorStop(1,`rgba(${red},${green},${blue},0)`);
+          heatContext.fillStyle=gradient;
+          heatContext.fillRect(point.x-radius,point.y-radius,radius*2,radius*2);
+        }
+        heatContext.globalCompositeOperation='source-over';
+      };
+      const syncMapLayers=()=>{
+        const showIcons=map.getZoom()>=ICON_ZOOM;
+        const visibleIds=showIcons?new Set(filteredArticles.map(article=>String(article.id))):new Set();
+        heatCanvas.style.display=showIcons?'none':'block';
+        for(const [id,marker] of markers){
+          const visible=visibleIds.has(id);
+          if(visible&&!map.hasLayer(marker))marker.addTo(map);
+          else if(!visible&&map.hasLayer(marker)){marker.closePopup();marker.remove()}
+        }
+        if(!showIcons)drawHeatmap();
+      };
+      map.on('moveend zoomend resize',syncMapLayers);
       const popupHtml=a=>{const category=escapeHtml(categoryLabel(a.category)),url=safeUrl(a.url),link=url==='#'?'':`<a class="read-link" href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(t('story.read'))} <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 13v6a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>`;return`<article class="popup-card"><div class="popup-top"><span class="badge ${categoryClass(a.category)}">${category}</span><span class="popup-date">${escapeHtml(formatDate(a.date))}</span></div><h3 class="popup-title">${escapeHtml(a.title)}</h3><div class="popup-city">${escapeHtml(a.city||t('story.morocco'))}</div><p class="popup-summary">${escapeHtml(a.summary)}</p>${link}<div class="popup-source">${escapeHtml(a.source_name||'')}</div></article>`};
       const setSidebar=open=>{sidebar.classList.toggle('collapsed',!open);backdrop.classList.toggle('visible',open&&mobile.matches);toggle.setAttribute('aria-expanded',String(open));toggle.setAttribute('aria-label',t(open?'map.hideStories':'map.showStories'));toggle.title=t(open?'map.hideStories':'map.showStories');window.setTimeout(()=>map.invalidateSize({pan:false}),300)};
       const selectStory=a=>{const marker=markers.get(String(a.id));if(!marker)return;activeId=String(a.id);document.querySelectorAll('.story-card').forEach(card=>card.classList.toggle('active',card.dataset.id===activeId));setSidebar(false);map.flyTo([Number(a.lat),Number(a.lng)],Math.max(map.getZoom(),9),{duration:.5});let opened=false;const open=()=>{if(opened)return;opened=true;marker.openPopup()};map.once('moveend',open);window.setTimeout(open,700)};
@@ -139,11 +200,12 @@
       const renderStories=()=>{
         const term=search.value.trim().toLocaleLowerCase(locale()),category=categoryFilter.value,from=dateFrom.value,to=dateTo.value;
         const filtered=articles.filter(a=>(!from||String(a.date||'')>=from)&&(!to||String(a.date||'')<=to)&&(category==='all'||a.category===category)&&(!term||`${a.title||''} ${a.city||''} ${a.summary||''}`.toLocaleLowerCase(locale()).includes(term)));
+        filteredArticles=filtered;
         listCaption.textContent=from===to&&from?t('map.captionDate',{date:formatDate(from)}):from||to?t('map.captionRange',{from:from||t('date.any'),to:to||t('date.any')}):t('map.allDates');
         document.getElementById('story-count').textContent=t('map.storyCount',{count:filtered.length,unit:t(filtered.length===1?'map.story':'map.storiesPlural')});
         list.innerHTML=filtered.length?filtered.map(a=>`<button class="story-card${String(a.id)===activeId?' active':''}" type="button" data-id="${escapeHtml(a.id)}"><span class="card-meta"><span class="badge ${categoryClass(a.category)}">${escapeHtml(categoryLabel(a.category))}</span><span class="card-date">${escapeHtml(formatDate(a.date))}</span></span><span class="card-title">${escapeHtml(a.title)}</span><span class="card-location"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="1.7"/></svg>${escapeHtml(a.city||t('story.morocco'))}</span></button>`).join(''):`<div class="empty-state">${escapeHtml(t('map.empty'))}</div>`;
         list.querySelectorAll('.story-card').forEach(card=>card.addEventListener('click',()=>{const article=articles.find(a=>String(a.id)===card.dataset.id);if(article)selectStory(article)}));
-        markers.forEach((marker,id)=>{const a=articles.find(item=>String(item.id)===id);if(a&&filtered.includes(a)){if(!map.hasLayer(marker))marker.addTo(map)}else if(map.hasLayer(marker))marker.closePopup().remove()});
+        syncMapLayers();
       };
       dateFrom.addEventListener('change',()=>{syncTimelineFromDates();renderStories()});dateTo.addEventListener('change',()=>{syncTimelineFromDates();renderStories()});
       timelineSlider.addEventListener('input',()=>setTimelineIndex(timelineSlider.value));
@@ -179,6 +241,7 @@
           marker.on('click',()=>{activeId=String(a.id);document.querySelectorAll('.story-card').forEach(card=>card.classList.toggle('active',card.dataset.id===activeId))});
           markers.set(String(a.id),marker);
         });
+        drawHeatmap();
         initializeTimeline();
       }).catch(error=>{
         document.getElementById('last-updated').textContent='Unavailable';
