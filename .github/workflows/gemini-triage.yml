@@ -114,6 +114,9 @@ jobs:
         with:
           python-version: "3.x"
 
+      - name: Sync latest main before merging results
+        run: git pull --rebase origin main
+
       - name: Download every available batch result
         continue-on-error: true
         uses: actions/download-artifact@v4
@@ -141,7 +144,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git pull --rebase origin main
           git add candidates/gemini_triage_latest.json candidates/gemini_triage_cache.json data/morocco_venue_cache.json news.json
           if git diff --cached --quiet; then
             echo "Merged Gemini output unchanged; no commit needed."
