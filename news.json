@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T22:27:27.532801Z",
+  "last_updated": "2026-12-13T08:41:12.000Z",
   "articles": [
     {
       "id": "auto-1a4e22b3893e5ef2",
@@ -1118,6 +1118,18 @@
       "published_at": "2026-12-10T22:35:20Z",
       "source_name": "جورنال 24",
       "url": "https://journal24.ma/2026/12/10/آثار-أقدام-صوروبودات-عمرها-190-مليون-سنة/"
+    },
+    {
+      "id": "manual-20261212-cmc-souss-massa-food-safety",
+      "title": "Suspected food-poisoning cases reported at vocational campus near Agadir",
+      "summary": "A suspected food-poisoning incident affected 41 trainees at the Cité des Métiers et des Compétences in Drarga near Agadir on 12 December 2026. Al Mochahid reported that the trainees received medical assessment while authorities investigated the meal served on campus.",
+      "category": "Society",
+      "city": "Cité des Métiers et des Compétences, Drarga (Agadir)",
+      "lat": 30.3923554,
+      "lng": -9.4640084,
+      "date": "2026-12-12",
+      "source_name": "Al Mochahid",
+      "url": "https://www.almochahid.com/archives/27022"
     }
   ]
 }
