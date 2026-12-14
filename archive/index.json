@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T08:41:12.000Z",
+  "last_updated": "2026-12-14T08:09:10Z",
   "months": [
     {
       "year": 2026,
@@ -11,7 +11,8 @@
       "year": 2026,
       "month": "12",
       "path": "archive/2026/12.json",
-      "article_count": 112
+      "article_count": 178
     }
-  ]
+  ],
+  "sha": "0b7e89e4e885d389d3f001b894b9bc17b003c567"
 }
