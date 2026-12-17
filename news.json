@@ -1,6 +1,71 @@
 {
-  "last_updated": "2026-12-17T00:51:06.432618Z",
+  "last_updated": "2026-12-17T05:53:29.922008Z",
   "articles": [
+    {
+      "id": "auto-d4f83e351590d633",
+      "title": "High-Tech Training Hub Takes Shape In Morocco",
+      "summary": "Morocco and the United States are developing the Africa Multi-Domain Training and Experimentation Center (AMTEC) in Tan-Tan, conducting live-fire demonstrations and drone academy graduations.",
+      "category": "Society",
+      "city": "Africa Multi-Domain Training and Experimentation Center, Tan-Tan",
+      "lat": 28.438,
+      "lng": -11.103,
+      "date": "2026-12-17",
+      "published_at": "2026-12-17T02:01:32Z",
+      "source_name": "Eurasia Review",
+      "url": "https://www.eurasiareview.com/17122026-high-tech-training-hub-takes-shape-in-morocco/"
+    },
+    {
+      "id": "auto-e3d1bed3356b7a08",
+      "title": "بعد سنة من افتتاحه.. مقهى أشرف حكيمي بالدار البيضاء يغلق أبوابه",
+      "summary": "The 'JUJ' cafe, bearing the name of Moroccan footballer Achraf Hakimi in Casablanca, is set to close its doors on December 31, 2026, after operating for one year.",
+      "category": "Economy",
+      "city": "مقهى JUJ, Casablanca",
+      "lat": 33.5608844,
+      "lng": -7.6716344,
+      "date": "2026-12-17",
+      "published_at": "2026-12-17T00:00:48Z",
+      "source_name": "مراكش الاخبارية",
+      "url": "https://marrakech7.com/00005020-2/"
+    },
+    {
+      "id": "auto-b3e7c798dd246cee",
+      "title": "انعقاد الدورة 2 من مؤتمر \"AI:CASABLANCA\" حول مستقبل العمل وتنافسية المقاولات في ظل الذكاء الاصطناعي - Medi1 News",
+      "summary": "The 2nd edition of the 'AI:CASABLANCA' conference on the future of work and artificial intelligence takes place in Casablanca.",
+      "category": "Society",
+      "city": "Casablanca",
+      "lat": 33.57311,
+      "lng": -7.58984,
+      "date": "2026-12-16",
+      "published_at": "2026-12-16T23:58:12Z",
+      "source_name": "Medi1 News",
+      "url": "https://www.medi1news.com/ar/article/419902.html"
+    },
+    {
+      "id": "auto-95a099e82724d1f4",
+      "title": "بعد انطلاقتها من مراكش.. «Bolt» تتوسع بالمغرب وسط صراع الطاكسيات وسيارات التطبيقات - المراكشية ..أول إخبارية في المغرب",
+      "summary": "Ridesharing platform Bolt officially expanded its services to Casablanca on December 16, 2026, amidst ongoing regulatory debates involving taxi drivers.",
+      "category": "Sports",
+      "city": "Casablanca",
+      "lat": 33.57311,
+      "lng": -7.58984,
+      "date": "2026-12-16",
+      "published_at": "2026-12-16T23:58:10Z",
+      "source_name": "المراكشية",
+      "url": "https://www.almarrakchia.net/bolt-marrakech-casablanca/"
+    },
+    {
+      "id": "auto-07f75d8f2cd1a70a",
+      "title": "أخبار المغرب العاجلة",
+      "summary": "عمل إقليم تنغير يشرف على الافتتاح الرسمي لدار الأيتام.",
+      "category": "Society",
+      "city": "دار الأيتام تنغير, تنغير",
+      "lat": 31.3906275,
+      "lng": -5.5283392,
+      "date": "2026-12-16",
+      "published_at": "2026-12-16T22:52:08Z",
+      "source_name": "Google News",
+      "url": "https://inews.ma/news/8867535"
+    },
     {
       "id": "auto-b562630bef510784",
       "title": "خلاف بسبب سيجارة ينتهي بطعن بائع سجائر بالتقسيط بسلاح أبيض بمنطقة أبواب مراكش",
@@ -16,14 +81,14 @@
     },
     {
       "id": "auto-9ff47b4e95de2052",
-      "title": "Morocco Advances Plans for 500 MW Green Data Center Campus in Dakhla",
-      "summary": "A strategic committee met to advance plans for developing a 500 MW green data center campus in Dakhla under the Igoudar Numérique program.",
+      "title": "One moment, please... Loader",
+      "summary": "One moment, please... Loader",
       "category": "Economy",
       "city": "Dakhla",
       "lat": 23.68477,
       "lng": -15.95798,
       "date": "2026-12-16",
-      "published_at": "2026-12-16T20:57:00Z",
+      "published_at": "2026-12-16T20:57:02Z",
       "source_name": "Morocco World News",
       "url": "https://www.moroccoworldnews.com/2026/12/351542/morocco-advances-plans-for-500-mw-green-data-center-campus-in-dakhla/"
     },
@@ -41,17 +106,30 @@
       "url": "https://ahdatdakhla.com/%d8%ac%d8%ab%d8%a9-%d9%85%d8%aa%d8%ad%d9%84%d9%84%d8%a9-%d8%aa%d9%84%d9%81%d8%b8%d9%87%d8%a7-%d8%a3%d9%85%d9%88%d8%a7%d8%ac-%d8%a7%d9%84%d8%a8%d8%ad%d8%b1-%d8%a8%d8%b4%d8%a7%d8%b7%d8%a6-%d8%a7%d9%84/"
     },
     {
-      "id": "auto-b63215dc60d4fa9d",
-      "title": "المنصوري رئيسة الحكومة تستقبل وزير خارجية الكويت - مراكش الان",
-      "summary": "The head of government received Kuwaiti Foreign Minister Jarrah Jaber Al-Ahmad Al-Sabah in Rabat during the 10th session of the Moroccan-Kuwaiti Joint High Commission.",
-      "category": "Society",
-      "city": "Rabat",
-      "lat": 34.02088,
-      "lng": -6.84165,
+      "id": "auto-1a5c8159d2d56451",
+      "title": "أخبار المغرب العاجلة",
+      "summary": "أخبار المغرب العاجلة",
+      "category": "Sports",
+      "city": "Meknes",
+      "lat": 33.8986751,
+      "lng": -5.5499109,
       "date": "2026-12-16",
-      "published_at": "2026-12-16T20:44:49Z",
-      "source_name": "مراكش الان",
-      "url": "https://www.marrakechalaan.com/article-707293"
+      "published_at": "2026-12-16T20:36:13Z",
+      "source_name": "Google News",
+      "url": "https://inews.ma/news/8867248"
+    },
+    {
+      "id": "auto-8a4fe9006921450f",
+      "title": "أخبار المغرب العاجلة",
+      "summary": "أخبار المغرب العاجلة",
+      "category": "Society",
+      "city": "مطار الدار البيضاء, Casablanca",
+      "lat": 33.5936469,
+      "lng": -7.4630476,
+      "date": "2026-12-16",
+      "published_at": "2026-12-16T20:36:09Z",
+      "source_name": "Google News",
+      "url": "https://inews.ma/news/8867246"
     },
     {
       "id": "auto-1ecfcb52f5a90b68",
@@ -80,30 +158,30 @@
       "url": "https://www.larazon.es/espana/marruecos-invertira-4550-millones-euros-turismo-2031_202612166b22f15be379b114e4ded700.html"
     },
     {
-      "id": "auto-fba9bf445e8fe12e",
-      "title": "الفاسي الفهري يطالب بإنهاء \"سياسة الأمر الواقع\" في تدبير اللغات بالمغرب",
-      "summary": "Linguist Abdelkader Fassi Fehri delivered an inaugural lecture criticizing current language policies at the National Library of the Kingdom of Morocco in Rabat.",
-      "category": "Society",
-      "city": "المكتبة الوطنية للمملكة المغربية, Rabat",
-      "lat": 34.0079211,
-      "lng": -6.8426275,
-      "date": "2026-12-16",
-      "published_at": "2026-12-16T19:48:19Z",
-      "source_name": "Hespress",
-      "url": "https://www.hespress.com/الفاسي-الفهري-يطالب-بإنهاء-سياسة-الأم-1856986.html"
-    },
-    {
       "id": "auto-0765e98558aea288",
       "title": "أخبار المغرب العاجلة",
-      "summary": "A new 70,000-cubic-meter drinking water reservoir was inaugurated in the Hay Hassani district of Casablanca.",
+      "summary": "تدشين خزان للماء الصالح الشرب بسعة 70 ألف متر مكعب بعمالة الحي الحسني بالدار البيضاء.",
       "category": "Economy",
-      "city": "الحي الحسني, Casablanca",
-      "lat": 33.5445025,
-      "lng": -7.6826997,
+      "city": "الحي الحسني, الدار البيضاء",
+      "lat": 33.2713823,
+      "lng": -7.5732477,
       "date": "2026-12-16",
-      "published_at": "2026-12-16T19:33:54Z",
+      "published_at": "2026-12-16T19:35:54Z",
       "source_name": "Google News",
       "url": "https://inews.ma/news/8867119"
+    },
+    {
+      "id": "auto-7a7eb48fdce9e08d",
+      "title": "المغرب يدخل سباق قرعة مونديال 2030 بتحفة زها حديد.. مسرح الرباط ينافس عملاقي مدريد ولشبونة! - العيون الآن",
+      "summary": "المغرب يشارك في فعاليات مرتبطة بقرعة مونديال 2030 عبر مسرح الرباط.",
+      "category": "Society",
+      "city": "مسرح الرباط, الرباط",
+      "lat": 34.0203362,
+      "lng": -6.8332562,
+      "date": "2026-12-16",
+      "published_at": "2026-12-16T19:17:27Z",
+      "source_name": "العيون الآن",
+      "url": "https://laayounenow.com/%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D9%8A%D8%AF%D8%AE%D9%84-%D8%B3%D8%A8%D8%A7%D9%82-%D9%82%D8%B1%D8%B9%D8%A9-%D9%85%D9%88%D9%86%D8%AF%D9%8A%D8%A7%D9%84-2030-%D8%A8%D8%AA%D8%AD%D9%81%D8%A9-%D8%B2/"
     },
     {
       "id": "auto-8d24eb27b0d7009c",
@@ -197,6 +275,19 @@
       "url": "https://www.elhadat24.com/politique/299600/"
     },
     {
+      "id": "auto-ae3e8d34829871d3",
+      "title": "أخبار المغرب العاجلة",
+      "summary": "SRM Fez-Meknes announced a 192.3 million MAD eco-investment to build and operate leachate treatment units at the Fez landfill.",
+      "category": "Economy",
+      "city": "طرح فاس, فاس",
+      "lat": 33.9902792,
+      "lng": -4.9878276,
+      "date": "2026-12-16",
+      "published_at": "2026-12-16T18:05:37Z",
+      "source_name": "inews.ma",
+      "url": "https://inews.ma/article/8809323-SRM%20Fez-Meknes%20Source%20to%20FesNews:%20192.3%20Million%20MAD%20Eco-Investment%20to%20Build%20and%20Operate%20Leachate%20Treatment%20Units%20at%20Fez%20Landfill-%D9%81%D8%A7%D8%B3%20%D9%86%D9%8A%D9%88%D8%B2%20%D9%85%D9%8A%D8%AF%D9%8A%D8%A7"
+    },
+    {
       "id": "auto-1c84be339b3f5d2e",
       "title": "التكوين المهني.. آفاق تعزيز الشراكة المغربية البريطانية محور لقاء بمراكش - | MapNews",
       "summary": "Rencontre à Marrakech portant sur le renforcement du partenariat maroco-britannique dans la formation professionnelle.",
@@ -223,17 +314,56 @@
       "url": "https://www.moroccoworldnews.com/2026/12/351487/morocco-to-host-world-golf-championship-for-first-time-in-2027/"
     },
     {
-      "id": "auto-df491f8bfe14975e",
-      "title": "رحيل صونيا كوهن .. \"حارسة الذاكرة اليهودية\" المتمسكة بالعيش في طنجة",
-      "summary": "وفاة صونيا كوهن، حارسة الذاكرة اليهودية المغربية وأحد مؤسسي المتحف اليهودي بطنجة، عن عمر يناهز 86 عاماً.",
+      "id": "auto-ab07fb5118905225",
+      "title": "رحيل صونيا كوهن .. \"حارسة الذاكرة اليهودية\" المتمسكة بالعيش في طنجة - Hespress",
+      "summary": "Sonia Cohen, known as the guardian of Jewish memory in Tangier, passed away.",
       "category": "Society",
-      "city": "المتحف اليهودي بطنجة, طنجة",
-      "lat": 30.3841174,
-      "lng": -9.5230207,
+      "city": "طنجة",
+      "lat": 35.7625681,
+      "lng": -5.8295062,
       "date": "2026-12-16",
-      "published_at": "2026-12-16T17:30:34Z",
+      "published_at": "2026-12-16T17:36:34Z",
       "source_name": "Hespress",
-      "url": "https://www.hespress.com/رحيل-صونيا-كوهن-حارسة-الذاكرة-اليهود-1856761.html"
+      "url": "https://www.hespress.com/%D8%B1%D8%AD%D9%8A%D9%84-%D8%B5%D9%88%D9%86%D9%8A%D8%A7-%D9%83%D9%88%D9%87%D9%86-%D8%AD%D8%A7%D8%B1%D8%B3%D8%A9-%D8%A7%D9%84%D8%B0%D8%A7%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D9%8A%D9%87%D9%88%D8%AF-1856761.html"
+    },
+    {
+      "id": "auto-23fa4fc594f2c000",
+      "title": "العيون.. انطلاق فعاليات الدورة الثانية للأيام الطبية المغربية الأمريكية | Page 2875 | MAP - | MapNews",
+      "summary": "The second edition of the Moroccan-American Medical Days kicked off in Laayoune.",
+      "category": "Society",
+      "city": "العيون",
+      "lat": 34.578344,
+      "lng": -2.502961,
+      "date": "2026-12-16",
+      "published_at": "2026-12-16T17:31:24Z",
+      "source_name": "| MapNews",
+      "url": "https://www.mapnews.ma/ar/actualites/%D8%AC%D9%87%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D9%8A%D9%88%D9%86-%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D9%81%D8%B9%D8%A7%D9%84%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9-%D9%84%D9%84%D8%A3%D9%8A%D8%A7%D9%85-%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9?page=2874"
+    },
+    {
+      "id": "auto-c8f6657315617934",
+      "title": "المغرب وفرنسا يعززان تعاونهما العسكري بمناورات بحرية وبرمائية مشتركة - العيون الآن",
+      "summary": "The Moroccan Royal Armed Forces and French military conducted a joint naval and amphibious exercise off the coast of Morocco on December 6 and 7, 2026.",
+      "category": "Society",
+      "city": "ميناء الدار البيضاء, Casablanca",
+      "lat": 33.6083681,
+      "lng": -7.5918748,
+      "date": "2026-12-16",
+      "published_at": "2026-12-16T17:23:38Z",
+      "source_name": "العيون الآن",
+      "url": "https://laayounenow.com/المغرب-وفرنسا-يعززان-تعاونهما-العسكر-2/"
+    },
+    {
+      "id": "auto-8c7d24c48ced05f7",
+      "title": "هل تتغير قواعد الانتخابات في المغرب؟.. مشروع قانون جديد يحمل \"مفاجآت\" للأحزاب والناخبين",
+      "summary": "The Moroccan government submitted draft law 079.26 to parliament to amend electoral lists and campaign funding rules.",
+      "category": "Society",
+      "city": "البرلمان, Rabat",
+      "lat": 34.0218454,
+      "lng": -6.8408929,
+      "date": "2026-12-16",
+      "published_at": "2026-12-16T17:18:00Z",
+      "source_name": "Akhbarona",
+      "url": "https://www.akhbarona.com/politic/437707.html"
     },
     {
       "id": "auto-ec953e8cb5f7e27a",
@@ -249,17 +379,30 @@
       "url": "https://www.jpost.com/diaspora/article-918441"
     },
     {
-      "id": "auto-1066b45702e2b0ab",
-      "title": "\"لقاءات السمارة\" تضع السلام والحوار في صلب دورتها الخامسة | Page 2876 | MAP - | MapNews",
-      "summary": "The fifth edition of the 'Smara Meetings' focuses on peace and dialogue.",
-      "category": "Society",
-      "city": "السمارة",
-      "lat": 26.7417585,
-      "lng": -11.6793852,
+      "id": "auto-c8030cdbc59da5f9",
+      "title": "أخبار المغرب العاجلة",
+      "summary": "The Court of Appeal in El Jadida sentenced the defendant to life imprisonment in the case of running over the young man Amine.",
+      "category": "Politics",
+      "city": "محكمة الاستئناف بالجديدة, El Jadida",
+      "lat": 33.23164,
+      "lng": -8.50071,
       "date": "2026-12-16",
-      "published_at": "2026-12-16T16:51:22Z",
-      "source_name": "| MapNews",
-      "url": "https://www.mapnews.ma/ar/actualites/%D8%AC%D9%87%D8%A7%D8%AA/%D9%84%D9%82%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D9%85%D8%A7%D8%B1%D8%A9-%D8%AA%D8%B6%D8%B9-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85-%D9%88%D8%A7%D9%84%D8%AD%D9%88%D8%A7%D8%B1-%D9%81%D9%8A-%D8%B5%D9%84%D8%A8-%D8%AF%D9%88%D8%B1%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3%D8%A9?page=2875"
+      "published_at": "2026-12-16T17:06:01Z",
+      "source_name": "Google News",
+      "url": "https://inews.ma/news/8866829"
+    },
+    {
+      "id": "auto-e7ab2a4d8648a562",
+      "title": "\"مرسى المغرب\": انطلاق محطة الحاويات بـ\"الناظور غرب المتوسط\" يعزز مكانة المملكة في التجارة الدولية",
+      "summary": "Marsa Maroc announced the launch of operations at the eastern container terminal of the Nador West Med port, bolstering Morocco's position in international trade.",
+      "category": "Economy",
+      "city": "ميناء الناظور غرب المتوسط, Nador",
+      "lat": 35.16813,
+      "lng": -2.93352,
+      "date": "2026-12-16",
+      "published_at": "2026-12-16T16:53:00Z",
+      "source_name": "NadorCity.Com",
+      "url": "https://www.nadorcity.com/مرسى-المغرب-انطلاق-محطة-الحاويات-بـ-الناظور-غرب-المتوسط-يعزز_a160444.html"
     },
     {
       "id": "auto-486dda84ffebfbff",
@@ -314,19 +457,6 @@
       "url": "https://www.atalayar.com/politica/marruecos-kuwait-sellan-nueve-acuerdos-rabat-blindan-alianza-respaldo-kuwaiti-marroquinidad-sahara/20261216170000231319.html"
     },
     {
-      "id": "auto-0cd47d64ac659997",
-      "title": "Eisenkot elige Marruecos como segundo destino tras su cita con Trump: ¿qué busca Israel?",
-      "summary": "Israeli Prime Minister Gadi Eisenkot scheduled a diplomatic visit to Rabat, Morocco, following talks in the US.",
-      "category": "Society",
-      "city": "Rabat",
-      "lat": 34.02088,
-      "lng": -6.84165,
-      "date": "2026-12-16",
-      "published_at": "2026-12-16T15:34:18Z",
-      "source_name": "estenerife.com",
-      "url": "https://estenerife.com/eisenkot-prioriza-marruecos-viajara-rabat-cita/"
-    },
-    {
       "id": "auto-c383766ceba3ae7d",
       "title": "طانطان تحتضن تجربة مغربية أمريكية لاختبار طائرة مستقلة للإجلاء الطبي بالذكاء الاصطناعي - المغرب اليوم | Almaghrib Today | Moracco Today",
       "summary": "Tan-Tan hosts a joint Moroccan-American trial testing an autonomous medical evacuation aircraft powered by artificial intelligence.",
@@ -340,17 +470,69 @@
       "url": "https://www.almaghribtoday.net/987/152956-%D8%B7%D8%A7%D9%86%D8%B7%D8%A7%D9%86-%D8%AA%D8%AD%D8%AA%D8%B6%D9%86-%D8%AA%D8%AC%D8%B1%D8%A8%D8%A9-%D9%85%D8%BA%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9-%D9%84%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1-%D8%B7%D8%A7%D8%A6%D8%B1%D8%A9-%D9%85%D8%B3%D8%AA%D9%82%D9%84%D8%A9-%D9%84%D9%84%D8%A5%D8%AC%D9%84%D8%A7%D8%A1-%D8%A7%D9%84%D8%B7%D8%A8%D9%8A-%D8%A8%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A"
     },
     {
-      "id": "auto-b7e622308c737761",
-      "title": "بعد مقال “مراكش7”.. سلطات الملحقة الإدارية الداوديات تشن حملة واسعة لتحرير الملك العمومي",
-      "summary": "Local authorities of the Daoudiate administrative annex in Marrakech launched a wide campaign to clear public property encroachments.",
-      "category": "Economy",
-      "city": "الملحقة الإدارية الداوديات, Marrakech",
-      "lat": 31.62947,
-      "lng": -7.98108,
+      "id": "auto-973145680fab33bd",
+      "title": "Morocco's landmark move to name first-ever ambassador to Israel prompts calls for new protests",
+      "summary": "King Mohammed VI appointed Zineb Bentahila as Morocco's first-ever ambassador to Israel, prompting mixed reactions and calls for protests from pro-Palestinian groups.",
+      "category": "Society",
+      "city": "Rabat",
+      "lat": 34.02088,
+      "lng": -6.84165,
       "date": "2026-12-16",
-      "published_at": "2026-12-16T15:00:29Z",
-      "source_name": "مراكش الاخبارية",
-      "url": "https://marrakech7.com/0-670/"
+      "published_at": "2026-12-16T15:22:19.360000Z",
+      "source_name": "Los Angeles Times",
+      "url": "https://www.latimes.com/world-nation/story/2026-12-16/moroccos-landmark-move-to-name-first-ever-ambassador-to-israel-prompts-calls-for-new-protests"
+    },
+    {
+      "id": "auto-18fed73fa5627acc",
+      "title": "أخبار المغرب العاجلة",
+      "summary": "Nador and Beni Ansar launch a water project valued at nearly two million dirhams to reuse treated wastewater.",
+      "category": "Economy",
+      "city": "Nador",
+      "lat": 35.16813,
+      "lng": -2.93352,
+      "date": "2026-12-16",
+      "published_at": "2026-12-16T15:15:28Z",
+      "source_name": "Google News",
+      "url": "https://inews.ma/news/8866705"
+    },
+    {
+      "id": "auto-a66324d43d3f08a3",
+      "title": "One moment, please... Loader",
+      "summary": "Bank Al-Maghrib reportedly delays the adoption of its inflation targeting system to January 2028.",
+      "category": "Economy",
+      "city": "Rabat",
+      "lat": 33.9570494,
+      "lng": -6.8697233,
+      "date": "2026-12-16",
+      "published_at": "2026-12-16T15:12:40Z",
+      "source_name": "طنجة بوست",
+      "url": "https://tanjapost.com/27446"
+    },
+    {
+      "id": "auto-8d35b0596c2c909b",
+      "title": "One moment, please... Loader",
+      "summary": "Ride-hailing service Bolt expands its operations into Casablanca.",
+      "category": "Sports",
+      "city": "Casablanca",
+      "lat": 33.57311,
+      "lng": -7.58984,
+      "date": "2026-12-16",
+      "published_at": "2026-12-16T15:11:54Z",
+      "source_name": "Morocco World News",
+      "url": "https://www.moroccoworldnews.com/2026/12/351444/bolt-expands-to-casablanca-entering-a-ride-hailing-market-without-rules/"
+    },
+    {
+      "id": "auto-f3d0973e4a4b88dc",
+      "title": "أخبار المغرب العاجلة",
+      "summary": "Casablanca police arrested an individual in possession of 2,750 psychotropic pills and one kilogram of cocaine.",
+      "category": "Society",
+      "city": "Casablanca",
+      "lat": 33.57311,
+      "lng": -7.58984,
+      "date": "2026-12-16",
+      "published_at": "2026-12-16T15:10:48Z",
+      "source_name": "Google News",
+      "url": "https://inews.ma/news/8866698"
     },
     {
       "id": "auto-78b6d2ff6e3f1b44",
@@ -364,19 +546,6 @@
       "published_at": "2026-12-16T15:00:00Z",
       "source_name": "Líder Actual",
       "url": "https://www.lideractual.es/economia-personal/jubilado-viajo-marruecos-acabo-hospitalizado-nador-quitaron-pension_16548"
-    },
-    {
-      "id": "auto-990dc572b4baf75c",
-      "title": "Morocco Needs to Turn Healthcare Investments Into Better Services, Expert Says",
-      "summary": "A former Health Ministry Inspector General discussed the necessity of turning healthcare investments into better public services in Morocco.",
-      "category": "Society",
-      "city": "Rabat",
-      "lat": 34.02088,
-      "lng": -6.84165,
-      "date": "2026-12-16",
-      "published_at": "2026-12-16T14:50:09Z",
-      "source_name": "Morocco World News",
-      "url": "https://www.moroccoworldnews.com/2026/12/351438/morocco-needs-to-turn-healthcare-investments-into-better-services-expert-says/"
     },
     {
       "id": "auto-9ab29f68fb132a38",
@@ -394,14 +563,14 @@
     {
       "id": "auto-20ba1af29ba6dae0",
       "title": "المراكشيون يواجهون عبئاً معيشياً أكبر قياساً بمتوسط دخلهم مقارنة بالرباط - المراكشية ..أول إخبارية في المغرب",
-      "summary": "Numbeo data published on December 15, 2026 revealed that Marrakech residents face a heavier cost of living burden relative to average incomes compared to Rabat and Casablanca.",
-      "category": "Economy",
+      "summary": "Data from Numbeo in December 2026 indicates that residents in Marrakech face a heavier cost of living burden relative to their average income compared to Casablanca and Rabat.",
+      "category": "Society",
       "city": "Marrakech",
       "lat": 31.62947,
       "lng": -7.98108,
       "date": "2026-12-16",
       "published_at": "2026-12-16T14:36:16Z",
-      "source_name": "Almarrakchia",
+      "source_name": "المراكشية",
       "url": "https://www.almarrakchia.net/marrakech-cost-of-living-december-2026/"
     },
     {
@@ -442,45 +611,6 @@
       "published_at": "2026-12-16T14:00:00Z",
       "source_name": "آشكاين",
       "url": "https://www.achkayen.com/713763/.html"
-    },
-    {
-      "id": "auto-324cdc05feb24f84",
-      "title": "مركز الأسمدة وصحة التربة بشمال إفريقيا في صلب نقاش بمراكش - Attasiaa",
-      "summary": "A discussion regarding the North African fertilizer and soil health center took place in Marrakech.",
-      "category": "Society",
-      "city": "Marrakech",
-      "lat": 31.62947,
-      "lng": -7.98108,
-      "date": "2026-12-16",
-      "published_at": "2026-12-16T13:16:41Z",
-      "source_name": "Attasiaa",
-      "url": "https://www.attasiaa.com/%D8%A7%D9%84%D8%A3%D8%B3%D9%85%D8%AF%D8%A9-%D9%88%D8%B5%D8%AD%D8%A9-%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D8%A9/"
-    },
-    {
-      "id": "auto-60cd2e6697d604ed",
-      "title": "Morocco Seeks More 2030 World Cup Venues, Spain Faces Uncertainty",
-      "summary": "Morocco is strengthening its bid to host more matches and key fixtures for the 2030 World Cup across its proposed host cities including Casablanca, Rabat, Tangier, Fez, Marrakech, and Agadir.",
-      "category": "Sports",
-      "city": "Rabat",
-      "lat": 34.02088,
-      "lng": -6.84165,
-      "date": "2026-12-16",
-      "published_at": "2026-12-16T13:14:41Z",
-      "source_name": "Morocco World News",
-      "url": "https://www.moroccoworldnews.com/2026/12/351400/morocco-seeks-more-2030-world-cup-venues-spain-faces-uncertainty/"
-    },
-    {
-      "id": "auto-0941790635222d4d",
-      "title": "المغرب يدخل سباق قرعة مونديال 2030 بتحفة زها حديد.. مسرح الرباط ينافس عملاقي مدريد ولشبونة! - العيون الآن",
-      "summary": "Morocco nominated the Grand Theatre of Rabat, designed by Zha Hadid, to host the 2030 World Cup final draw.",
-      "category": "Society",
-      "city": "المسرح الكبير بالرباط, Rabat",
-      "lat": 33.9906351,
-      "lng": -6.8872409,
-      "date": "2026-12-16",
-      "published_at": "2026-12-16T13:11:17Z",
-      "source_name": "العيون الآن",
-      "url": "https://laayounenow.com/المغرب-يدخل-سباق-قرعة-مونديال-2030-بتحفة-ز/"
     },
     {
       "id": "auto-a9d4f37d6e62c475",
@@ -524,7 +654,7 @@
     {
       "id": "auto-918460296a23c7b9",
       "title": "أخبار المغرب العاجلة",
-      "summary": "Local authorities and residents in Laayoune await the findings of a health inspection committee at the regional hospital following royal directives regarding health sector shortcomings.",
+      "summary": "تنتظر مدينة العيون نتائج لجنة التفتيش بالمستشفى الجهوي عقب التنبيه الملكي بشأن اختلالات قطاع الصحة.",
       "category": "Society",
       "city": "المستشفى الجهوي بالعيون, العيون",
       "lat": 27.1290626,
@@ -574,30 +704,17 @@
       "url": "https://marrakech7.com/1000-161226/"
     },
     {
-      "id": "auto-b87e20ad5e357b8f",
-      "title": "AS Ouarzazate ضد سي إس ألفيدي تنغير النتيجة المباشرة, المواجهات المباشرة والتشكيلات - Sofascore",
-      "summary": "A football match took place between AS Ouarzazate and CS Alfiddi Tinghir.",
-      "category": "Sports",
-      "city": "Ouarzazate",
-      "lat": 30.91894,
-      "lng": -6.89341,
-      "date": "2026-12-16",
-      "published_at": "2026-12-16T07:38:23Z",
-      "source_name": "Sofascore",
-      "url": "https://www.sofascore.com/ar/football/match/as-ouarzazate-cs-alfiddi-tinghir/BJfjsyFwk"
-    },
-    {
-      "id": "auto-1bc6630e7dda1f3b",
-      "title": "أخبار المغرب العاجلة",
-      "summary": "Activists and affected parties demand accountability one year after a disaster in Safi.",
+      "id": "auto-4f1f4b485717feab",
+      "title": "One moment, please... Loader",
+      "summary": "Le Brésil avance vers l'adhésion au Conseil Oléicole International (COI) à Marrakech et s'intéresse à l'huile d'olive marocaine.",
       "category": "Society",
-      "city": "Safi",
-      "lat": 32.29939,
-      "lng": -9.23718,
+      "city": "Conseil Oléicole International, Marrakech",
+      "lat": 31.62947,
+      "lng": -7.98108,
       "date": "2026-12-16",
-      "published_at": "2026-12-16T06:29:24Z",
-      "source_name": "Google News",
-      "url": "https://inews.ma/news/8865736"
+      "published_at": "2026-12-16T05:01:06Z",
+      "source_name": "AgriMaroc.ma",
+      "url": "https://www.agrimaroc.ma/au-coi-a-marrakech-le-bresil-avance-vers-ladhesion-et-regarde-vers-lhuile-dolive-marocaine/"
     },
     {
       "id": "auto-2359b90b01e2bdca",
@@ -613,17 +730,56 @@
       "url": "https://www.mapnews.ma/ar/actualites/%D8%AC%D9%87%D8%A7%D8%AA/%D9%84%D9%82%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D9%85%D8%A7%D8%B1%D8%A9-%D8%AA%D8%B6%D8%B9-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85-%D9%88%D8%A7%D9%84%D8%AD%D9%88%D8%A7%D8%B1-%D9%81%D9%8A-%D8%B5%D9%84%D8%A8-%D8%AF%D9%88%D8%B1%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3%D8%A9?page=2853"
     },
     {
+      "id": "auto-1d4764eeedf0ce99",
+      "title": "أخبار المغرب العاجلة",
+      "summary": "Leishmaniasis is causing concern in Errachidia, with parliamentary groups and human rights associations calling for urgent intervention.",
+      "category": "Society",
+      "city": "Errachidia",
+      "lat": 31.93115,
+      "lng": -4.42625,
+      "date": "2026-12-16",
+      "published_at": "2026-12-16T03:13:39Z",
+      "source_name": "Google News",
+      "url": "https://inews.ma/news/8865489"
+    },
+    {
       "id": "auto-44353b526b96e037",
       "title": "أخبار المغرب العاجلة",
-      "summary": "Calls have been made to rehabilitate Bab Ghemat in Marrakech, which dates back to the Almoravid era, to preserve its historical and architectural value.",
+      "summary": "Demands are being raised to rehabilitate Bab Aghmat in Marrakech and preserve its historical and architectural value.",
       "category": "Society",
-      "city": "باب غمات, مراكش",
-      "lat": 33.5969325,
-      "lng": -7.6178656,
+      "city": "باب غمات, Marrakech",
+      "lat": 31.6766292,
+      "lng": -8.024748,
       "date": "2026-12-16",
       "published_at": "2026-12-16T02:18:38Z",
       "source_name": "Google News",
       "url": "https://inews.ma/news/8865414"
+    },
+    {
+      "id": "auto-38cc8140de0f74c1",
+      "title": "أخبار المغرب العاجلة",
+      "summary": "A dispute over a cigarette resulted in a knife stabbing that sent a street vendor to the emergency room in Marrakech.",
+      "category": "Society",
+      "city": "المستعجلات, Marrakech",
+      "lat": 31.5872533,
+      "lng": -8.0493067,
+      "date": "2026-12-16",
+      "published_at": "2026-12-16T01:53:45Z",
+      "source_name": "Google News",
+      "url": "https://inews.ma/news/8865372"
+    },
+    {
+      "id": "auto-7c7571af245ae09e",
+      "title": "One moment, please... Loader",
+      "summary": "The song 'El Ayouun Ayni' featured at the Khouribga Documentary Festival.",
+      "category": "Society",
+      "city": "مهرجان خريبكة الوثائقي, Khouribga",
+      "lat": 32.886023,
+      "lng": -6.90628,
+      "date": "2026-12-16",
+      "published_at": "2026-12-16T01:02:58Z",
+      "source_name": "المغرب الآن",
+      "url": "https://alaan.ma/?p=93993"
     },
     {
       "id": "auto-fb59047c9ec4abbe",
@@ -704,17 +860,17 @@
       "url": "https://www.mapnews.ma/ar/actualites/%D8%AC%D9%87%D8%A7%D8%AA/%D8%A8%D9%86%D9%8A-%D9%85%D9%84%D8%A7%D9%84-%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B7%D9%86%D8%A9-%D9%84%D9%84%D8%B4%D8%A8%D8%A7%D8%A8?page=2894"
     },
     {
-      "id": "auto-446c94453e5ea019",
-      "title": "\"الناظور غرب المتوسط\" يرسخ مكانة المغرب في صلب المبادلات التجارية الدولية (مسؤول بمرسى المغرب) - | MapNews",
-      "summary": "A Marsa Maroc official highlighted how the Nador West Med port project reinforces Morocco's position in international trade.",
-      "category": "Economy",
-      "city": "Nador West Med, Nador",
-      "lat": 35.2528849,
-      "lng": -3.1559052,
+      "id": "auto-05fbaa5485a52461",
+      "title": "إقليم خنيفرة.. تعبئة مكثفة لاختبار نظام \"MA-INDAR\" للإنذار المبكر | Page 2896 | MAP - | MapNews",
+      "summary": "Intensive mobilization in Khenifra province to test the MA-INDAR early warning system.",
+      "category": "Society",
+      "city": "Khenifra",
+      "lat": 32.9875569,
+      "lng": -5.712247,
       "date": "2026-12-15",
-      "published_at": "2026-12-15T22:55:48Z",
+      "published_at": "2026-12-15T22:53:39Z",
       "source_name": "| MapNews",
-      "url": "https://www.mapnews.ma/ar/actualites/%D8%A5%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A7%D9%84%D9%86%D8%A7%D8%B8%D9%88%D8%B1-%D8%BA%D8%B1%D8%A8-%D8%A7%D9%84%D9%85%D8%AA%D9%88%D8%B3%D8%B7-%D9%8A%D8%B1%D8%B3%D8%AE-%D9%85%D9%83%D8%A7%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D9%81%D9%8A-%D8%B5%D9%84%D8%A8-%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%AF%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9-%D9%85%D8%B3%D8%A4%D9%88%D9%84?page=14"
+      "url": "https://www.mapnews.ma/ar/actualites/%D8%AC%D9%87%D8%A7%D8%AA/%D8%A5%D9%82%D9%84%D9%8A%D9%85-%D8%AE%D9%86%D9%8A%D9%81%D8%B1%D8%A9-%D8%AA%D8%B9%D8%A8%D8%A6%D8%A9-%D9%85%D9%83%D8%AB%D9%81%D8%A9-%D9%84%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1-%D9%86%D8%B8%D8%A7%D9%85-ma-indar-%D9%84%D9%84%D8%A5%D9%86%D8%B0%D8%A7%D8%B1-%D8%A7%D9%84%D9%85%D8%A8%D9%83%D8%B1?page=2895"
     },
     {
       "id": "auto-7fdd10dbb1267fe2",
@@ -731,14 +887,14 @@
     },
     {
       "id": "auto-8c639bfa2f841fd9",
-      "title": "Expelled Ibn Tofail University Students Renew Protests in Rabat, Demand Reinstatement",
-      "summary": "Expelled students from Ibn Tofail University in Kenitra staged a protest outside Parliament in Rabat to demand their reinstatement and protest higher education reforms.",
+      "title": "One moment, please... Loader",
+      "summary": "Expelled students from Ibn Tofail University held protests in Rabat to demand their reinstatement.",
       "category": "Society",
-      "city": "Parliament, Rabat",
-      "lat": 34.0218454,
-      "lng": -6.8408929,
+      "city": "Rabat",
+      "lat": 34.2460506,
+      "lng": -6.5834621,
       "date": "2026-12-15",
-      "published_at": "2026-12-15T22:32:42Z",
+      "published_at": "2026-12-15T22:33:51Z",
       "source_name": "Morocco World News",
       "url": "https://www.moroccoworldnews.com/2026/12/351337/expelled-ibn-tofail-university-students-renew-protests-in-rabat-demand-reinstatement/"
     },
@@ -782,6 +938,19 @@
       "url": "https://www.mapnews.ma/fr/actualites/r%C3%A9gional/tanger-pr%C3%A9sentation-de-l%E2%80%99ouvrage-sahara-terre-du-maroc-de-philippe-li%C3%A9nard?page=7"
     },
     {
+      "id": "auto-9b6c780df0ae9422",
+      "title": "أخبار المغرب العاجلة",
+      "summary": "The Central Bureau of Judicial Investigations (BCIJ) arrested extremists in simultaneous interventions in the outskirts of Marrakech.",
+      "category": "Society",
+      "city": "Marrakech",
+      "lat": 31.6258257,
+      "lng": -7.9891608,
+      "date": "2026-12-15",
+      "published_at": "2026-12-15T21:54:31Z",
+      "source_name": "Google News",
+      "url": "https://inews.ma/news/8864861"
+    },
+    {
       "id": "auto-051090b80dfb35b9",
       "title": "إقليم جرسيف.. إطلاق سلسلة مشاريع تنموية بمناسبة ذكرى \"عيد الوحدة\" | Page 2895 | MAP - | MapNews",
       "summary": "إطلاق سلسلة مشاريع تنموية بإقليم جرسيف بمناسبة ذكرى عيد الوحدة.",
@@ -808,19 +977,6 @@
       "url": "https://sports.lematin.ma/ar/الدوريات/بشعار-الفوز-الأول-المغرب-الفاسي-يواصل-تحضيراته-بمكناس-لاستقبال-حوريا-كوناكري-في-دوري-الأبطال/29104"
     },
     {
-      "id": "auto-12bd47fa2cb0c08e",
-      "title": "المستشار الثقافي للسفارة اليمنية بالمغرب يبحث أوضاع الطلبة اليمنيين في جامعة فاس - المصدر أونلاين",
-      "summary": "The Cultural Attaché of the Yemeni Embassy in Morocco discussed the conditions of Yemeni students at Fez University.",
-      "category": "Society",
-      "city": "جامعة فاس, فاس",
-      "lat": 33.9902792,
-      "lng": -4.9878276,
-      "date": "2026-12-15",
-      "published_at": "2026-12-15T19:16:43Z",
-      "source_name": "المصدر أونلاين",
-      "url": "https://almasdaronline.com/articles/355431"
-    },
-    {
       "id": "auto-8d37a007e9ac0dc9",
       "title": "Maroc-KfW : 501 millions d’euros d’accords de financement signés à Rabat - Lebrief",
       "summary": "Morocco and KfW signed financing agreements worth 501 million euros in Rabat.",
@@ -832,19 +988,6 @@
       "published_at": "2026-12-15T19:02:00Z",
       "source_name": "Lebrief",
       "url": "https://www.lebrief.ma/100176896-maroc-kfw-501-signature-daccords/"
-    },
-    {
-      "id": "auto-910c26bcaf24845b",
-      "title": "الدار البيضاء.. إطلاق أول دواء مغربي 100 في المائة يعتمد على القنب الهندي لأغراض طبية | Page 2517 | MAP - | MapNews",
-      "summary": "Casablanca launches the first 100% Moroccan cannabis-based medicinal drug.",
-      "category": "Society",
-      "city": "Casablanca",
-      "lat": 33.57311,
-      "lng": -7.58984,
-      "date": "2026-12-15",
-      "published_at": "2026-12-15T18:02:11Z",
-      "source_name": "| MapNews",
-      "url": "https://www.mapnews.ma/ar/actualites/%D9%85%D8%AC%D8%AA%D9%85%D8%B9/%D8%A7%D9%84%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D8%A8%D9%8A%D8%B6%D8%A7%D8%A1-%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%A3%D9%88%D9%84-%D8%AF%D9%88%D8%A7%D8%A1-%D9%85%D8%BA%D8%B1%D8%A8%D9%8A-100-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D8%A7%D8%A6%D8%A9-%D9%8A%D8%B9%D8%AA%D9%85%D8%AF-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%82%D9%86%D8%A8-%D8%A7%D9%84%D9%87%D9%86%D8%AF%D9%8A-%D9%84%D8%A3%D8%BA%D8%B1%D8%A7%D8%B6-%D8%B7%D8%A8%D9%8A%D8%A9?page=2516"
     },
     {
       "id": "auto-c21e079d5b6e6873",
@@ -873,45 +1016,6 @@
       "url": "https://www.larazon.es/espana/estados-unifdos-marruecos-prueban-base-tan-tan-vehiculo-autonomo-evacuar-heridos_202612156b217ddd240ec7200c5a9a95.html"
     },
     {
-      "id": "auto-156ea3b7d5ce9a04",
-      "title": "أخبار المغرب العاجلة",
-      "summary": "Director General of National Security directed the security prefecture in Marrakech to visit retired police officers at their homes.",
-      "category": "Society",
-      "city": "Marrakech",
-      "lat": 31.62947,
-      "lng": -7.98108,
-      "date": "2026-12-15",
-      "published_at": "2026-12-15T17:21:41Z",
-      "source_name": "Google News",
-      "url": "https://inews.ma/news/8864494"
-    },
-    {
-      "id": "auto-a7cde0f8f1cf33bd",
-      "title": "أخبار المغرب العاجلة",
-      "summary": "A person was arrested in Meknes on suspicion of possessing a white weapon.",
-      "category": "Society",
-      "city": "Meknes",
-      "lat": 33.89352,
-      "lng": -5.54727,
-      "date": "2026-12-15",
-      "published_at": "2026-12-15T17:07:32Z",
-      "source_name": "Google News",
-      "url": "https://inews.ma/news/8864463"
-    },
-    {
-      "id": "auto-0114fd5aa0b31a7d",
-      "title": "أخبار المغرب العاجلة",
-      "summary": "A young man was arrested in Guelmim due to stunt driving during a wedding party.",
-      "category": "Society",
-      "city": "Guelmim",
-      "lat": 28.987,
-      "lng": -10.05738,
-      "date": "2026-12-15",
-      "published_at": "2026-12-15T16:56:32Z",
-      "source_name": "inews.ma",
-      "url": "https://inews.ma/article/8864447-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D9%82%D8%A9%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B9%D8%B1%D8%A7%D8%B6%D9%8A%D8%A9%20%D9%81%D9%8A%20%D8%AD%D9%81%D9%84%20%D8%B2%D9%81%D8%A7%D9%81%20%D8%AA%D8%B7%D9%8A%D8%AD%20%D8%A8%D8%B4%D8%A7%D8%A8%20%D9%81%D9%8A%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%83%D9%84%D9%85%D9%8A%D9%85-%D9%83%D8%B424"
-    },
-    {
       "id": "auto-c94324059d68e488",
       "title": "Beyond Graphic Design: My Experience at WikiTechMA Mini-Hackathon 2026 in Agadir",
       "summary": "The WikiTechMA Mini-Hackathon 2026 took place at ISTA Taddart in Agadir, bringing together participants to work on digital and Wikimedia projects.",
@@ -927,11 +1031,11 @@
     {
       "id": "auto-237b83b1b1b44476",
       "title": "أخبار المغرب العاجلة",
-      "summary": "محكمة المحمدية تحجز ملف رئيس المجلس الإقليمي لبنسليمان للمداولة والتأمل في جلسة مقرر عقدها يوم 23 دجنبر.",
-      "category": "Politics",
-      "city": "محكمة المحمدية, المحمدية",
-      "lat": 33.6918205,
-      "lng": -7.3922526,
+      "summary": "مداهمة ليلية بشارع علال الفاسي بمراكش تفضي إلى توقيف 14 شخصاً داخل وكر للدعارة الإلكترونية.",
+      "category": "Society",
+      "city": "شارع علال الفاسي, مراكش",
+      "lat": 31.5134937,
+      "lng": -9.7559286,
       "date": "2026-12-15",
       "published_at": "2026-12-15T15:30:34Z",
       "source_name": "Google News",
@@ -964,32 +1068,6 @@
       "url": "https://www.mapnews.ma/ar/actualites/%D8%AC%D9%87%D8%A7%D8%AA/%D9%84%D9%82%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D9%85%D8%A7%D8%B1%D8%A9-%D8%AA%D8%B6%D8%B9-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85-%D9%88%D8%A7%D9%84%D8%AD%D9%88%D8%A7%D8%B1-%D9%81%D9%8A-%D8%B5%D9%84%D8%A8-%D8%AF%D9%88%D8%B1%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3%D8%A9?page=2865"
     },
     {
-      "id": "auto-2c99d201e47df481",
-      "title": "إقليم خنيفرة: إطلاق مشاريع مهيكلة بكلفة تناهز 119 مليون درهم بمناسبة ذكرى المسيرة الخضراء | Page 2893 | MAP - | MapNews",
-      "summary": "Structural projects worth around 119 million dirhams were launched in Khenifra province.",
-      "category": "Economy",
-      "city": "Khenifra",
-      "lat": 32.93405,
-      "lng": -5.66861,
-      "date": "2026-12-15",
-      "published_at": "2026-12-15T15:09:34Z",
-      "source_name": "| MapNews",
-      "url": "https://www.mapnews.ma/ar/actualites/%D8%AC%D9%87%D8%A7%D8%AA/%D8%A5%D9%82%D9%84%D9%8A%D9%85-%D8%AE%D9%86%D9%8A%D9%81%D8%B1%D8%A9-%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D9%85%D8%B4%D8%A7%D8%B1%D9%8A%D8%B9-%D9%85%D9%87%D9%8A%D9%83%D9%84%D8%A9-%D8%A8%D9%83%D9%84%D9%81%D8%A9-%D8%AA%D9%86%D8%A7%D9%87%D8%B2-119-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%AF%D8%B1%D9%87%D9%85-%D8%A8%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%A9-%D8%B0%D9%83%D8%B1%D9%89-%D8%A7%D9%84%D9%85%D8%B3%D9%8A%D8%B1%D8%A9?page=2892"
-    },
-    {
-      "id": "auto-a2d24c0a53f207a3",
-      "title": "أخبار المغرب العاجلة",
-      "summary": "محكمة المحمدية تحجز ملف رئيس المجلس الإقليمي لبنسليمان للمداولة والتأمل إلى غاية 23 دجنبر.",
-      "category": "Politics",
-      "city": "محكمة المحمدية, المحمدية",
-      "lat": 33.6918205,
-      "lng": -7.3922526,
-      "date": "2026-12-15",
-      "published_at": "2026-12-15T14:57:01Z",
-      "source_name": "inews.ma",
-      "url": "https://inews.ma/article/8864143-23%20%D8%AF%D8%AC%D9%86%D8%A8%D8%B1%20%D8%B3%D8%A7%D8%B9%D8%A9%20%D8%A7%D9%84%D8%AD%D8%B3%D9%85..%20%D9%85%D8%AD%D9%83%D9%85%D8%A9%20%D8%A7%D9%84%D9%85%D8%AD%D9%85%D8%AF%D9%8A%D8%A9%20%D8%AA%D8%AD%D8%AC%D8%B2%20%D9%85%D9%84%D9%81%20%D8%B1%D8%A6%D9%8A%D8%B3%20%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3%20%D8%A7%D9%84%D8%A5%D9%82%D9%84%D9%8A%D9%85%D9%8A%20%D9%84%D8%A8%D9%86%D8%B3%D9%84%D9%8A%D9%85%D8%A7%D9%86%20%D9%84%D9%84%D9%85%D8%AF%D8%A7%D9%88%D9%84%D8%A9%20%D9%88%D8%A7%D9%84%D8%AA%D8%A3%D9%85%D9%84-%D9%85%D9%8A%D8%AF%D9%8A%D8%A7%20%D9%84%D8%A7%D9%8A%D9%81"
-    },
-    {
       "id": "auto-ecd10eb46b94b56f",
       "title": "\"لقاءات السمارة\" تضع السلام والحوار في صلب دورتها الخامسة | Page 2889 | MAP - | MapNews",
       "summary": "The fifth edition of the Es-Semara Encounters focuses on peace and dialogue.",
@@ -1003,30 +1081,30 @@
       "url": "https://www.mapnews.ma/ar/actualites/%D8%AC%D9%87%D8%A7%D8%AA/%D9%84%D9%82%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D9%85%D8%A7%D8%B1%D8%A9-%D8%AA%D8%B6%D8%B9-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85-%D9%88%D8%A7%D9%84%D8%AD%D9%88%D8%A7%D8%B1-%D9%81%D9%8A-%D8%B5%D9%84%D8%A8-%D8%AF%D9%88%D8%B1%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3%D8%A9?page=2888"
     },
     {
-      "id": "auto-f0d8c6606bd4ce51",
-      "title": "Morocco Has 5.5-6 Million Sheep for Eid Al Adha, Below Estimated Demand",
-      "summary": "Minister of Agriculture Khalid Hatimy reported during a Council of Ministers meeting in Rabat that Morocco has between 5.5 million and 6 million sheep available for Eid Al Adha against an estimated demand of nine million.",
+      "id": "auto-7507771a95cdd625",
+      "title": "أخبار المغرب العاجلة",
+      "summary": "Casablanca hosted an unprecedented event featuring the first birth of a Hyacinth Macaw parrot in Morocco.",
       "category": "Society",
-      "city": "Royal Palace, Rabat",
-      "lat": 33.8668502,
-      "lng": -7.043427,
+      "city": "Casablanca",
+      "lat": 33.5881685,
+      "lng": -7.6233416,
       "date": "2026-12-15",
-      "published_at": "2026-12-15T13:53:22Z",
-      "source_name": "Morocco World News",
-      "url": "https://www.moroccoworldnews.com/2026/12/351228/morocco-has-5-5-6-million-sheep-for-eid-al-adha-below-estimated-demand/"
+      "published_at": "2026-12-15T14:12:36Z",
+      "source_name": "Google News",
+      "url": "https://inews.ma/news/8864047"
     },
     {
-      "id": "auto-3b23a2f598555eb7",
-      "title": "Lekjaa Outlines Government Measures to Protect Purchasing Power in Morocco",
-      "summary": "Minister of Economy and Finance Fouzi Lekjaa outlined government measures during a plenary session at the House of Representatives in Rabat to protect purchasing power and reform wholesale markets.",
-      "category": "Politics",
-      "city": "House of Representatives, Rabat",
-      "lat": 34.0227022,
-      "lng": -6.7636644,
+      "id": "auto-6c89f7a959d9687c",
+      "title": "Club Med to Develop All-Inclusive Resort in Essaouira, Morocco - Open Jaw",
+      "summary": "Club Med announced plans to develop an all-inclusive resort in Essaouira, Morocco.",
+      "category": "Economy",
+      "city": "Essaouira",
+      "lat": 31.5098868,
+      "lng": -9.7631566,
       "date": "2026-12-15",
-      "published_at": "2026-12-15T13:50:27Z",
-      "source_name": "Morocco World News",
-      "url": "https://www.moroccoworldnews.com/2026/12/351229/lekjaa-outlines-government-measures-to-protect-purchasing-power-in-morocco/"
+      "published_at": "2026-12-15T14:03:56Z",
+      "source_name": "Open Jaw",
+      "url": "https://openjaw.com/buzz-board/2026/12/15/club-med-to-develop-all-inclusive-resort-in-essaouira-morocco/"
     },
     {
       "id": "auto-463d6f08f503c272",
@@ -1040,6 +1118,19 @@
       "published_at": "2026-12-15T13:32:23Z",
       "source_name": "| MapNews",
       "url": "https://www.mapnews.ma/ar/actualites/%D8%AC%D9%87%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D9%8A%D9%88%D9%86-%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D9%81%D8%B9%D8%A7%D9%84%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9-%D9%84%D9%84%D8%A3%D9%8A%D8%A7%D9%85-%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9?page=2881"
+    },
+    {
+      "id": "auto-2100f9b4306022bb",
+      "title": "أخبار المغرب العاجلة",
+      "summary": "A young man was arrested in Guelmim on suspicion of dangerous exhibitionist driving during a wedding procession after videos circulated online.",
+      "category": "Society",
+      "city": "Guelmim",
+      "lat": 28.9863852,
+      "lng": -10.0574351,
+      "date": "2026-12-15",
+      "published_at": "2026-12-15T13:24:36Z",
+      "source_name": "inews.ma",
+      "url": "https://inews.ma/article/8863911-%D8%AA%D9%88%D9%82%D9%8A%D9%81%20%D8%B4%D8%A7%D8%A8%20%D8%A8%D9%83%D9%84%D9%85%D9%8A%D9%85%20%D9%84%D9%84%D8%A7%D8%B4%D8%AA%D8%A8%D8%A7%D9%87%20%D9%81%D9%8A%20%D8%B3%D9%8A%D8%A7%D9%82%D8%A9%20%D8%A7%D8%B3%D8%AA%D8%B9%D8%B1%D8%A7%D8%B6%D9%8A%D8%A9%20%D8%AE%D9%84%D8%A7%D9%84%20%D9%85%D9%88%D9%83%D8%A8%20%D8%B2%D9%81%D8%A7%D9%81%20%D8%B9%D9%82%D8%A8%20%D8%AA%D8%AF%D8%A7%D9%88%D9%84%20%D9%81%D9%8A%D8%AF%D9%8A%D9%88%D9%87%D8%A7%D8%AA-%D8%AA%D9%84%D9%8A%20%D8%A8%D9%84%D8%B3"
     },
     {
       "id": "auto-009d5051dce3861e",
@@ -1092,6 +1183,19 @@
       "published_at": "2026-12-15T13:00:00Z",
       "source_name": "Yabiladi.com",
       "url": "https://en.yabiladi.com/articles/details/210647/morocco-armies-test-autonomous-casualty.html"
+    },
+    {
+      "id": "auto-c22838661081289c",
+      "title": "GAC China boosts volumes on Beijing-Casablanca Royal Air Maroc service",
+      "summary": "Globe Air Cargo China noted increased air cargo tonnage and flight frequencies on Royal Air Maroc's direct Beijing-Casablanca service connecting to Casablanca Mohammed V International Airport.",
+      "category": "Sports",
+      "city": "Casablanca Mohammed V International Airport, Casablanca",
+      "lat": 33.3692836,
+      "lng": -7.5870086,
+      "date": "2026-12-15",
+      "published_at": "2026-12-15T12:58:52Z",
+      "source_name": "Air Cargo News",
+      "url": "https://www.aircargonews.net/gssa/2026/12/gac-china-boosts-volumes-on-beijing-casablanca-royal-air-maroc-service/"
     },
     {
       "id": "auto-74e7bd41fee9ba0f",
@@ -1172,6 +1276,19 @@
       "url": "https://achtari24.com/أكادير-تطلق-الوحدة-المتنقلة-لشرطة-ال.html"
     },
     {
+      "id": "auto-6e72341d0254480d",
+      "title": "China–Casablanca shipping costs rise 47% as Morocco eyes coastal freight links - HESPRESS English - Morocco News",
+      "summary": "Shipping costs from China to Casablanca have risen by 47% while Morocco explores coastal freight links.",
+      "category": "Economy",
+      "city": "Casablanca",
+      "lat": 33.57311,
+      "lng": -7.58984,
+      "date": "2026-12-15",
+      "published_at": "2026-12-15T10:16:51Z",
+      "source_name": "HESPRESS English - Morocco News",
+      "url": "https://en.hespress.com/151194-china-casablanca-shipping-costs-rise-47-as-morocco-eyes-coastal-freight-links.html"
+    },
+    {
       "id": "auto-d86d396f3f07fda2",
       "title": "الداخلة–وادي الذهب: الدينامية التنموية بالجهة محور مباحثات سفير فرنسا بالمغرب مع مسؤولين محليين | Page 6 | MAP - | MapNews",
       "summary": "The development dynamics in the Dakhla-Oued Ed-Dahab region were the focus of discussions between the French ambassador to Morocco and local officials.",
@@ -1209,19 +1326,6 @@
       "published_at": "2026-12-15T10:00:53Z",
       "source_name": "مراكش الاخبارية",
       "url": "https://marrakech7.com/11120-3/"
-    },
-    {
-      "id": "auto-6e72341d0254480d",
-      "title": "China–Casablanca shipping costs rise 47% as Morocco eyes coastal freight links",
-      "summary": "وزارة النقل واللوجستيك تسلط الضوء على ارتفاع تكاليف الشحن البحري بين شانغهاي والدار البيضاء وتدرس إحداث خطوط نقل ساحلية.",
-      "category": "Economy",
-      "city": "الدار البيضاء",
-      "lat": 33.5989919,
-      "lng": -7.6120293,
-      "date": "2026-12-15",
-      "published_at": "2026-12-15T10:00:23Z",
-      "source_name": "HESPRESS English - Morocco News",
-      "url": "https://en.hespress.com/151194-china-casablanca-shipping-costs-rise-47-as-morocco-eyes-coastal-freight-links.html"
     },
     {
       "id": "auto-f46e4721a8c824d9",
@@ -1287,45 +1391,6 @@
       "published_at": "2026-12-15T07:59:00Z",
       "source_name": "العربية",
       "url": "https://www.alarabiya.net/aswaq/morocco-economy/2026/12/15/%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D9%82%D9%8A%D8%A7%D8%B3%D9%8A-%D9%84%D8%AA%D9%83%D9%84%D9%81%D8%A9-%D8%A7%D9%84%D8%B4%D8%AD%D9%86-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A-%D9%85%D9%86-%D8%B4%D9%86%D8%BA%D9%87%D8%A7%D9%8A-%D8%A7%D9%84%D9%89-%D9%85%D9%8A%D9%86%D8%A7%D8%A1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D8%A8%D9%8A%D8%B6%D8%A7%D8%A1-%D8%A8%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8"
-    },
-    {
-      "id": "auto-1f76512a1b4f4e57",
-      "title": "أكادير تعزز حضورها الأمني بإطلاق الوحدة المتنقلة لشرطة النجدة – المغرب الآن",
-      "summary": "تشرع ولاية أمن أكادير في العمل بالوحدة المتنقلة لشرطة النجدة لتعزيز الحضور الأمني الميداني وتسريع الاستجابة لنداءات المواطنين.",
-      "category": "Society",
-      "city": "ولاية أمن أكادير, أكادير",
-      "lat": 30.5026349,
-      "lng": -9.3336264,
-      "date": "2026-12-15",
-      "published_at": "2026-12-15T07:49:53Z",
-      "source_name": "المغرب الآن",
-      "url": "https://alaan.ma/?p=93942"
-    },
-    {
-      "id": "auto-e02c4ef3e685e32f",
-      "title": "Inside Morocco’s $235 million Royal Theater designed by Zaha Hadid",
-      "summary": "The Royal Theater of Rabat opened to the public on April 22, featuring a design by Zaha Hadid and an inaugural performance attended by Moroccan princesses and French first lady Brigitte Macron.",
-      "category": "Society",
-      "city": "Royal Theater of Rabat, Rabat",
-      "lat": 34.0253335,
-      "lng": -6.8149521,
-      "date": "2026-12-15",
-      "published_at": "2026-12-15T04:42:49.918900Z",
-      "source_name": "Ynetnews",
-      "url": "https://www.ynetnews.com/real-estate/article/s1q0gralxg"
-    },
-    {
-      "id": "auto-e389f4d3b0ed302c",
-      "title": "Club Med reveals plans for resort in Essaouira, Morocco - Travel Weekly",
-      "summary": "Club Med revealed plans to open a resort in Essaouira in late 2029.",
-      "category": "Economy",
-      "city": "Essaouira",
-      "lat": 31.5125,
-      "lng": -9.7697,
-      "date": "2026-12-15",
-      "published_at": "2026-12-15T04:11:00Z",
-      "source_name": "Travel Weekly",
-      "url": "https://www.travelweekly.com/Travel-News/Hotel-News/club-med-to-open-its-third-moroccan-resort-in-late-2029"
     }
   ]
 }
