@@ -1,6 +1,136 @@
 {
-  "last_updated": "2026-12-18T22:41:59.129790Z",
+  "last_updated": "2026-12-19T05:05:07.193082Z",
   "articles": [
+    {
+      "id": "auto-73cc21df3d5ead57",
+      "title": "مجموعة بيراميدز.. المغرب الفاسي يسعى لإنقاذ مشواره الأفريقي أمام حوريا - اليوم السابع",
+      "summary": "Maghreb Fès hosts Guinea's Horoya Conakry at the Honorary Stadium in Meknes for the CAF Champions League group stage.",
+      "category": "Sports",
+      "city": "الملعب الشرفي بمدينة مكناس, مكناس",
+      "lat": 33.8911836,
+      "lng": -5.5394126,
+      "date": "2026-12-19",
+      "published_at": "2026-12-19T01:00:00Z",
+      "source_name": "اليوم السابع",
+      "url": "https://www.youm7.com/story/2026/12/19/مجموعة-بيراميدز-المغرب-الفاسي-يسعى-لإنقاذ-مشواره-الأفريقي-أمام-حوريا/7659968"
+    },
+    {
+      "id": "auto-684fe2cd69fad9b3",
+      "title": "المغرب وأمريكا يختبران تكنولوجيات الدفاع في طانطان.. ماذا يجري في المركز الجديد؟ - Attasiaa",
+      "summary": "Morocco and the United States are testing defense technologies at a new center in Tan-Tan.",
+      "category": "Society",
+      "city": "Tan-Tan",
+      "lat": 28.426818,
+      "lng": -11.108017,
+      "date": "2026-12-18",
+      "published_at": "2026-12-18T22:56:56Z",
+      "source_name": "Attasiaa",
+      "url": "https://www.attasiaa.com/%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D9%88%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7-%D9%8A%D8%AE%D8%AA%D8%A8%D8%B1%D8%A7%D9%86-%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84/"
+    },
+    {
+      "id": "auto-7d0b8693ff13132b",
+      "title": "نهضة بركان لتعزيز موقعه في الصدارة والمغرب الفاسي لإنعاش آمال التأهل لربع نهائي دوري أبطال إفريقيا - أنوار بريس",
+      "summary": "RS Berkane and MAS Fes prepare for African Champions League matches.",
+      "category": "Sports",
+      "city": "Berkane",
+      "lat": 34.9185,
+      "lng": -2.3229,
+      "date": "2026-12-18",
+      "published_at": "2026-12-18T22:53:31Z",
+      "source_name": "أنوار بريس",
+      "url": "https://anwarpress.com/750255/"
+    },
+    {
+      "id": "auto-9f7c7fd424d332e5",
+      "title": "أخبار المغرب العاجلة",
+      "summary": "Marrakech security forces arrest a suspect involved in trafficking a new dangerous drug known as 'Tamper'.",
+      "category": "Society",
+      "city": "Marrakech",
+      "lat": 31.62947,
+      "lng": -7.98108,
+      "date": "2026-12-18",
+      "published_at": "2026-12-18T22:40:26Z",
+      "source_name": "Google News",
+      "url": "https://inews.ma/news/8871826"
+    },
+    {
+      "id": "auto-03e0d2fd137a8dcd",
+      "title": "Marrakech-Safi Aims to Join World’s 30 Top Tourism Destinations by 2032",
+      "summary": "The Marrakech-Safi region adopted a new tourism development roadmap for 2027-2032 to join the world's top 30 tourism destinations.",
+      "category": "Economy",
+      "city": "Marrakech",
+      "lat": 31.62947,
+      "lng": -7.98108,
+      "date": "2026-12-18",
+      "published_at": "2026-12-18T22:38:34Z",
+      "source_name": "Morocco World News",
+      "url": "https://www.moroccoworldnews.com/2026/12/351853/marrakech-safi-aims-to-join-worlds-30-top-tourism-destinations-by-2032/"
+    },
+    {
+      "id": "auto-2296f6f922123de7",
+      "title": "قرار جديد بشأن أزمة نهائي أمم أفريقيا بين المغرب والسنغال.. ماذا حدث؟",
+      "summary": "قرار جديد بشأن أزمة نهائي أمم أفريقيا بين المغرب والسنغال.. ماذا حدث؟",
+      "category": "Sports",
+      "city": "Rabat",
+      "lat": 34.02088,
+      "lng": -6.84165,
+      "date": "2026-12-18",
+      "published_at": "2026-12-18T22:26:47Z",
+      "source_name": "صدى البلد",
+      "url": "https://www.elbalad.news/7222334"
+    },
+    {
+      "id": "auto-465f3a3eda2ef753",
+      "title": "موعد مباراة المغرب الفاسي ضد حوريا كوناكري والقنوات الناقلة",
+      "summary": "MAS Fes hosts Guinea's Horoya Conakry at the Honorary Stadium in Meknes for the CAF Champions League group stage.",
+      "category": "Sports",
+      "city": "الملعب الشرفي بمكناس, مكناس",
+      "lat": 33.8911836,
+      "lng": -5.5394126,
+      "date": "2026-12-18",
+      "published_at": "2026-12-18T21:54:00Z",
+      "source_name": "annahar.com",
+      "url": "https://www.annahar.com/sports/football/376552/موعد-مباراة-المغرب-الفاسي-ضد-حوريا-كوناكري-والقنوات-الناقلة"
+    },
+    {
+      "id": "auto-fbe3062452d53dbd",
+      "title": "Morocco Seeks to Expand Economic Ties With India Through Joint Investments",
+      "summary": "Morocco Seeks to Expand Economic Ties With India Through Joint Investments",
+      "category": "Economy",
+      "city": "Kenitra",
+      "lat": 34.26101,
+      "lng": -6.5802,
+      "date": "2026-12-18",
+      "published_at": "2026-12-18T21:04:24Z",
+      "source_name": "Morocco World News",
+      "url": "https://www.moroccoworldnews.com/2026/12/351845/morocco-seeks-to-expand-economic-ties-with-india-through-joint-investments/"
+    },
+    {
+      "id": "auto-e6241e3ec64ac8c9",
+      "title": "Un avion easyJet Marrakech - Hambourg dérouté vers Lyon après 3h20 de vol à cause d'un membre d'équipage - Actu.fr",
+      "summary": "Un vol easyJet reliant Marrakech à Hambourg a été dérouté vers Lyon en raison d'un problème impliquant un membre d'équipage.",
+      "category": "Sports",
+      "city": "Marrakech",
+      "lat": 31.62947,
+      "lng": -7.98108,
+      "date": "2026-12-18",
+      "published_at": "2026-12-18T19:33:32Z",
+      "source_name": "Actu.fr",
+      "url": "https://actu.fr/auvergne-rhone-alpes/colombier-saugnieu_69299/un-avion-easyjet-marrakech-hambourg-deroute-vers-lyon-apres-3h20-de-vol-a-cause-d-un-membre-d-equipage_65201963.html"
+    },
+    {
+      "id": "auto-6463e6b03ff4430f",
+      "title": "أخبار المغرب العاجلة",
+      "summary": "Security services in Casablanca arrested a drug dealer in Al Rahma and seized 1,570 psychotropic tablets.",
+      "category": "Society",
+      "city": "الرحمة, الدار البيضاء",
+      "lat": 33.5933055,
+      "lng": -7.640408,
+      "date": "2026-12-18",
+      "published_at": "2026-12-18T19:30:32Z",
+      "source_name": "Google News",
+      "url": "https://inews.ma/news/8871651"
+    },
     {
       "id": "auto-babd1ef2acc7ba2d",
       "title": "Ryanair Adds New Dublin-Tangier Route for 2027",
@@ -30,54 +160,28 @@
     {
       "id": "auto-837b47847b4b410f",
       "title": "الكرمة: سقف \"المغرب الفاسي\" مرتفع",
-      "summary": "Maghreb Fassi coach Amine El Karma expressed confidence ahead of the CAF Champions League match against Horoya Conakry to be played at the Honorary Stadium in Meknes.",
+      "summary": "المغرب الرياضي الفاسي يستضيف فريق حوريا كوناكري الغيني على أرضية الملعب الشرفي بمكناس لحساب الجولة الثالثة من دور مجموعات دوري أبطال إفريقيا.",
       "category": "Sports",
-      "city": "الملعب الشرفي بمكناس, Meknes",
-      "lat": 33.89352,
-      "lng": -5.54727,
+      "city": "الملعب الشرفي بمكناس, مكناس",
+      "lat": 33.8911836,
+      "lng": -5.5394126,
       "date": "2026-12-18",
       "published_at": "2026-12-18T19:08:01Z",
       "source_name": "Hespress",
       "url": "https://www.hespress.com/الكرمة-سقف-المغرب-الفاسي-مرتفع-1858071.html"
     },
     {
-      "id": "auto-32400bfe6c7371fd",
-      "title": "🔴 DIRECT. FUS Rabat - Difaâ El Jadida (2-0) : Suivez le match de Botola Pro en Live",
-      "summary": "FUS Rabat plays against Difaâ El Jadida in a Botola Pro football match.",
-      "category": "Sports",
-      "city": "Rabat",
-      "lat": 34.02088,
-      "lng": -6.84165,
-      "date": "2026-12-18",
-      "published_at": "2026-12-18T19:00:00Z",
-      "source_name": "LiveFoot",
-      "url": "https://www.livefoot.fr/direct/botola-pro-maroc/match-fus-rabat-vs-difaa-el-jadida-89d876c6"
-    },
-    {
-      "id": "auto-66e8d566bb66695e",
-      "title": "أخبار المغرب العاجلة",
-      "summary": "توقيف طبيب بمستشفى تطوان إثر رفض استقبال طفل مصاب بكسور.",
+      "id": "auto-3a8bb68d6a2e7f85",
+      "title": "Marrakech : Le Douar organise un réveillon autour du patrimoine marocain - Lebrief",
+      "summary": "Le Douar is organizing a New Year's Eve celebration centered around Moroccan heritage in Marrakech.",
       "category": "Society",
-      "city": "مستشفى تطوان, تطوان",
-      "lat": 35.5758338,
-      "lng": -5.3780143,
+      "city": "Marrakech",
+      "lat": 31.6273858,
+      "lng": -8.0075097,
       "date": "2026-12-18",
-      "published_at": "2026-12-18T18:04:24Z",
-      "source_name": "Google News",
-      "url": "https://inews.ma/news/8871575"
-    },
-    {
-      "id": "auto-a1a0c65de9491db1",
-      "title": "أخبار المغرب العاجلة",
-      "summary": "تم تدشين خزان للماء بالحي الحسني بالدار البيضاء يكفي لسقي مساحة تناهز ألفي هكتار.",
-      "category": "Economy",
-      "city": "الحي الحسني, الدار البيضاء",
-      "lat": 33.5707378,
-      "lng": -7.7003043,
-      "date": "2026-12-18",
-      "published_at": "2026-12-18T17:36:35Z",
-      "source_name": "Google News",
-      "url": "https://inews.ma/news/8871532"
+      "published_at": "2026-12-18T18:26:00Z",
+      "source_name": "Lebrief",
+      "url": "https://www.lebrief.ma/100177400-le-douar-organise-un-reveillon/"
     },
     {
       "id": "auto-ae9da4aa72e5665f",
@@ -93,6 +197,19 @@
       "url": "https://www.moroccoworldnews.com/2026/12/351805/caf-champions-league-rs-berkane-targets-stronger-grip-on-group-c-against-simba/"
     },
     {
+      "id": "auto-941b1bfbd4943308",
+      "title": "ضباب كثيف يتسبب في تأخر وتحويل رحلات بمطار مراكش المنارة - برلمان.كوم",
+      "summary": "Thick fog caused flight delays and diversions at Marrakech Menara Airport.",
+      "category": "Society",
+      "city": "مطار مراكش المنارة, مراكش",
+      "lat": 31.6007864,
+      "lng": -8.0259235,
+      "date": "2026-12-18",
+      "published_at": "2026-12-18T16:51:05Z",
+      "source_name": "برلمان.كوم",
+      "url": "https://barlamane.com/%D8%B6%D8%A8%D8%A7%D8%A8-%D9%83%D8%AB%D9%8A%D9%81-%D9%8A%D8%AA%D8%B3%D8%A8%D8%A8-%D9%81%D9%8A-%D8%AA%D8%A3%D8%AE%D8%B1-%D9%88%D8%AA%D8%AD%D9%88%D9%8A%D9%84-%D8%B1%D8%AD%D9%84%D8%A7%D8%AA-%D8%A8%D9%85/"
+    },
+    {
       "id": "auto-2e68cab7875b2425",
       "title": "Club Med abrirá en Essaouira a finales de 2029 su primer resort en Marruecos en más de 20 años - Demócrata",
       "summary": "Club Med announces a resort project in Essaouira planned for late 2029.",
@@ -104,6 +221,19 @@
       "published_at": "2026-12-18T16:44:32Z",
       "source_name": "Demócrata",
       "url": "https://www.democrata.es/economia/club-med-abrira-en-essaouira-a-finales-de-2029-su-primer-resort-en-marruecos-en-mas-de-20-anos/"
+    },
+    {
+      "id": "auto-3b81912ecfed2de3",
+      "title": "أخبار المغرب العاجلة",
+      "summary": "Minister Al-Mazouari inspected the fish market and marine product sorting center at the fishing port in Agadir.",
+      "category": "Society",
+      "city": "ميناء الصيد بأكادير, أكادير",
+      "lat": 30.4228299,
+      "lng": -9.6419175,
+      "date": "2026-12-18",
+      "published_at": "2026-12-18T16:40:24Z",
+      "source_name": "Google News",
+      "url": "https://inews.ma/news/8871487"
     },
     {
       "id": "auto-a00ced220ea1e673",
@@ -119,43 +249,30 @@
       "url": "https://www.bolsamania.com/noticias/empresas/economia-club-med-desembarcara-en-essaouira-marruecos-a-finales-de-2029-con-un-resort-de-unos-1057-millones-de-euros--24482935.html"
     },
     {
-      "id": "auto-3b81912ecfed2de3",
-      "title": "أخبار المغرب العاجلة",
-      "summary": "أكادير.. الوزير المزواري يتفقد سوق السمك ومركز فرز المنتجات البحرية بميناء الصيد.",
-      "category": "Economy",
-      "city": "ميناء الصيد بأكادير, أكادير",
-      "lat": 30.4228299,
-      "lng": -9.6419175,
-      "date": "2026-12-18",
-      "published_at": "2026-12-18T16:39:24Z",
-      "source_name": "Google News",
-      "url": "https://inews.ma/news/8871487"
-    },
-    {
-      "id": "auto-b5ea8d868fb74a17",
-      "title": "أخبار المغرب العاجلة",
-      "summary": "استثمار فرنسي بـ85 مليون درهم في وحدة لقطع الطيران ببرشيد.",
-      "category": "Economy",
-      "city": "برشيد",
-      "lat": 33.2811654,
-      "lng": -7.594199,
-      "date": "2026-12-18",
-      "published_at": "2026-12-18T16:33:16Z",
-      "source_name": "Google News",
-      "url": "https://inews.ma/news/8871481"
-    },
-    {
       "id": "auto-978c4927872d0bed",
       "title": "أخبار المغرب العاجلة",
-      "summary": "جماعة طنجة تبحث اختلالات التدبير المحلي ونقص الموارد البشرية وتحسين الخدمات بالأحياء.",
-      "category": "Economy",
-      "city": "مقر جماعة طنجة, طنجة",
-      "lat": 35.7855814,
-      "lng": -5.8103747,
+      "summary": "Tanger Med group strengthens its influence in three strategic port institutions under Fouad Brini's leadership.",
+      "category": "Society",
+      "city": "طنجة المتوسط, طنجة",
+      "lat": 35.4477578,
+      "lng": -6.0230397,
       "date": "2026-12-18",
-      "published_at": "2026-12-18T16:11:06Z",
+      "published_at": "2026-12-18T16:15:07Z",
       "source_name": "Google News",
       "url": "https://inews.ma/news/8871443"
+    },
+    {
+      "id": "auto-6df063879754f786",
+      "title": "الدار البيضاء.. توقيف مروج وحجز 1570 قرصا مهلوسا - https://inews.ma/",
+      "summary": "Casablanca security authorities arrested a drug dealer and seized 1,570 psychotropic pills.",
+      "category": "Society",
+      "city": "Casablanca",
+      "lat": 33.57311,
+      "lng": -7.58984,
+      "date": "2026-12-18",
+      "published_at": "2026-12-18T16:10:11Z",
+      "source_name": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9PeXVXODBoRzFSc1VwdFczQUtkSUVCOUUwdWYyNmVEZmxZZ3pSOHdJV0R0S1VrTEZTZ2pLZUZJQjlyeG8?oc=5"
     },
     {
       "id": "auto-3ed8f5d036c549d4",
@@ -169,6 +286,19 @@
       "published_at": "2026-12-18T16:04:38Z",
       "source_name": "اليوم 24",
       "url": "https://alyaoum24.com/2065447.html"
+    },
+    {
+      "id": "auto-b997e00de93aa380",
+      "title": "أخبار المغرب العاجلة",
+      "summary": "Families in Douar Tihouna, Beni Mellal, are appealing for heating provisions as severe cold weather impacts school children.",
+      "category": "Society",
+      "city": "دوار تيحونة, Beni Mellal",
+      "lat": 32.5500085,
+      "lng": -6.3840802,
+      "date": "2026-12-18",
+      "published_at": "2026-12-18T16:00:17Z",
+      "source_name": "Google News",
+      "url": "https://inews.ma/news/8871433"
     },
     {
       "id": "auto-d07cfca6ec56c2ef",
@@ -197,6 +327,45 @@
       "url": "https://fnh.ma/articles/emirates-investit-55-mdh-dans-un-nouveau-salon-a-l-aeroport-mohammed-v"
     },
     {
+      "id": "auto-bb88176b19ac354f",
+      "title": "الدولة تعيد هيكلة مساهماتها في قطاع الموانئ.. والوكالة الخاصة طنجة المتوسط تتجه لامتلاك أغلبية رأسمال \"مرسى المغرب\" - الأول",
+      "summary": "أعلنت الدولة والوكالة الخاصة طنجة المتوسط عن إعادة هيكلة مساهماتهما في الأصول المينائية واللوجستية تشمل مرسى المغرب وميناء طنجة المتوسط والناظور غرب المتوسط.",
+      "category": "Economy",
+      "city": "طنجة",
+      "lat": 34.2302326,
+      "lng": -6.5674165,
+      "date": "2026-12-18",
+      "published_at": "2026-12-18T15:24:45Z",
+      "source_name": "الأول",
+      "url": "https://alaoual.com/%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a%d8%a9/505701.html"
+    },
+    {
+      "id": "auto-fd5e6e1ccb6fed71",
+      "title": "معالجة البؤر الملوثة وأخذ عينات من مياه الشرب بدوار الرحى بسيدي عبد الله غيات - مراكش الاخبارية",
+      "summary": "Authorities treated polluted foci and took drinking water samples in Douar Al Raha, Sidi Abdallah Ghiat.",
+      "category": "Society",
+      "city": "دوار الرحى, سيدي عبد الله غيات",
+      "lat": 31.5109103,
+      "lng": -7.8669476,
+      "date": "2026-12-18",
+      "published_at": "2026-12-18T15:00:30Z",
+      "source_name": "مراكش الاخبارية",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA2NnViMzN5RHJLclhEX05EQ005d2c0N3hxSzBaVE9BZXlGT25QVTNiMXBBb2ZnRDNQTzFmNm55d0dRdFEyUG4zcFp3?oc=5"
+    },
+    {
+      "id": "auto-6f63d6b3e750bfb9",
+      "title": "أخبار المغرب العاجلة",
+      "summary": "A water reservoir was inaugurated in Hay Hassani, Casablanca, with a capacity to irrigate approximately two thousand hectares.",
+      "category": "Economy",
+      "city": "الحي الحسني, الدار البيضاء",
+      "lat": 33.2713823,
+      "lng": -7.5732477,
+      "date": "2026-12-18",
+      "published_at": "2026-12-18T14:55:15Z",
+      "source_name": "Google News",
+      "url": "https://inews.ma/news/8871368"
+    },
+    {
       "id": "auto-646427bbbe144d41",
       "title": "Météo Maroc : chutes de neige et fortes rafales de vent attendues dimanche dans plusieurs provinces",
       "summary": "La Direction générale de la météorologie (DGM) a émis une alerte orange prévoyant de fortes chutes de neige et des rafales de vent dans plusieurs provinces du Royaume à partir de dimanche.",
@@ -223,19 +392,6 @@
       "url": "https://alaan.ma/?p=94104"
     },
     {
-      "id": "auto-a645fca45f13481c",
-      "title": "مكتب استشارات دولي يختار الدار البيضاء لتحضير وجود دائم بالمغرب",
-      "summary": "International consulting firm Simon-Kucher initiated procedures to establish a permanent local entity in Casablanca.",
-      "category": "Economy",
-      "city": "Casablanca",
-      "lat": 33.57311,
-      "lng": -7.58984,
-      "date": "2026-12-18",
-      "published_at": "2026-12-18T13:55:00Z",
-      "source_name": "Akhbarona",
-      "url": "https://www.akhbarona.com/economy/437796.html"
-    },
-    {
       "id": "auto-4140d91ba63c4253",
       "title": "المغرب التطواني يواجه المغرب الفاسي ويستقبل الجيش الملكي بعد 72 ساعة",
       "summary": "Le Moghreb de Tétouan affrontera le Maghreb de Fès le 23 décembre et recevra l'AS FAR au stade Saniat Rmel le 26 décembre 2026.",
@@ -247,19 +403,6 @@
       "published_at": "2026-12-18T13:45:00Z",
       "source_name": "راديو تطوان",
       "url": "https://radiotetouan.ma/mat-mas-as-far-december-2026-fixtures/أخبار-تطوان/"
-    },
-    {
-      "id": "auto-49c100df99123670",
-      "title": "أخبار المغرب العاجلة",
-      "summary": "An aggregator page mentioning a local health dispensary closure in Beni Mellal alongside other national headlines.",
-      "category": "Society",
-      "city": "Beni Mellal",
-      "lat": 32.33725,
-      "lng": -6.34983,
-      "date": "2026-12-18",
-      "published_at": "2026-12-18T13:40:17Z",
-      "source_name": "Google News",
-      "url": "https://inews.ma/news/8871264"
     },
     {
       "id": "auto-5f1d5fb42a42d4a4",
@@ -277,8 +420,8 @@
     {
       "id": "auto-23f8820fd0ff179c",
       "title": "أخبار المغرب العاجلة",
-      "summary": "Security services in Casablanca arrested a drug dealer in Al Rahma and seized 1,570 psychotropic pills.",
-      "category": "Society",
+      "summary": "تم توقيف مروج مخدرات بمنطقة الرحمة بالدار البيضاء وحجز 1570 قرصا مهلوسا بحوزته.",
+      "category": "Politics",
       "city": "الرحمة, الدار البيضاء",
       "lat": 33.5933055,
       "lng": -7.640408,
@@ -301,17 +444,17 @@
       "url": "https://marrakech7.com/00301-2/"
     },
     {
-      "id": "auto-1d5554afc4238dd6",
-      "title": "أخبار المغرب العاجلة",
-      "summary": "IR Tanger continues to organize its internal affairs and expand its base of members.",
+      "id": "auto-20401559920015dd",
+      "title": "اتحاد طنجة يواصل ترتيب بيته الداخلي ويتجه نحو توسيع قاعدة منخرطيه",
+      "summary": "يستعد نادي اتحاد طنجة لكرة القدم لعقد جمعه العام العادي برسم الموسم الرياضي 2025-2026 بفندق هيلتون هوارة.",
       "category": "Sports",
-      "city": "طنجة",
-      "lat": 35.6701971,
-      "lng": -5.9414098,
+      "city": "فندق هيلتون هوارة, طنجة",
+      "lat": 35.6673322,
+      "lng": -5.9657735,
       "date": "2026-12-18",
-      "published_at": "2026-12-18T12:24:52Z",
-      "source_name": "Google News",
-      "url": "https://inews.ma/news/8871155"
+      "published_at": "2026-12-18T12:15:11Z",
+      "source_name": "Almaghreb24",
+      "url": "https://www.almaghreb24.com/ittihad-tanger-assemblee-generale-2026/"
     },
     {
       "id": "auto-72934770cbabd3d8",
@@ -327,6 +470,32 @@
       "url": "https://www.almarrakchia.net/marrakech-menara-airport-fog-flight-diversions/"
     },
     {
+      "id": "auto-d6b53c690bcad31e",
+      "title": "أخبار المغرب العاجلة",
+      "summary": "وصلت معاناة طلبة الخميسات بسبب غياب مؤسسة جامعية إلى قبة البرلمان.",
+      "category": "Society",
+      "city": "البرلمان, الخميسات",
+      "lat": 33.8245576,
+      "lng": -6.0717136,
+      "date": "2026-12-18",
+      "published_at": "2026-12-18T11:54:59Z",
+      "source_name": "Google News",
+      "url": "https://inews.ma/news/8871112"
+    },
+    {
+      "id": "auto-c693d0d7654c92b9",
+      "title": "اختلالات بمستشفى جهوي كلف الملايير بتطوان - inews.ma",
+      "summary": "Alleged irregularities concerning a multi-billion regional hospital project in Tetouan.",
+      "category": "Society",
+      "city": "مستشفى جهوي بتطوان, Tetouan",
+      "lat": 35.57109,
+      "lng": -5.37242,
+      "date": "2026-12-18",
+      "published_at": "2026-12-18T11:23:03Z",
+      "source_name": "inews.ma",
+      "url": "https://news.google.com/rss/articles/CBMitgNBVV95cUxPeE1veHF5UjloR181d1pwVC0yaWNYVy1jcFc3emhjQk9BcmgtaDkzN3lCcmh2OHZ1M2ZJUjh0LVhTS2FEMnFSdVpWS2tUZ1h1YXVaaE5wTmg4NkNMQmt2bnlPeG8yTzdCVmpXbk1Ud1dha1ZlN3FPM3JrdWl5Q2JtWnVpbHFBQjdSSTBnVngzVXUzcVh5QS1sSmszczgxSzFBTkFuekdabXVkSVRsdU5ZSkptRXJMUEJXOENEX25xRktIbTk0cmp1V2U5am1STzhMSlNoNzZqY3VWYVIyaVJRUXZ5YV9Ec2ZrTlplNWt0TlBRenpqQUs0bzdXbjhub3M5b1B6OGVJQVU1OEJHUVpwcjB6akU4VDF1YjVhcnhqZHdZYjBrX2VCQ2k2M3BYMng2Zjh5TGVqSUpHOFBwNEw2OTR3WTJQM2RkM0dkcUJEd1JrWmN1VS1yOFozSWtyWk9rVThaSld1SUlEV0pURzIyN1NVRFRESXRPS1RxVWZQcnVYbWN1VHpIWmtTSHdKNTgtdTZEckUyTTBVZzJ0SFhlQUNfblpJek1lX19hdDhZbFo1VEJhZXc?oc=5"
+    },
+    {
       "id": "auto-df8363c5c7e05daa",
       "title": "Khouribga: el grupo Meinhardt seleccionado para un estudio de desarrollo del turismo, la industria y el sector digital",
       "summary": "Un acuerdo firmado el 15 de diciembre selecciona al grupo Meinhardt para realizar un estudio de desarrollo de turismo, industria y sector digital en la provincia de Khouribga.",
@@ -338,6 +507,32 @@
       "published_at": "2026-12-18T11:19:25.472000Z",
       "source_name": "Le360",
       "url": "https://es.le360.ma/economia/khouribga-el-grupo-meinhardt-seleccionado-para-un-estudio-de-desarrollo-del-turismo-la-industria-y_EVQDCM2NIFE5BG4MGT5O5RK4YM/"
+    },
+    {
+      "id": "auto-4f6769bad060dc73",
+      "title": "Affaire Toogo à Casablanca : verdict, peines de prison et relaxe du directeur de la société - الجريدة نت، الموقع الإخباري الأول في المغرب",
+      "summary": "The Aïn Sebaâ correctional tribunal in Casablanca issued its verdict in the Toogo ride-hailing driver assault case, handing down prison sentences to two taxi drivers and a suspended sentence to the ride-hailing driver while acquitting the company director.",
+      "category": "Politics",
+      "city": "Tribunal correctionnel de Aïn Sebaâ, Casablanca",
+      "lat": 33.6005329,
+      "lng": -7.5299043,
+      "date": "2026-12-18",
+      "published_at": "2026-12-18T11:15:00Z",
+      "source_name": "الجريدة نت",
+      "url": "https://aljareeda.net/98731-affaire-toogo-a-casablanca-verdict-peines-de-prison-et-relaxe-du-directeur-de-la-societe.html"
+    },
+    {
+      "id": "auto-d5a805ebc5335713",
+      "title": "أخبار المغرب العاجلة",
+      "summary": "Casablanca court issues verdicts in the assault case involving a Toogo app driver.",
+      "category": "Politics",
+      "city": "Casablanca",
+      "lat": 33.57311,
+      "lng": -7.58984,
+      "date": "2026-12-18",
+      "published_at": "2026-12-18T11:14:49Z",
+      "source_name": "Google News",
+      "url": "https://inews.ma/news/8871038"
     },
     {
       "id": "auto-8afa42d525a1be80",
@@ -381,7 +576,7 @@
     {
       "id": "auto-a6c4b0d007d46911",
       "title": "أخبار المغرب العاجلة",
-      "summary": "أخبار المغرب العاجلة",
+      "summary": "أمن الرحمة بالدار البيضاء يوقف مروج مخدرات بحوزته 1570 قرصا مهلوسا.",
       "category": "Society",
       "city": "الرحمة, الدار البيضاء",
       "lat": 33.5933055,
@@ -392,43 +587,30 @@
       "url": "https://inews.ma/news/8870998"
     },
     {
-      "id": "auto-6b022eb96a573a5b",
+      "id": "auto-4b1735bb7aab1a87",
       "title": "أخبار المغرب العاجلة",
-      "summary": "A charred body was found inside a real estate office in Marrakech.",
+      "summary": "أمن الدار البيضاء يوقف مشتبها في ترويج المخدرات ويحجز 1570 قرصا مهلوسا بمنطقة الرحمة.",
       "category": "Society",
-      "city": "Marrakech",
-      "lat": 31.62947,
-      "lng": -7.98108,
+      "city": "الرحمة, الدار البيضاء",
+      "lat": 33.5933055,
+      "lng": -7.640408,
       "date": "2026-12-18",
-      "published_at": "2026-12-18T09:59:14Z",
+      "published_at": "2026-12-18T10:29:47Z",
       "source_name": "Google News",
-      "url": "https://inews.ma/news/8870948"
+      "url": "https://inews.ma/news/8870981"
     },
     {
-      "id": "auto-11a2ba7216f94265",
+      "id": "auto-c6dbb8828926f2df",
       "title": "أخبار المغرب العاجلة",
-      "summary": "Unemployment in the Laayoune region exceeds the national average, prompting a review of integration programs.",
-      "category": "Society",
-      "city": "Laayoune",
-      "lat": 27.15337,
-      "lng": -13.20333,
+      "summary": "افتتاح المعرض الجهوي للصناعة التقليدية بمنتزه مولاي الحسن بمراكش لتعزيز الصناعة التقليدية وإنعاش الرواج الاقتصادي.",
+      "category": "Economy",
+      "city": "منتزه مولاي الحسن, مراكش",
+      "lat": 32.2320779,
+      "lng": -7.9591532,
       "date": "2026-12-18",
-      "published_at": "2026-12-18T09:54:20Z",
+      "published_at": "2026-12-18T10:24:47Z",
       "source_name": "Google News",
-      "url": "https://inews.ma/news/8870935"
-    },
-    {
-      "id": "auto-7d3506439211b01c",
-      "title": "أخبار المغرب العاجلة",
-      "summary": "Abdelkabir Tahih was elected as the new Bâtonnier (head) of the Casablanca Bar Association.",
-      "category": "Politics",
-      "city": "Casablanca",
-      "lat": 33.57311,
-      "lng": -7.58984,
-      "date": "2026-12-18",
-      "published_at": "2026-12-18T09:54:19Z",
-      "source_name": "Google News",
-      "url": "https://inews.ma/news/8870940"
+      "url": "https://inews.ma/news/8870977"
     },
     {
       "id": "auto-6c5ab627531daaca",
@@ -442,19 +624,6 @@
       "published_at": "2026-12-18T09:31:26Z",
       "source_name": "Boursenews.ma",
       "url": "https://boursenews.ma/article/marches/tmsa-porte-participation-tmpa-70-pourcent"
-    },
-    {
-      "id": "auto-1d0f1a41737b26e4",
-      "title": "أخبار المغرب العاجلة",
-      "summary": "أدانت ابتدائية عين السبع سائقي الأجرة بالحبس النافذ في قضية الاعتداء على سائق تطبيقات.",
-      "category": "Politics",
-      "city": "المحكمة الابتدائية بعين السبع, الدار البيضاء",
-      "lat": 33.6005329,
-      "lng": -7.5299043,
-      "date": "2026-12-18",
-      "published_at": "2026-12-18T09:24:09Z",
-      "source_name": "Google News",
-      "url": "https://inews.ma/news/8870914"
     },
     {
       "id": "auto-eac9339239ee24e0",
@@ -522,19 +691,6 @@
       "url": "https://www.africaintelligence.com/north-africa/2026/12/18/tanger-med-and-ports-du-maroc-unveil-plans-for-new-casablanca-shipyards,110988407-art"
     },
     {
-      "id": "auto-a6853b1e4326de41",
-      "title": "ورزازات.. تكريمات فنية ومهنية تفتتح المهرجان الوطني لسينما الشباب – المغرب الآن",
-      "summary": "The third edition of the National Youth Cinema Festival opened at the Karam Palace hotel in Ouarzazate, featuring artistic tributes and a competition of 12 national films.",
-      "category": "Society",
-      "city": "فندق كرم بالاص, Ouarzazate",
-      "lat": 30.91894,
-      "lng": -6.89341,
-      "date": "2026-12-18",
-      "published_at": "2026-12-18T05:33:16Z",
-      "source_name": "المغرب الآن",
-      "url": "https://alaan.ma/?p=94093"
-    },
-    {
       "id": "auto-e80f1c13c0f58003",
       "title": "Prueba estadounidense y marroquí en Tan-Tan de un avión autónomo para misiones de evacuación médica",
       "summary": "Moroccan and US armed forces successfully tested an autonomous medical evacuation aircraft at the African Multidomain Training and Experimentation Center in Tan-Tan.",
@@ -574,6 +730,19 @@
       "url": "https://www.medi1news.com/ar/article/420019.html"
     },
     {
+      "id": "auto-964ebb4048247d9f",
+      "title": "غرفة الصناعة التقليدية لجهة الدار البيضاء–سطات تفتح آفاقًا جديدة للشراكة الاقتصادية بين المغرب وتايلاند",
+      "summary": "The Chamber of Traditional Industry of the Casablanca-Settat region is organizing an economic and cultural work visit to Thailand from December 16 to 21, 2026.",
+      "category": "Economy",
+      "city": "Casablanca",
+      "lat": 33.5893532,
+      "lng": -7.5535712,
+      "date": "2026-12-17",
+      "published_at": "2026-12-17T23:40:00Z",
+      "source_name": "Akhbarona",
+      "url": "https://www.akhbarona.com/divers/437774.html"
+    },
+    {
       "id": "auto-f1a0ee96af7e502f",
       "title": "المغرب الفاسي يخسر مجهودات إبايي",
       "summary": "MAS Fez football player Christopher Ibayi was ruled out for ten days due to an ankle injury ahead of their CAF Champions League match against Guinea's Horoya Conakry.",
@@ -600,48 +769,22 @@
       "url": "https://entrelineas.com.mx/marruecos-genera-luz-de-noche-en-el-sahara-pero-enfrenta-retos-por-agua/"
     },
     {
-      "id": "auto-c9c34b4c7c8387e1",
-      "title": "Fez to host ninth training day on immunotherapy in oncology and hematology - Fes News Media",
-      "summary": "Fez is set to host the ninth continuing education day on immunotherapy in oncology and hematology on Saturday, December 19, 2026, organized at Hassan II University Hospital.",
-      "category": "Society",
-      "city": "Hassan II University Hospital, Fez",
-      "lat": 34.0039489,
-      "lng": -4.9624279,
-      "date": "2026-12-17",
-      "published_at": "2026-12-17T22:29:38Z",
-      "source_name": "Fes News Media",
-      "url": "https://fesnews.media/324016/fez-to-host-ninth-training-day-on-immunotherapy-in-oncology-and-hematology/"
-    },
-    {
-      "id": "auto-d942aac1ec19733a",
-      "title": "Moroccan lawmakers to examine five electoral reform bills - Fes News Media",
-      "summary": "The bureau of the Moroccan House of Representatives' Interior Committee met on Thursday, December 17, 2026, to prepare for the examination of five electoral reform bills.",
+      "id": "auto-01851b400f7f9923",
+      "title": "Casablanca Court Sentences Two Taxi Drivers to Six Months in Ride-Hailing Assault Case - Morocco World News",
+      "summary": "A Casablanca court sentenced two taxi drivers to six months in prison following a ride-hailing assault case.",
       "category": "Politics",
-      "city": "House of Representatives, Rabat",
-      "lat": 34.0227022,
-      "lng": -6.7636644,
+      "city": "Casablanca Court, Casablanca",
+      "lat": 33.5549324,
+      "lng": -7.6663139,
       "date": "2026-12-17",
-      "published_at": "2026-12-17T22:28:44Z",
-      "source_name": "Fes News Media",
-      "url": "https://fesnews.media/324014/moroccan-lawmakers-to-examine-five-electoral-reform-bills/"
-    },
-    {
-      "id": "auto-5e6c6f9f9c9575e3",
-      "title": "Casablanca Court Sentences Two Taxi Drivers to Six Months in Ride-Hailing Assault Case",
-      "summary": "A Casablanca court sentenced two taxi drivers to prison terms over an assault on a ride-hailing app driver.",
-      "category": "Politics",
-      "city": "Ain Sebaa Misdemeanor Court, Casablanca",
-      "lat": 33.57311,
-      "lng": -7.58984,
-      "date": "2026-12-17",
-      "published_at": "2026-12-17T22:06:49Z",
+      "published_at": "2026-12-17T22:07:17Z",
       "source_name": "Morocco World News",
-      "url": "https://www.moroccoworldnews.com/2026/12/351721/casablanca-court-sentences-two-taxi-drivers-to-six-months-in-ride-hailing-assault-case/"
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVXV6MFlaWEhXSFp2cWxHTTU2WjcxeEp2dGF6T3BzZFNhUEtSeVlPYlZVZ1JNbmM1NXphTjFMMEt5TTl3eUloRWl4cVplOU5tdlM0RTQyVEUtR2ZtQy15dmFCQ2lyNVVzaEtjcjI4UG8zYXAta3JOeW1rMUQ5RVMzYU41TlkzNjNDTU5kVmt6NFJaaC1jOFpYMUR5NkdUMG5qaXB3T2FocERNRURLNVoyS1Q5bGs4WG1TQlVPSTVtX01KdFFCU0lub1A1eXRSbl80?oc=5"
     },
     {
-      "id": "auto-1f98bec2a989be3e",
+      "id": "auto-a06983ead93d40fd",
       "title": "Rabat: Commémoration du centenaire de la création du corps de l'Inspection du travail au Maroc - 2M.ma",
-      "summary": "Commemoration of the centenary of the creation of the Labor Inspection corps in Morocco held in Rabat.",
+      "summary": "Rabat commemorated the centenary of the creation of the labor inspection corps in Morocco.",
       "category": "Society",
       "city": "Rabat",
       "lat": 34.02088,
@@ -649,7 +792,7 @@
       "date": "2026-12-17",
       "published_at": "2026-12-17T22:04:31Z",
       "source_name": "2M.ma",
-      "url": "https://2m.ma/fr/news/Rabat-Comm%C3%A9moration-du-centenaire-de-la-cr%C3%A9ation-du-corps-de-20261217"
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZm9ucmJiX0ZWNlZQRnkxNVp1MEhuakxGdFYydnVGajduRWhOczJteWVNWDVEMVBTZHZGbllRRkphQzRJQVpMeFFoQXVyZ2MxYTBuSXoyeDkxTlJDVE13WUxfOFRMMGpVamZTSlkzSnRvY21JVzJPWldYa1BJMHJGTTBXeGNCby0yeEhnODNBWmN2c3VMSDJvVFkxbTBTSVNFNjdJ?oc=5"
     },
     {
       "id": "auto-784b056ab8f2139c",
@@ -691,22 +834,9 @@
       "url": "https://www.mapnews.ma/fr/actualites/r%C3%A9gional/k%C3%A9nitra-des-contrats-de-formation-pour-pr%C3%A9server-les-savoir-faire-artisanaux-et"
     },
     {
-      "id": "auto-71c421c32b4c698e",
-      "title": "بلمو وإجماع يوقعان ديوان «فلسطينيات» بمدينة القنيطرة المغربية",
-      "summary": "The poetry book 'Palestiniyat' is signed by Mohamed Belmou and Mostafa Ijmaa at the Socio-Sports Center of the West on Sebou Corniche in Kenitra on December 20, 2026.",
-      "category": "Society",
-      "city": "المركز السوسيورياضي للغرب, Kenitra",
-      "lat": 34.26101,
-      "lng": -6.5802,
-      "date": "2026-12-17",
-      "published_at": "2026-12-17T21:08:24Z",
-      "source_name": "nedaelwatan.com",
-      "url": "https://nedaelwatan.com/morocco/17249-palestiniyat-poetry-book-signing-kenitra-morocco-2026"
-    },
-    {
-      "id": "auto-c30208572d1b0641",
+      "id": "auto-d5ecc9a3dd812d8b",
       "title": "Ouarzazate : Clôture en apothéose de la 14e édition du festival national des arts d’Ahwach - | MapNews",
-      "summary": "The closing ceremony of the 14th edition of the National Festival of Ahwach Arts takes place in Ouarzazate.",
+      "summary": "Ouarzazate marked the grand closing of the 14th edition of the National Festival of Ahwach Arts.",
       "category": "Society",
       "city": "Ouarzazate",
       "lat": 30.91894,
@@ -714,20 +844,46 @@
       "date": "2026-12-17",
       "published_at": "2026-12-17T21:01:59Z",
       "source_name": "| MapNews",
-      "url": "https://www.mapnews.ma/fr/actualites/culture/ouarzazate-cl%C3%B4ture-en-apoth%C3%A9ose-de-la-14e-%C3%A9dition-du-festival-national-des-arts-d?page=1335"
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNeFZsdEZDeHdsenoxS1pzNE5uM0daRWNoMDF4MS13OEdaZTBEc2FXY2w4Ul9IVlZFV3RyZUZSNnl5TVhqQ1EtSXBBMFo0WGo1a25qV2h5YTZUdG1uWEFRNjVJN2oteXExQmlLVE43dG5uZXVadlR5QTJhRVNIUGtManZENmdMOG1USy1kdFByU3d3RnVwaUVPZklZRThhYXFwR29wbldyZ3NTLXd4MjlBMHRWa2FYZHBweUUya002eFlLVnk4T0MwaEhucnZxRXZFMU1FdnR5UHBFTWRhZWNwSzl0c2Zxdw?oc=5"
     },
     {
-      "id": "auto-d17c1258495e66ce",
-      "title": "Morocco Issues Special Postage Stamp Marking 70 Years of UNESCO Membership",
-      "summary": "Barid Al-Maghrib issued a special commemorative postage stamp in Rabat on Thursday in collaboration with UNESCO to mark 70 years of membership.",
+      "id": "auto-a517fb5adeb8ef30",
+      "title": "Laâyoune : L'IA et le numérique au service du développement des Provinces du Sud (rencontre) - | MapNews",
+      "summary": "A meeting was held in Laayoune discussing artificial intelligence and digital technology for the development of the southern provinces.",
+      "category": "Economy",
+      "city": "Laayoune",
+      "lat": 27.15337,
+      "lng": -13.20333,
+      "date": "2026-12-17",
+      "published_at": "2026-12-17T20:58:50Z",
+      "source_name": "| MapNews",
+      "url": "https://mapnews.ma/fr/actualites/r%C3%A9gional/la%C3%A2youne-lia-et-le-num%C3%A9rique-au-service-du-d%C3%A9veloppement-des-provinces-du-sud"
+    },
+    {
+      "id": "auto-37f2dc32bf255a5b",
+      "title": "أخبار المغرب العاجلة",
+      "summary": "La ville de Rabat abrite la troisième édition du colloque des chefs d'état-major des armées de terre africaines.",
       "category": "Society",
       "city": "Rabat",
       "lat": 34.02088,
       "lng": -6.84165,
       "date": "2026-12-17",
-      "published_at": "2026-12-17T20:23:59Z",
-      "source_name": "Morocco World News",
-      "url": "https://www.moroccoworldnews.com/2026/12/351699/morocco-issues-special-postage-stamp-marking-70-years-of-unesco-membership/"
+      "published_at": "2026-12-17T20:28:17Z",
+      "source_name": "Google News",
+      "url": "https://inews.ma/news/8869883"
+    },
+    {
+      "id": "auto-bb669fec4003bba3",
+      "title": "أخبار المغرب العاجلة",
+      "summary": "La chambre de l'artisanat de la région de Casablanca-Settat explore de nouveaux horizons de partenariat économique entre le Maroc et la Thaïlande.",
+      "category": "Economy",
+      "city": "Casablanca",
+      "lat": 33.5893532,
+      "lng": -7.5535712,
+      "date": "2026-12-17",
+      "published_at": "2026-12-17T20:12:51Z",
+      "source_name": "Google News",
+      "url": "https://inews.ma/news/8869849"
     },
     {
       "id": "auto-24f29fdfba83ce9f",
@@ -769,19 +925,6 @@
       "url": "https://www.hespress.com/أمواج-بعلو-7-أمتار-تضرب-السواحل-الأطلسي-1857618.html"
     },
     {
-      "id": "auto-449e9dcabc10fafe",
-      "title": "الصخيرات–تمارة.. 11 هيئة تطالب بتسليم الجمعية المغربية للتنوير وصل تجديد مكتبها بعد قرابة سنتين من الانتظار",
-      "summary": "الصخيرات–تمارة.. 11 هيئة تطالب بتسليم الجمعية المغربية للتنوير وصل تجديد مكتبها بعد قرابة سنتين من الانتظار",
-      "category": "Society",
-      "city": "عمالة الصخيرات–تمارة, الصخيرات–تمارة",
-      "lat": 33.9178138,
-      "lng": -6.9259395,
-      "date": "2026-12-17",
-      "published_at": "2026-12-17T18:01:21Z",
-      "source_name": "جريدة تنوير.م",
-      "url": "https://tanwer.ma/2026/12/17/الصخيرات-تمارة-11-هيئة-تطالب-بتسليم-ال/"
-    },
-    {
       "id": "auto-88023098d2ad2a54",
       "title": "FRMF Trains Video Analysts From 21 Botola Clubs",
       "summary": "The Royal Moroccan Football Federation held a two-day training workshop for video analysts from 21 Botola clubs at the Mohammed VI Football Complex in Salé.",
@@ -797,8 +940,8 @@
     {
       "id": "auto-cd0ef7a22d36c7b9",
       "title": "أخبار المغرب العاجلة",
-      "summary": "Construction waste piles obstruct the road near Al Hana - Al Hana residence in Taza, posing nighttime risks.",
-      "category": "Economy",
+      "summary": "Des amas de déchets de construction envahissent la route de la résidence Al Hana à Taza, posant des risques nocturnes.",
+      "category": "Society",
       "city": "résidence Al Hana, Taza",
       "lat": 34.2133,
       "lng": -4.0103,
@@ -834,6 +977,19 @@
       "url": "https://www.almarrakchia.net/mosquee-al-khayr-marrakech/"
     },
     {
+      "id": "auto-1a67e5a36e9e4f94",
+      "title": "أخبار المغرب العاجلة",
+      "summary": "La commune d’Aïn Tameknaï à Sefrou publie des chiffres et des documents concernant la controverse sur la station d’épuration des eaux usées",
+      "category": "Economy",
+      "city": "Aïn Tameknaï, Sefrou",
+      "lat": 34.7772286,
+      "lng": -2.1495274,
+      "date": "2026-12-17",
+      "published_at": "2026-12-17T17:18:10Z",
+      "source_name": "Google News",
+      "url": "https://inews.ma/news/8869523"
+    },
+    {
       "id": "auto-43d2ecdf121a47a3",
       "title": "فوز شركة صينية بمشروع ربط مطار طنجة بشبكة السكك الحديدية المغربية - اليوم السابع",
       "summary": "A Chinese company won a contract worth $39.16 million to execute part of the civil engineering works for the rail link project between Tangier-City station and Ibn Battouta Airport in Tangier.",
@@ -847,6 +1003,19 @@
       "url": "https://www.youm7.com/story/2026/12/17/فوز-شركة-صينية-بمشروع-ربط-مطار-طنجة-بشبكة-السكك-الحديدية/7659359"
     },
     {
+      "id": "auto-3734483a3b4f8e16",
+      "title": "أخبار المغرب العاجلة",
+      "summary": "A security raid on an abandoned building in the Ali Bey neighborhood of Tangier resulted in the arrest of three individuals.",
+      "category": "Society",
+      "city": "حي علي باي, طنجة",
+      "lat": 35.7557762,
+      "lng": -5.8437034,
+      "date": "2026-12-17",
+      "published_at": "2026-12-17T16:12:36Z",
+      "source_name": "Google News",
+      "url": "https://inews.ma/news/8869380"
+    },
+    {
       "id": "auto-abb6d8e1af6689d2",
       "title": "Bourse de Casablanca: Le MASI repasse dans le vert après le repli de la veille",
       "summary": "La Bourse de Casablanca a clôturé en hausse ce jeudi 17 décembre, le MASI s'appréciant de 0,29% à 16.166,26 points.",
@@ -858,32 +1027,6 @@
       "published_at": "2026-12-17T16:08:10Z",
       "source_name": "Boursenews.ma",
       "url": "https://boursenews.ma/article/marches/bourse-casablanca-masi-efface-rebond-17-decembre-2026"
-    },
-    {
-      "id": "auto-4fe3ea1aba641ada",
-      "title": "Aeronáutica: IDMM invierte 85 millones de dírhams en una planta en Berrechid",
-      "summary": "IDMM is investing 85 million dirhams to build a high-precision aeronautical plant in the Ecoparc industrial complex in Berrechid.",
-      "category": "Economy",
-      "city": "Ecoparc de Berrechid, Berrechid",
-      "lat": 33.2676746,
-      "lng": -7.5811465,
-      "date": "2026-12-17",
-      "published_at": "2026-12-17T15:45:00Z",
-      "source_name": "Yabiladi.com",
-      "url": "https://es.yabiladi.com/articles/details/210881/aeronautica-idmm-invierte-millones-dirhams.html"
-    },
-    {
-      "id": "auto-1d4f0279ed87e2d5",
-      "title": "France’s IDMM to invest 85 million dirhams in aerospace components factory in Morocco",
-      "summary": "France’s IDMM to invest 85 million dirhams in aerospace components factory in Morocco",
-      "category": "Society",
-      "city": "Ecoparc industrial complex, Berrechid",
-      "lat": 33.2676746,
-      "lng": -7.5811465,
-      "date": "2026-12-17",
-      "published_at": "2026-12-17T15:40:00Z",
-      "source_name": "Yabiladi.com",
-      "url": "https://en.yabiladi.com/articles/details/210875/france-idmm-invest-million-dirhams.html"
     },
     {
       "id": "auto-3ea54dc2a62dcc50",
@@ -975,19 +1118,6 @@
       "published_at": "2026-12-17T14:13:00Z",
       "source_name": "Medi1 News",
       "url": "https://www.medi1news.com/fr/article/419966.html"
-    },
-    {
-      "id": "auto-63f5154ca494cfa0",
-      "title": "Collision entre un Boeing de RAM et un avion qatari à Errachidia: dégâts limités, le BEA enquête",
-      "summary": "A Royal Air Maroc Boeing 737-800 collided with a Qatari Airbus A340-300 on the tarmac at Errachidia airport, causing minor damage, and the BEA is investigating.",
-      "category": "Society",
-      "city": "مطار مولاي علي الشريف, Errachidia",
-      "lat": 31.9472332,
-      "lng": -4.4012841,
-      "date": "2026-12-17",
-      "published_at": "2026-12-17T14:09:53.012000Z",
-      "source_name": "Le360",
-      "url": "https://fr.le360.ma/societe/collision-entre-un-boeing-de-ram-et-un-avion-qatari-a-errachidia-degats-limites-le-bea-enquete_UTVNO3DSZJHTFBVILP45EQ325A/"
     },
     {
       "id": "auto-3b7ae483a9ae41b4",
@@ -1107,6 +1237,19 @@
       "url": "https://fnh.ma/articles/marriott-signe-un-accord-pour-un-ritz-carlton-a-marrakech-attendu-avant-fin-2027"
     },
     {
+      "id": "auto-a8e1b3ea64b85a03",
+      "title": "Khemisset Earthquakes Today: Latest Quakes Past 48 Hours - Volcano Discovery",
+      "summary": "Report on earthquakes near Khemisset over the past 48 hours.",
+      "category": "Society",
+      "city": "Khemisset",
+      "lat": 33.8172,
+      "lng": -6.0663,
+      "date": "2026-12-17",
+      "published_at": "2026-12-17T10:54:07Z",
+      "source_name": "Volcano Discovery",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNR0FBVFZBNkd0ZXJNQ09QVjFqVHVEZnFCT0hXbmF2Z195allQUHRFcnR1d3NsaVRROU5jVk84eTBmOVI3XzJhdm5JSUZSUTdTLV95TGNCRm8yTXpTdGhXYmtkNWxRNjFraEYyN2E4RjVMYUMyZktLMFdtVlk4Zk1TcjJUemo0bzJFTFVFZGRDUHVScnhEdVpxS0hiVlRTeEVuVnlmNU4waGZrUmtYVkxDNUNmTnNSWXV3QWU5ZFJDQVlENVRrbDZscjdNdi1aV1FVbG9mVWtDdk5FR0gwRWFTTkxtNkQxdmg2Z0xZ?oc=5"
+    },
+    {
       "id": "auto-1623116bc56db749",
       "title": "Morocco Kuwait agreements: nine deals signed in Rabat",
       "summary": "Morocco and Kuwait signed nine cooperation agreements in Rabat covering economic cooperation, industry, tourism, culture, standards, and private-sector labour.",
@@ -1159,13 +1302,26 @@
       "url": "https://radiotetouan.ma/tetouan-tannery-leather-cooperatives-december-2026/أخبار-تطوان/"
     },
     {
+      "id": "auto-2adfba87c769d522",
+      "title": "المغرب يبحث عن شركاء آسيويين لإطلاق مصانع جديدة للسيارات وتعزيز حضوره في الصناعة",
+      "summary": "Industry Minister Ryad Mezzour announced plans to launch new automotive manufacturing plants in partnership with Asian investors during a meeting in Rabat.",
+      "category": "Society",
+      "city": "مؤسسة الفقيه التطواني, Rabat",
+      "lat": 34.02088,
+      "lng": -6.84165,
+      "date": "2026-12-17",
+      "published_at": "2026-12-17T09:36:15Z",
+      "source_name": "Achtari 24",
+      "url": "https://achtari24.com/المغرب-يبحث-عن-شركاء-آسيويين-لإطلاق-مص.html"
+    },
+    {
       "id": "auto-4ba5dcf7efdb58e1",
       "title": "دوري أبطال إفريقيا - صدام النيل بين بيراميدز والهلال وأندية المغرب في اختبار صعب",
       "summary": "MAS Fez is scheduled to host Guinea's Horoya Conakry at the Stade Municipal in Meknes for the CAF Champions League group stage.",
       "category": "Sports",
       "city": "الملعب الشرفي بمكناس, Meknes",
-      "lat": 33.89352,
-      "lng": -5.54727,
+      "lat": 33.8911836,
+      "lng": -5.5394126,
       "date": "2026-12-17",
       "published_at": "2026-12-17T09:30:53Z",
       "source_name": "قناة ومنصة المشهد - أخبار العالم اليوم",
@@ -1250,19 +1406,6 @@
       "url": "https://inews.ma/article/8817411-Fez%20Administrative%20Court%20Strips%20Elected%20Councillor%20of%20Seat%20on%20Melaab%20Commune%20Council%20in%20Errachidia-%D9%81%D8%A7%D8%B3%20%D9%86%D9%8A%D9%88%D8%B2%20%D9%85%D9%8A%D8%AF%D9%8A%D8%A7"
     },
     {
-      "id": "auto-3b1d8670f2ed7446",
-      "title": "لقاء إقليمي يجمع المسؤولين لمحاربة الهدر المدرسي بقلعة السراغنة",
-      "summary": "The governor of El Kelaâ des Sraghna presided over a regional meeting at the prefecture conference room on combating school dropout rates.",
-      "category": "Society",
-      "city": "مقر العمالة, El Kelaâ des Sraghna",
-      "lat": 32.0538921,
-      "lng": -7.4068642,
-      "date": "2026-12-17",
-      "published_at": "2026-12-17T08:00:20Z",
-      "source_name": "مراكش الاخبارية",
-      "url": "https://marrakech7.com/002588-2/"
-    },
-    {
       "id": "auto-3dcc00eb2cc886ef",
       "title": "الأولويات الوطنية وآليات المواكبة وتمويل مشاريع الذكاء الاصطناعي في صلب نقاشات مؤتمر “AI:Casablanca” - مراكش الان",
       "summary": "National priorities, support mechanisms, and AI project financing were discussed at the AI:Casablanca conference.",
@@ -1289,121 +1432,17 @@
       "url": "https://iqraa24.com/114284/ارتفاع-الحرارة-10-درجات-عن-أمس-في-القنيط/"
     },
     {
-      "id": "auto-dbfd49d443056a07",
-      "title": "أخبار المغرب العاجلة",
-      "summary": "The municipality of Beni Mellal is moving toward closing an industrial establishment due to environmental and legal violations.",
-      "category": "Economy",
-      "city": "Beni Mellal",
-      "lat": 32.5448888,
-      "lng": -6.374423,
+      "id": "auto-89577326bd152ad7",
+      "title": "Collision entre un Boeing de RAM et un avion qatari à Errachidia: dégâts limités, le BEA enquête - Le360",
+      "summary": "Un incident de collision entre un avion de RAM et un appareil qatari s'est produit à Errachidia avec des dégâts limités et une enquête du BEA ouverte.",
+      "category": "Society",
+      "city": "Errachidia",
+      "lat": 31.9472332,
+      "lng": -4.4012841,
       "date": "2026-12-17",
-      "published_at": "2026-12-17T04:56:57Z",
-      "source_name": "inews.ma",
-      "url": "https://inews.ma/article/8713523-%D8%AC%D9%85%D8%A7%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D9%85%D9%84%D8%A7%D9%84%20%D8%AA%D8%AA%D8%AC%D9%87%20%D8%A5%D9%84%D9%89%20%D8%A5%D8%BA%D9%84%D8%A7%D9%82%20%D9%85%D8%AD%D9%84%20%D8%B5%D9%86%D8%A7%D8%B9%D9%8A%20%D8%A8%D8%B3%D8%A8%D8%A8%20%D9%85%D8%AE%D8%A7%D9%84%D9%81%D8%A7%D8%AA%20%D8%A8%D9%8A%D8%A6%D9%8A%D8%A9%20%D9%88%D9%82%D8%A7%D9%86%D9%88%D9%86%D9%8A%D8%A9-%D8%A3%D8%B7%D9%84%D8%B3%20%D8%B3%D9%83%D9%88%D8%A8"
-    },
-    {
-      "id": "auto-d770f32fa130504f",
-      "title": "MAROC (Meknès) : Reprise des courses au Maroc - ParisTurf",
-      "summary": "Horse racing resumed in Meknes, Morocco.",
-      "category": "Sports",
-      "city": "Meknes",
-      "lat": 33.8740049,
-      "lng": -5.5470567,
-      "date": "2026-12-17",
-      "published_at": "2026-12-17T02:47:27Z",
-      "source_name": "ParisTurf",
-      "url": "https://www.paris-turf.com/actualites/international/255582-maroc-meknes-reprise-des-courses-au-maroc"
-    },
-    {
-      "id": "auto-25f6f3f620290adf",
-      "title": "Lower House Speaker Holds Talks with Palestinian Ambassador to Morocco - | MapNews",
-      "summary": "The Speaker of the Lower House holds official talks with the Palestinian Ambassador to Morocco.",
-      "category": "Society",
-      "city": "مجلس النواب, الرباط",
-      "lat": 33.4998304,
-      "lng": -7.6853382,
-      "date": "2026-12-16",
-      "published_at": "2026-12-16T23:58:59Z",
-      "source_name": "| MapNews",
-      "url": "https://www.mapnews.ma/en/actualites/politics/lower-house-speaker-holds-talks-palestinian-ambassador-morocco"
-    },
-    {
-      "id": "auto-b3e7c798dd246cee",
-      "title": "انعقاد الدورة 2 من مؤتمر \"AI:CASABLANCA\" حول مستقبل العمل وتنافسية المقاولات في ظل الذكاء الاصطناعي - Medi1 News",
-      "summary": "The 2nd edition of the 'AI:CASABLANCA' conference on the future of work and artificial intelligence takes place in Casablanca.",
-      "category": "Society",
-      "city": "Casablanca",
-      "lat": 33.57311,
-      "lng": -7.58984,
-      "date": "2026-12-16",
-      "published_at": "2026-12-16T23:58:12Z",
-      "source_name": "Medi1 News",
-      "url": "https://www.medi1news.com/ar/article/419902.html"
-    },
-    {
-      "id": "auto-95a099e82724d1f4",
-      "title": "بعد انطلاقتها من مراكش.. «Bolt» تتوسع بالمغرب وسط صراع الطاكسيات وسيارات التطبيقات - المراكشية ..أول إخبارية في المغرب",
-      "summary": "Ridesharing platform Bolt officially expanded its services to Casablanca on December 16, 2026, amidst ongoing regulatory debates involving taxi drivers.",
-      "category": "Sports",
-      "city": "Casablanca",
-      "lat": 33.57311,
-      "lng": -7.58984,
-      "date": "2026-12-16",
-      "published_at": "2026-12-16T23:58:10Z",
-      "source_name": "المراكشية",
-      "url": "https://www.almarrakchia.net/bolt-marrakech-casablanca/"
-    },
-    {
-      "id": "auto-aac40386692c4154",
-      "title": "جرسيف/ تنمية بشرية.. تسليم حافلات للنقل المدرسي وسيارة إسعاف مجهزة بغلاف مالي يناهز 9,1 ملايين درهم | Page 4 | MAP - | MapNews",
-      "summary": "تم تسليم حافلات للنقل المدرسي وسيارة إسعاف مجهزة بغلاف مالي يناهز 9,1 ملايين درهم في إطار التنمية البشرية بجرسيف.",
-      "category": "Economy",
-      "city": "جرسيف",
-      "lat": 34.1379882,
-      "lng": -3.3035042,
-      "date": "2026-12-16",
-      "published_at": "2026-12-16T23:34:02Z",
-      "source_name": "| MapNews",
-      "url": "https://www.mapnews.ma/ar/actualites/%D8%AC%D9%87%D8%A7%D8%AA/%D8%AC%D8%B1%D8%B3%D9%8A%D9%81-%D8%AA%D9%86%D9%85%D9%8A%D8%A9-%D8%A8%D8%B4%D8%B1%D9%8A%D8%A9-%D8%AA%D8%B3%D9%84%D9%8A%D9%85-%D8%AD%D8%A7%D9%81%D9%84%D8%A7%D8%AA-%D9%84%D9%84%D9%86%D9%82%D9%84-%D8%A7%D9%84%D9%85%D8%AF%D8%B1%D8%B3%D9%8A-%D9%88%D8%B3%D9%8A%D8%A7%D8%B1%D8%A9-%D8%A5%D8%B3%D8%B9%D8%A7%D9%81-%D9%85%D8%AC%D9%87%D8%B2%D8%A9-%D8%A8%D8%BA%D9%84%D8%A7%D9%81-%D9%85%D8%A7%D9%84%D9%8A-%D9%8A%D9%86%D8%A7%D9%87%D8%B2-91?page=3"
-    },
-    {
-      "id": "auto-5ed23dd09e6a9d6e",
-      "title": "تطوان.. مبادرة مغربية إسبانية لتطوير الاقتصاد الدائري وتثمين الصناعة الجلدية وصون التراث الحرفي | Page 3 | MAP - | MapNews",
-      "summary": "إطلاق مبادرة مغربية إسبانية بتطوان لتطوير الاقتصاد الدائري وتثمين الصناعة الجلدية وصون التراث الحرفي.",
-      "category": "Economy",
-      "city": "تطوان",
-      "lat": 35.5697958,
-      "lng": -5.3746918,
-      "date": "2026-12-16",
-      "published_at": "2026-12-16T23:32:21Z",
-      "source_name": "| MapNews",
-      "url": "https://www.mapnews.ma/ar/actualites/%D8%A5%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%AA%D8%B7%D9%88%D8%A7%D9%86-%D9%85%D8%A8%D8%A7%D8%AF%D8%B1%D8%A9-%D9%85%D8%BA%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A5%D8%B3%D8%A8%D8%A7%D9%86%D9%8A%D8%A9-%D9%84%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D8%A7%D9%84%D8%AF%D8%A7%D8%A6%D8%B1%D9%8A-%D9%88%D8%AA%D8%AB%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D8%AC%D9%84%D8%AF%D9%8A%D8%A9-%D9%88%D8%B5%D9%88%D9%86?page=2"
-    },
-    {
-      "id": "auto-b6cecba02aa50e3f",
-      "title": "AI:Casablanca : les priorités nationales, les dispositifs d’accompagnement et le financement des projets d’IA au centre des débats - | MapNews",
-      "summary": "A debate took place in Casablanca focusing on national priorities, support mechanisms, and the financing of artificial intelligence projects.",
-      "category": "Society",
-      "city": "Casablanca",
-      "lat": 33.57311,
-      "lng": -7.58984,
-      "date": "2026-12-16",
-      "published_at": "2026-12-16T23:30:43Z",
-      "source_name": "| MapNews",
-      "url": "https://www.mapnews.ma/fr/actualites/economie/aicasablanca-les-priorit%C3%A9s-nationales-les-dispositifs-d%E2%80%99accompagnement-et-le"
-    },
-    {
-      "id": "auto-c25e99fb5d57e532",
-      "title": "Rabat: Tenue de la 21ème réunion de haut niveau sur la stabilité financière et les priorités en matière de réglementation et de supervision - | MapNews",
-      "summary": "The 21st high-level meeting on financial stability, regulation, and supervision was held in Rabat.",
-      "category": "Society",
-      "city": "Rabat",
-      "lat": 34.02088,
-      "lng": -6.84165,
-      "date": "2026-12-16",
-      "published_at": "2026-12-16T23:17:06Z",
-      "source_name": "| MapNews",
-      "url": "https://www.mapnews.ma/fr/actualites/economie/rabat-tenue-de-la-21%C3%A8me-r%C3%A9union-de-haut-niveau-sur-la-stabilit%C3%A9-financi%C3%A8re-et"
+      "published_at": "2026-12-17T06:09:00Z",
+      "source_name": "Le360",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQVl5cDJaeEhhWjV3RTdWMVo2N0RLM2ZHYUl0YW1lZGxMeVg1aUVKLUhoMkt5bWQ1RnRQTUxFYUlyWDg4c3NzUDZWeC03NEstY1oyR2NhdU1GZi10SXB1MTFpXzhMSVR5UVc3ODRjSFlSdzBuem1zdUUxM2pfa3RualZWWmttbzQwc3pNREVRVXhCRHBqR2FpLUhfQ1oxWkdfZV9MM2RZUVBLR215QkdZWmhDRnRUZGxSVEpkSDc4OElRdUE5NWhlcm8zQ24zNzFldjlndGs0aldwcHRDUTNNS1dRMEs?oc=5"
     }
   ]
 }

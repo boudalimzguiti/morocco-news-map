@@ -33571,20 +33571,20 @@
     }
   },
   "8de6904a0d0e1e61": {
-    "fingerprint": "54dbfcbdd9c72d7e322b25eeb42e527ab038fe03921ea3e595c99d6732916eeb",
+    "fingerprint": "65870093446da6940ea130eda372c2b72d850aa0eb22455be2bfcd362e3c2274",
     "result": {
       "candidate_id": "8de6904a0d0e1e61",
-      "triage": "promising",
+      "triage": "maybe",
       "event_type": "infrastructure",
-      "event_summary": "إنشاء مجمع مراكز بيانات خضراء بقدرة 500 ميغاواط في الداخلة.",
+      "event_summary": "A green data center complex with a capacity of 500 megawatts is planned or discussed for Dakhla.",
       "event_date": null,
       "locality": "الداخلة",
       "venue": null,
       "evidence_quote": "الداخلة: مجمع مراكز بيانات خضراء بقدرة 500 ميغاواط",
-      "reason": "Development project announcement for a green data center complex in Dakhla.",
-      "confidence": 0.9,
-      "needs_location_research": false,
-      "venue_search_query": null
+      "reason": "Mentions a specific local development project in Dakhla, but article body only contains generic site boilerplate due to extraction limits.",
+      "confidence": 0.7,
+      "needs_location_research": true,
+      "venue_search_query": "مجمع مراكز بيانات خضراء الداخلة"
     }
   },
   "3d2a5a21f10f210d": {
@@ -34438,20 +34438,20 @@
     }
   },
   "e5db2e09c36c610b": {
-    "fingerprint": "659c7fd33b9da3a95302abab1145e9f623fd211c0bf49d393672ba592de0724d",
+    "fingerprint": "9745113d76b3eee2336ff0eef1c1ba32565db48fd4e13a4fc62b59ede22c4bde",
     "result": {
       "candidate_id": "e5db2e09c36c610b",
       "triage": "not_relevant",
-      "event_type": "foreign affairs",
-      "event_summary": "غادر الملك محمد السادس المغرب متوجهاً في زيارة رسمية إلى كوريا الجنوبية بعد ترؤسه مجلساً وزارياً بالرباط.",
+      "event_type": "diplomatic visit",
+      "event_summary": "King Mohammed VI departed Morocco for an official visit to South Korea after presiding over a ministerial council in Rabat.",
       "event_date": "2026-12-15",
       "locality": "الرباط",
       "venue": "القصر الملكي بالرباط",
-      "evidence_quote": "غادر الملك محمد السادس، مساء أمس الثلاثاء 15 دجنبر 2026، أرض الوطن في اتجاه كوريا الجنوبية، بعد يوم واحد من ترؤسه مجلسا وزاريا بالقصر الملكي بالرباط",
-      "reason": "الخبر يتعرض لزيارة ملكية خارجية إلى كوريا الجنوبية ومقال تحليلي في السياسة الدولية، وهو خارج نطاق التغطية المحلية المباشرة لخريطة الأحداث الجهوية بالمغرب.",
-      "confidence": 0.95,
+      "evidence_quote": "ترؤسه مجلسا وزاريا بالقصر الملكي بالرباط",
+      "reason": "Focuses on foreign policy, international relations, and national-level state visits rather than localized municipal developments.",
+      "confidence": 0.9,
       "needs_location_research": false,
-      "venue_search_query": "القصر الملكي الرباط"
+      "venue_search_query": null
     }
   },
   "3843006cecd5446b": {
@@ -34897,18 +34897,18 @@
     }
   },
   "8a3a91e734fe148a": {
-    "fingerprint": "a9d0fe53671f25feb64556ffca12fdbc7d995cfae1f49dc29435c0b2fdc28073",
+    "fingerprint": "03e4d36a14aa1962333025e84e5c578717f9a7da23769b6b15e9af40214ea85d",
     "result": {
       "candidate_id": "8a3a91e734fe148a",
-      "triage": "maybe",
-      "event_type": "cultural event",
-      "event_summary": "An evening celebrating poetry and music was held as part of the Guercif Arab Forum for Poetry and Music.",
+      "triage": "promising",
+      "event_type": "culture",
+      "event_summary": "انعقاد ملتقى جرسيف العربي للشعر والموسيقى للاحتفاء بجمالية الكلمة وتنوع التجارب الإبداعية.",
       "event_date": null,
       "locality": "جرسيف",
       "venue": null,
       "evidence_quote": "ملتقى جرسيف العربي للشعر والموسيقى",
-      "reason": "The article text fetch failed with 403, but the title clearly indicates a local cultural event in Guercif.",
-      "confidence": 0.6,
+      "reason": "خبر يتعلق بفعالية ثقافية محلية في مدينة جرسيف رغم فشل جلب النص الكامل.",
+      "confidence": 0.85,
       "needs_location_research": true,
       "venue_search_query": "ملتقى جرسيف العربي للشعر والموسيقى جرسيف"
     }
@@ -37668,19 +37668,19 @@
     }
   },
   "32400bfe6c7371fd": {
-    "fingerprint": "dd457ea8d0297557251e91ff74ba39e1c48e51a2ef78728ff866f8da3fbbccfb",
+    "fingerprint": "b00180b35c1e9028d0830c03a4a0a8238ac502fe1003620d0bc39c6adc8e7728",
     "result": {
       "candidate_id": "32400bfe6c7371fd",
       "triage": "promising",
       "event_type": "sports",
-      "event_summary": "FUS Rabat plays against Difaâ El Jadida in a Botola Pro football match.",
-      "event_date": "2026-12-18",
+      "event_summary": "FUS Rabat played Difaâ El Jadida in a Botola Pro match resulting in a 2-0 score.",
+      "event_date": "2026-12-16",
       "locality": "Rabat",
       "venue": null,
       "evidence_quote": "FUS Rabat - Difaâ El Jadida",
-      "reason": "Concrete local sporting event in Morocco involving FUS Rabat and Difaâ El Jadida.",
+      "reason": "Concrete local sports event involving a Moroccan football team in Rabat.",
       "confidence": 0.9,
-      "needs_location_research": true,
+      "needs_location_research": false,
       "venue_search_query": null
     }
   },
@@ -38263,17 +38263,17 @@
     }
   },
   "f0942a53a04f8c2b": {
-    "fingerprint": "ddebf2d672e7510b8dfb538607844e0afcdd6ea235264fccbfca05d3432c370d",
+    "fingerprint": "96459bef4d5a5f15611e52a711fa5ee480aec3c7ce7ee95a163205320b1ad204",
     "result": {
       "candidate_id": "f0942a53a04f8c2b",
       "triage": "not_relevant",
-      "event_type": "diplomatic appointment",
-      "event_summary": "Former Israeli welfare minister Meir Cohen is considered among candidates to replace Israel's envoy to Morocco.",
+      "event_type": "diplomacy",
+      "event_summary": "A former Israeli minister of Moroccan origin is considered for an ambassador post in Rabat.",
       "event_date": null,
-      "locality": "الرباط",
+      "locality": "Rabat",
       "venue": null,
-      "evidence_quote": "Former Israeli welfare minister Meir Cohen is among the candidates being considered to replace Israel’s envoy to Morocco",
-      "reason": "International diplomatic news without specific local municipal or grassroots community impact in Morocco.",
+      "evidence_quote": "ambassador post in Rabat",
+      "reason": "Foreign policy and diplomatic appointments are excluded generic national developments.",
       "confidence": 0.9,
       "needs_location_research": false,
       "venue_search_query": null
@@ -39215,20 +39215,20 @@
     }
   },
   "d4f83e351590d633": {
-    "fingerprint": "93029cdcd4b480cdf8db85ae4d65306a673bf949c04c4506978602db1a39e81d",
+    "fingerprint": "b47a22dc3b8c08bc6c6227db21849ac12bf1d5e147a705ec90b431cd4c2febc7",
     "result": {
       "candidate_id": "d4f83e351590d633",
-      "triage": "maybe",
-      "event_type": "education",
-      "event_summary": "A high-tech training hub is reported to be taking shape in Morocco according to Eurasia Review.",
-      "event_date": null,
-      "locality": "Morocco",
-      "venue": null,
-      "evidence_quote": "High-Tech Training Hub Takes Shape In Morocco",
-      "reason": "Plausible local development regarding a high-tech training hub, but page fetch failed and exact locality within Morocco is missing.",
-      "confidence": 0.5,
-      "needs_location_research": true,
-      "venue_search_query": "High-Tech Training Hub Morocco"
+      "triage": "promising",
+      "event_type": "infrastructure",
+      "event_summary": "Morocco and the United States are developing the Africa Multi-Domain Training and Experimentation Center (AMTEC) in Tan-Tan, with infrastructure completion targeted for 2030 and ongoing operations.",
+      "event_date": "2026-12-17",
+      "locality": "Tan-Tan",
+      "venue": "Africa Multi-Domain Training and Experimentation Center (AMTEC)",
+      "evidence_quote": "Africa Multi-Domain Training and Experimentation Center (AMTEC) in Tan-Tan",
+      "reason": "Major bilateral defense infrastructure development and ongoing trials in Tan-Tan and Agadir.",
+      "confidence": 0.95,
+      "needs_location_research": false,
+      "venue_search_query": "Africa Multi-Domain Training and Experimentation Center Tan-Tan"
     }
   },
   "c60d367ca17870f3": {
@@ -40286,18 +40286,18 @@
     }
   },
   "b9982ff23443abda": {
-    "fingerprint": "3eb5822c1bcc59e9cf6225b29e5ad161d539b7377e883032a415813904f9514a",
+    "fingerprint": "a2d9112f971953bd8e7d5e2c16eab0ed58f3e4390c6cadec4daced4ac6863df8",
     "result": {
       "candidate_id": "b9982ff23443abda",
-      "triage": "promising",
+      "triage": "maybe",
       "event_type": "education",
-      "event_summary": "الرشيدية تعزز مؤسساتها التعليمية بتدشين مدرستين جديدتين.",
+      "event_summary": "عززت الرشيدية مؤسساتها التعليمية بتدشين مدرستين جديدتين.",
       "event_date": null,
       "locality": "الرشيدية",
       "venue": null,
       "evidence_quote": "الرشيدية تعزز مؤسساتها التعليمية بتدشين مدرستين جديدتين",
-      "reason": "concrete local educational development in Errachidia",
-      "confidence": 0.9,
+      "reason": "الخبر محلي ويتعلق بتدشين مدارس في الرشيدية، لكن تفاصيل النص المستخرج ناقصة وتقتصر على عنوان عام.",
+      "confidence": 0.6,
       "needs_location_research": true,
       "venue_search_query": "مدرستين جديدتين الرشيدية"
     }
@@ -41040,20 +41040,20 @@
     }
   },
   "791ae2a6a78f125f": {
-    "fingerprint": "5bfecdab20b2f796f1c87d08bb0b7344a00cdd20645ff9d1e78332f2de77c855",
+    "fingerprint": "02b0f4f4353d0c4dafe443292add6d45d36c3f36bcd1d693d529ada59941fb2f",
     "result": {
       "candidate_id": "791ae2a6a78f125f",
       "triage": "promising",
-      "event_type": "public_health",
-      "event_summary": "A member of parliament submitted a written question to the Minister of Health regarding overcrowding, staff shortages, and equipment deficits at the Regional Hospital of Beni Mellal.",
-      "event_date": "2026-12-16",
+      "event_type": "public_health_inquiry",
+      "event_summary": "وجّهت برلمانية سؤالا كتابيا إلى وزير الصحة حول وضعية الاكتظاظ والخصاص في الأطر والتجهيزات بالمستشفى الجهوي ببني ملال.",
+      "event_date": null,
       "locality": "بني ملال",
       "venue": "المستشفى الجهوي ببني ملال",
       "evidence_quote": "المستشفى الجهوي ببني ملال",
-      "reason": "Describes a specific public health sector issue involving a concrete regional hospital in Beni Mellal.",
+      "reason": "موضوع محلي يهم قطاع الصحة والبنية التحتية الاستشفائية بمدينة بني ملال، عبر سؤال كتابي برلماني.",
       "confidence": 0.95,
       "needs_location_research": false,
-      "venue_search_query": "المستشفى الجهوي ببني ملال"
+      "venue_search_query": "المستشفى الجهوي بني ملال"
     }
   },
   "47cc5720adc3334a": {
@@ -41669,20 +41669,20 @@
     }
   },
   "37f2dc32bf255a5b": {
-    "fingerprint": "44acc94f618bf598c16263f3bdec528c576cbf5789feca04e7071e11a6144279",
+    "fingerprint": "f4547303967a4db3399c3425b5f21cad3815729cdd15095e1c8ad638de6bc513",
     "result": {
       "candidate_id": "37f2dc32bf255a5b",
-      "triage": "not_relevant",
-      "event_type": "aggregation_page",
-      "event_summary": "The page is a general news aggregator containing multiple unrelated headlines and snippets.",
+      "triage": "promising",
+      "event_type": "public affairs",
+      "event_summary": "La ville de Rabat abrite la troisième édition du colloque des chefs d'état-major des armées de terre africaines.",
       "event_date": null,
-      "locality": null,
+      "locality": "Rabat",
       "venue": null,
-      "evidence_quote": null,
-      "reason": "This is an automated news aggregator index page with unrelated snippets, not a single coherent local event report.",
-      "confidence": 1.0,
-      "needs_location_research": false,
-      "venue_search_query": null
+      "evidence_quote": "الرباط تحتضن الدورة الثالثة لندوة رؤساء أركان القوات البرية الإفريقية",
+      "reason": "Événement officiel et institutionnel concret se déroulant à Rabat.",
+      "confidence": 0.9,
+      "needs_location_research": true,
+      "venue_search_query": "ندوة رؤساء أركان القوات البرية الإفريقية الرباط"
     }
   },
   "7800da5244fa7c9a": {
@@ -41720,20 +41720,20 @@
     }
   },
   "bb669fec4003bba3": {
-    "fingerprint": "7724fb0d239eddf53aa128e1fddff529b2bb4e4ebeb02856b9bc2cdf1449df3f",
+    "fingerprint": "55e9ce03d33e01e317c9d463ecbe06958c44c2b9d052eb7c2ab6d636457bde3a",
     "result": {
       "candidate_id": "bb669fec4003bba3",
-      "triage": "not_relevant",
-      "event_type": "aggregation_page",
-      "event_summary": "The page is a general news aggregator containing multiple unrelated headlines and snippets.",
+      "triage": "promising",
+      "event_type": "local economy",
+      "event_summary": "La chambre de l'artisanat de la région de Casablanca-Settat explore de nouveaux horizons de partenariat économique entre le Maroc et la Thaïlande.",
       "event_date": null,
-      "locality": null,
+      "locality": "Casablanca",
       "venue": null,
-      "evidence_quote": null,
-      "reason": "This is an automated news aggregator index page with unrelated snippets, not a single coherent local event report.",
-      "confidence": 1.0,
-      "needs_location_research": false,
-      "venue_search_query": null
+      "evidence_quote": "غرفة الصناعة التقليدية لجهة الدار البيضاء–سطات تستكشف آفاقا جديدة للشراكة الاقتصادية",
+      "reason": "Activité institutionnelle et économique régionale impliquant Casablanca.",
+      "confidence": 0.85,
+      "needs_location_research": true,
+      "venue_search_query": "غرفة الصناعة التقليدية لجهة الدار البيضاء سطات"
     }
   },
   "f360489b3a4327b8": {
@@ -41873,19 +41873,19 @@
     }
   },
   "5865e2660a8159fb": {
-    "fingerprint": "21f57d069b5e146d3f36b8783b7ff34c0719e128094c49f29a5a99513993dfbb",
+    "fingerprint": "5e6af8ec6bd1a74ff9824b4e569165a4b1f6202818da3deaca2cb1f3fc9cb20a",
     "result": {
       "candidate_id": "5865e2660a8159fb",
-      "triage": "not_relevant",
-      "event_type": "aggregation_page",
-      "event_summary": "The page is a general news aggregator containing multiple unrelated headlines and snippets.",
+      "triage": "promising",
+      "event_type": "public safety",
+      "event_summary": "La découverte d'un crâne humain dans la périphérie d'Al Hoceima a mobilisé les autorités locales.",
       "event_date": null,
-      "locality": null,
+      "locality": "Al Hoceima",
       "venue": null,
-      "evidence_quote": null,
-      "reason": "This is an automated news aggregator index page with unrelated snippets, not a single coherent local event report.",
-      "confidence": 1.0,
-      "needs_location_research": false,
+      "evidence_quote": "العثور على جمجمة بشرية بضواحي الحسيمة يستنفر السلطات",
+      "reason": "Incident sécuritaire concret dans la région d'Al Hoceima.",
+      "confidence": 0.9,
+      "needs_location_research": true,
       "venue_search_query": null
     }
   },
@@ -41941,18 +41941,18 @@
     }
   },
   "9d93f94d03224ff1": {
-    "fingerprint": "53ce5edc0f44456778b8f659a0556d74f8e54fb256ee5c90c2e8ebb96b676ecc",
+    "fingerprint": "57979e911cd4e3b11b2cd2d28946ef2eedd7b88f905272ca835e9638df7db21f",
     "result": {
       "candidate_id": "9d93f94d03224ff1",
-      "triage": "not_relevant",
-      "event_type": "municipal_affairs",
-      "event_summary": "جماعة طنجة تبحث اختلالات التدبير المحلي ونقص الموارد البشرية وتحسين الخدمات بالأحياء",
+      "triage": "promising",
+      "event_type": "municipal affairs",
+      "event_summary": "جماعة طنجة تبحث اختلالات التدبير المحلي ونقص الموارد البشرية وتحسين الخدمات بالأحياء.",
       "event_date": null,
       "locality": "طنجة",
       "venue": null,
-      "evidence_quote": "جماعة طنجة تبحث اختلالات التدبير المحلي",
-      "reason": "The crawled page text only contains generic site sidebars and aggregated headlines without the actual article content.",
-      "confidence": 0.4,
+      "evidence_quote": "جماعة طنجة",
+      "reason": "Describes a local council meeting addressing municipal management and public services in Tangier.",
+      "confidence": 0.9,
       "needs_location_research": false,
       "venue_search_query": null
     }
@@ -42074,35 +42074,35 @@
     }
   },
   "cd0ef7a22d36c7b9": {
-    "fingerprint": "dab9bba92149ef59a6734c24966c16d89f1309167c14b08c234975ddd88de25a",
+    "fingerprint": "c2ac212a647d888219b7e016654a694c17665f26a317a417b38510dbdc1c166a",
     "result": {
       "candidate_id": "cd0ef7a22d36c7b9",
-      "triage": "maybe",
-      "event_type": "municipal infrastructure",
-      "event_summary": "Construction waste piles obstruct the road near Al Hana - Al Hana residence in Taza, posing nighttime risks.",
+      "triage": "promising",
+      "event_type": "environment",
+      "event_summary": "Des amas de déchets de construction envahissent la route de la résidence Al Hana à Taza, posant des risques nocturnes.",
       "event_date": null,
       "locality": "Taza",
       "venue": "résidence Al Hana",
       "evidence_quote": "Taza : Des amas de déchets de construction envahissent la route de la résidence Al Hana",
-      "reason": "The page description mentions construction waste on a specific road in Taza, but the main text is an aggregator template listing other headlines.",
-      "confidence": 0.6,
+      "reason": "Reports on construction waste obstructing a road near a specific residence in Taza with associated public safety concerns.",
+      "confidence": 0.9,
       "needs_location_research": true,
       "venue_search_query": "résidence Al Hana Taza"
     }
   },
   "b43a2432be88e778": {
-    "fingerprint": "31b555c0bebc784bb637118870cf47a655495628a2e13a6759685408b783a1e0",
+    "fingerprint": "69c43024aae21fcb586edd7b2671399632f1696fd072242e4b6fc3c83fffa9da",
     "result": {
       "candidate_id": "b43a2432be88e778",
-      "triage": "maybe",
-      "event_type": "community event",
-      "event_summary": "Beit Al Sahafa participated in the inauguration of the 'Athir Al Muhamah' studio at the Tangier Bar Association.",
+      "triage": "promising",
+      "event_type": "culture",
+      "event_summary": "بيت الصحافة يشارك في افتتاح استوديو أثير المحاماة بهيئة المحامين بطنجة",
       "event_date": null,
       "locality": "طنجة",
       "venue": "هيئة المحامين بطنجة",
-      "evidence_quote": null,
-      "reason": "The RSS title mentions the inauguration of a studio at the Tangier Bar Association, but the article text is an aggregator template.",
-      "confidence": 0.5,
+      "evidence_quote": "بيت الصحافة يشارك في افتتاح استوديو «أثير المحاماة» بهيئة المحامين بطنجة",
+      "reason": "Describes a local cultural/institutional event in Tangier involving specific organizations.",
+      "confidence": 0.9,
       "needs_location_research": true,
       "venue_search_query": "هيئة المحامين بطنجة"
     }
@@ -42141,19 +42141,19 @@
     }
   },
   "1a67e5a36e9e4f94": {
-    "fingerprint": "fcd2a300107b49107b07eea66e5efdef15fb69688fac8d01e3cca50a09aa0cc8",
+    "fingerprint": "2a8b521da5046464dcbe395585607e01789d36c92a68941501835c8181242122",
     "result": {
       "candidate_id": "1a67e5a36e9e4f94",
       "triage": "promising",
-      "event_type": "municipal controversy",
-      "event_summary": "La commune d'Aïn Tameknaï à Sefrou a publié des chiffres et des documents concernant la controverse autour de la station d'épuration des eaux usées.",
-      "event_date": "2026-12-17",
+      "event_type": "municipal_services",
+      "event_summary": "La commune d’Aïn Tameknaï à Sefrou publie des chiffres et des documents concernant la controverse sur la station d’épuration des eaux usées",
+      "event_date": null,
       "locality": "Sefrou",
-      "venue": "Commune d'Aïn Tameknaï",
-      "evidence_quote": "Sefrou : La commune d’Aïn Tameknaï sort de son silence et dévoile les chiffres et les documents",
-      "reason": "Describes a local municipal announcement and controversy regarding wastewater treatment in Sefrou.",
-      "confidence": 0.85,
-      "needs_location_research": false,
+      "venue": "Aïn Tameknaï",
+      "evidence_quote": "Sefrou : La commune d’Aïn Tameknaï sort de son silence et dévoile les chiffres et les documents relatifs à la controverse autour de la station d’épuration des eaux usées",
+      "reason": "Local municipal development regarding water treatment and public disclosure in Sefrou.",
+      "confidence": 0.9,
+      "needs_location_research": true,
       "venue_search_query": "Commune d'Aïn Tameknaï Sefrou"
     }
   },
@@ -42260,20 +42260,20 @@
     }
   },
   "007a680c9d14c04a": {
-    "fingerprint": "e012699b8f85b7ad9995825dfe3be7dba4460465453c5dcc4149c7704f02fc36",
+    "fingerprint": "d76d7c09e4046550807f71d89008e2bde077e03ce7290b432760f403b6bc6401",
     "result": {
       "candidate_id": "007a680c9d14c04a",
-      "triage": "promising",
-      "event_type": "security_military",
-      "event_summary": "الرباط تحتضن منتدى «المحارب الصامت 2026» لتعزيز التنسيق العسكري والأمني بين المغرب والولايات المتحدة والقوات الخاصة الإفريقية.",
-      "event_date": "2026-12-17",
+      "triage": "not_relevant",
+      "event_type": "diplomacy",
+      "event_summary": "بوريطة يجدد من الرباط موقف المغرب الثابت من القضية الفلسطينية",
+      "event_date": null,
       "locality": "الرباط",
       "venue": null,
-      "evidence_quote": "الرباط تحتضن منتدى «المحارب الصامت 2026».. المغرب والولايات المتحدة يعززان التنسيق العسكري والأمني مع القوات الخاصة الإفريقية",
-      "reason": "حدث عسكري وأمني دولي يقام في الرباط لتعزيز التعاون العسكري.",
-      "confidence": 0.9,
-      "needs_location_research": true,
-      "venue_search_query": "منتدى المحارب الصامت الرباط"
+      "evidence_quote": "بوريطة يجدد من الرباط موقف المغرب الثابت من القضية الفلسطينية",
+      "reason": "National and international foreign policy statement rather than concrete local municipal news.",
+      "confidence": 0.8,
+      "needs_location_research": false,
+      "venue_search_query": null
     }
   },
   "43d2ecdf121a47a3": {
@@ -42294,20 +42294,20 @@
     }
   },
   "3734483a3b4f8e16": {
-    "fingerprint": "69a31d4553b7b118aa0acf1f4e0e90b312ff2c3a57788b62b3cbb518522a5555",
+    "fingerprint": "e07cac154313003e8a20b0541282766d38b325099b9ce7c49bfe0e6859ea2114",
     "result": {
       "candidate_id": "3734483a3b4f8e16",
       "triage": "promising",
-      "event_type": "accident",
-      "event_summary": "وقع اصطدام عنيف بين سيارتين أدى إلى انقلابهما بطريق المجاهدين بطنجة.",
-      "event_date": "2026-12-17",
+      "event_type": "security operation",
+      "event_summary": "A security raid on an abandoned building in the Ali Bey neighborhood of Tangier resulted in the arrest of three individuals.",
+      "event_date": null,
       "locality": "طنجة",
-      "venue": "طريق المجاهدين",
-      "evidence_quote": "اصطدام عنيف بين سيارتين يؤدي إلى انقلابهما بطريق المجاهدين بطنجة",
-      "reason": "حادث مرور محلي تضمن اصطدام سيارتين وانقلابهما في شارع معروف بمدينة طنجة.",
-      "confidence": 0.95,
-      "needs_location_research": false,
-      "venue_search_query": "طريق المجاهدين طنجة"
+      "venue": "حي علي باي",
+      "evidence_quote": "طنجة.. مداهمة أمنية لعمارة مهجورة بحي علي باي تسفر عن توقيف ثلاثة أشخاص",
+      "reason": "Describes a specific local police intervention in Tangier with concrete details.",
+      "confidence": 0.85,
+      "needs_location_research": true,
+      "venue_search_query": "حي علي باي طنجة"
     }
   },
   "ac2e7d34f5d56e24": {
@@ -42379,19 +42379,19 @@
     }
   },
   "d0b3341566209ca9": {
-    "fingerprint": "281d39fa3a5d9feb60403e86aea6d2aa86a4dde4dd417a79e9ffead9de693f1a",
+    "fingerprint": "539bf64a37509567e5a9bb2d912939d811cbdcdfa15bf6beb1208bb94652c642",
     "result": {
       "candidate_id": "d0b3341566209ca9",
-      "triage": "maybe",
-      "event_type": "sports",
-      "event_summary": "Fez Fatal Tigers supporters group confirmed train travel plans to Meknes for MAS supporters.",
-      "event_date": "2026-12-17",
-      "locality": "Fez",
+      "triage": "promising",
+      "event_type": "sports supporters travel",
+      "event_summary": "MAS supporters in Fez confirmed their travel to Meknes by train while warning against travel restrictions.",
+      "event_date": null,
+      "locality": "فاس",
       "venue": null,
       "evidence_quote": "Fez: Fatal Tigers Confirm MAS Supporters’ Travel to Meknes by Train",
-      "reason": "Mentions fan travel arrangements between Fez and Meknes, though article body contains sidebar links.",
-      "confidence": 0.6,
-      "needs_location_research": true,
+      "reason": "Involves local sports fan club actions and travel between Fez and Meknes.",
+      "confidence": 0.8,
+      "needs_location_research": false,
       "venue_search_query": null
     }
   },
@@ -42447,18 +42447,18 @@
     }
   },
   "3ccc35f01fe1218b": {
-    "fingerprint": "7a7965c6ec46a5af105ad1cab3b58698d91c0d1641a5dc76b8bbaec932e0ec6d",
+    "fingerprint": "3cbb30b3cae87e6bb6128d46346778fbf0db5bfde913069f6caf8631b7d441a5",
     "result": {
       "candidate_id": "3ccc35f01fe1218b",
-      "triage": "not_relevant",
-      "event_type": "aggregation",
-      "event_summary": "This is an automated aggregator page containing generic headline links rather than the specific text of the referenced carob project article.",
+      "triage": "promising",
+      "event_type": "public project stagnation",
+      "event_summary": "A parliamentary question addressed to the Minister of Agriculture demands answers regarding the stalled carob project in Beni Mellal.",
       "event_date": null,
-      "locality": null,
+      "locality": "بني ملال",
       "venue": null,
-      "evidence_quote": null,
-      "reason": "The page content consists entirely of unrelated headlines and does not contain the article body or details about the mentioned project in Beni Mellal.",
-      "confidence": 1.0,
+      "evidence_quote": "مشروع الخروب ببني ملال خارج الخدمة.. سؤال برلماني يطالب وزير الفلاحة بكشف أسباب التعثر",
+      "reason": "Refers to a specific local economic/agricultural infrastructure project in Beni Mellal.",
+      "confidence": 0.85,
       "needs_location_research": false,
       "venue_search_query": null
     }
@@ -42497,18 +42497,18 @@
     }
   },
   "f2628c5803d58f29": {
-    "fingerprint": "bab7f76adb119f470d42237f41d2e35767b6e0754cc8a727885a28e103849de0",
+    "fingerprint": "f4127e764e046c40d98341dcfd91ca2384d020285ac7e4eb5b52735916e6c186",
     "result": {
       "candidate_id": "f2628c5803d58f29",
-      "triage": "not_relevant",
-      "event_type": "aggregation",
-      "event_summary": "This is an automated aggregator page displaying unrelated news snippets and headlines rather than the referenced military forum event.",
+      "triage": "promising",
+      "event_type": "defense",
+      "event_summary": "الرباط تحتضن منتدى «المحارب الصامت 2026» لتعزيز التنسيق العسكري والأمني بين المغرب والولايات المتحدة والقوات الخاصة الإفريقية.",
       "event_date": null,
-      "locality": null,
+      "locality": "الرباط",
       "venue": null,
-      "evidence_quote": null,
-      "reason": "The page content does not contain the text for the Rabat forum article, only unrelated headline scraps.",
-      "confidence": 1.0,
+      "evidence_quote": "الرباط تحتضن منتدى «المحارب الصامت 2026»",
+      "reason": "The text describes a concrete defense and security event hosted in Rabat.",
+      "confidence": 0.9,
       "needs_location_research": false,
       "venue_search_query": null
     }
@@ -42663,18 +42663,18 @@
     }
   },
   "8f0a126af23fce23": {
-    "fingerprint": "888c939c3166b3c2cfe2c55209459015c6621e1401a44e6baec89681f0776825",
+    "fingerprint": "b692e4de5d5cb2ae8bf8ac282a8445367098cfda42f8c9cab067b72e2d8a85dd",
     "result": {
       "candidate_id": "8f0a126af23fce23",
-      "triage": "not_relevant",
-      "event_type": "aggregated_news",
-      "event_summary": "The page contains an aggregation of various national and international news headlines and general site boilerplate without the article text for the sanitation workers' protest in Tetouan.",
+      "triage": "promising",
+      "event_type": "protest",
+      "event_summary": "عمال النظافة بتطوان يحتجون للمطالبة بتحسين ظروف عملهم.",
       "event_date": null,
-      "locality": null,
+      "locality": "تطوان",
       "venue": null,
-      "evidence_quote": null,
-      "reason": "The actual article text about the Tetouan protest is missing from the scraped page content, which only shows an aggregated list of unrelated headlines and site descriptions.",
-      "confidence": 1,
+      "evidence_quote": "عمال النظافة بتطوان يحتجون",
+      "reason": "The text describes a concrete labor protest in Tetouan.",
+      "confidence": 0.9,
       "needs_location_research": false,
       "venue_search_query": null
     }
@@ -42918,18 +42918,18 @@
     }
   },
   "1051cfa9d7b2a436": {
-    "fingerprint": "20b2167d80dae62eb0e1511b6ebe312901b419e62486047e65816c517a3a03cc",
+    "fingerprint": "fac841742c689e8e1b5431fde034fbf225c739a108db5c454da7bcc0a168efcb",
     "result": {
       "candidate_id": "1051cfa9d7b2a436",
-      "triage": "not_relevant",
-      "event_type": "aggregation_page",
-      "event_summary": "This page is an automated news aggregator containing only headlines and snippets without full article content for specific local events.",
+      "triage": "promising",
+      "event_type": "election",
+      "event_summary": "محامو الدار البيضاء ينتجون نقيبهم الجديد بمشاركة 11 مترشحا في سباق تحكمه شروط جديدة.",
       "event_date": null,
-      "locality": null,
+      "locality": "الدار البيضاء",
       "venue": null,
-      "evidence_quote": null,
-      "reason": "The page text contains only a list of unrelated headlines and site boilerplate from an aggregator website, lacking a primary news story.",
-      "confidence": 1.0,
+      "evidence_quote": "محامو الدار البيضاء ينتخبون نقيبهم الجديد",
+      "reason": "خبر محلّي بارز يتعلق بانتخاب نقيب المحامين بالدار البيضاء.",
+      "confidence": 0.9,
       "needs_location_research": false,
       "venue_search_query": null
     }
@@ -44431,17 +44431,17 @@
     }
   },
   "834e03161e64ff8c": {
-    "fingerprint": "75290fe6ba3b774ed4558a4a4fed3061b2bf2bc4024c9864aaf19718301ce166",
+    "fingerprint": "c89f30c943a59103f3c15b888de40558bd2f838c30faa83902bd150a52bb967d",
     "result": {
       "candidate_id": "834e03161e64ff8c",
       "triage": "not_relevant",
-      "event_type": "aggregated news feed",
-      "event_summary": "La página contiene múltiples titulares y resúmenes de noticias breves y dispersas sobre varias localidades de Marruecos sin un enfoque único.",
+      "event_type": "general",
+      "event_summary": null,
       "event_date": null,
       "locality": null,
       "venue": null,
       "evidence_quote": null,
-      "reason": "Se trata de una página agregadora o portada de noticias que agrupa múltiples titulares heterogéneos sin constituir una única noticia desarrollada.",
+      "reason": "مقال عام وخاص بواجهة موقع إخباري دون تفاصيل لحدث محلي محدد.",
       "confidence": 0.9,
       "needs_location_research": false,
       "venue_search_query": null
@@ -44737,18 +44737,18 @@
     }
   },
   "098b4e487b64e4db": {
-    "fingerprint": "a5c1e258277d3e405644f59c5f0c8a5c485a4f7b098e09db5f9ff1c0b336fca4",
+    "fingerprint": "6dbe5c14748dc7b0e91e46a52b3256c3fe914287829a6e92625ee0fa5d7fc8d4",
     "result": {
       "candidate_id": "098b4e487b64e4db",
-      "triage": "not_relevant",
-      "event_type": "generic_news",
-      "event_summary": "The article is a news aggregator page containing unrelated national headlines and app download prompts without concrete local event details for Temara.",
+      "triage": "maybe",
+      "event_type": "local economy",
+      "event_summary": "An article discusses the supply chains and lack of customs control in local markets in Temara.",
       "event_date": null,
-      "locality": null,
+      "locality": "تمارة",
       "venue": null,
-      "evidence_quote": null,
-      "reason": "Aggregator page without article content or specific local event details.",
-      "confidence": 1.0,
+      "evidence_quote": "تمارة.. من يُغذّي سوق «الكوبي» و«البال»؟",
+      "reason": "Local economic commentary about Temara, but the page content is generic boilerplate.",
+      "confidence": 0.5,
       "needs_location_research": false,
       "venue_search_query": null
     }
@@ -44805,20 +44805,20 @@
     }
   },
   "8e57f210201575af": {
-    "fingerprint": "d2e893ef9ca720a6135ff44b64c823ba655443c07783311c76a39cc63cd063cc",
+    "fingerprint": "a6af39731d8fd4021f7c80d3d8ed7180fe0cac8ec8d605043b6677333b131e79",
     "result": {
       "candidate_id": "8e57f210201575af",
       "triage": "maybe",
-      "event_type": "official_event",
-      "event_summary": "The jury for the Civil Society Prize for the year 2026 was officially installed in Rabat.",
-      "event_date": "2026-12-17",
+      "event_type": "public affairs",
+      "event_summary": "The jury for the Civil Society Award for 2026 was officially installed in Rabat.",
+      "event_date": null,
       "locality": "الرباط",
       "venue": null,
       "evidence_quote": "الرباط.. تنصيب لجنة تحكيم جائزة المجتمع المدني برسم سنة 2026",
-      "reason": "The page text contains unrelated headlines due to news aggregator boilerplate, though the headline provides a specific institutional event in Rabat.",
-      "confidence": 0.5,
+      "reason": "Official public event in Rabat, but the article text body is placeholder text.",
+      "confidence": 0.6,
       "needs_location_research": true,
-      "venue_search_query": "وزارة المجتمع المدني الرباط"
+      "venue_search_query": null
     }
   },
   "5e6c6f9f9c9575e3": {
@@ -45264,20 +45264,20 @@
     }
   },
   "0f83f7eac0821827": {
-    "fingerprint": "2f7a91ca5ffb5928cfb457aadc0c923b268179c399bdd9caf136c0c198530519",
+    "fingerprint": "a54766098c32e72f0a1d9569bfc0a47713a723ca46fba23d1551fdd7f0908d47",
     "result": {
       "candidate_id": "0f83f7eac0821827",
-      "triage": "promising",
-      "event_type": "accident",
-      "event_summary": "اصطدام عنيف بين سيارتين يؤدي إلى انقلابهما بطريق المجاهدين بطنجة.",
+      "triage": "not_relevant",
+      "event_type": "international_news",
+      "event_summary": "رئيسة وزراء إيطاليا تدعو إلى وضع قيود على الذكاء الاصطناعي لحماية الإنسان.",
       "event_date": null,
-      "locality": "طنجة",
-      "venue": "طريق المجاهدين",
-      "evidence_quote": "اصطدام عنيف بين سيارتين يؤدي إلى انقلابهما بطريق المجاهدين بطنجة",
-      "reason": "concrete traffic accident in Tangier with specific road name",
-      "confidence": 0.95,
+      "locality": null,
+      "venue": null,
+      "evidence_quote": null,
+      "reason": "خبر دولي عام لا يتضمن أي حدث محلي مغربي.",
+      "confidence": 1.0,
       "needs_location_research": false,
-      "venue_search_query": "طريق المجاهدين طنجة"
+      "venue_search_query": null
     }
   },
   "a7a51a9f9a62658e": {
@@ -45502,17 +45502,17 @@
     }
   },
   "9d476ecf724c65b3": {
-    "fingerprint": "605602aa449943391615ab8216c7457a635456dd20bf932e5db4d4a0f679021a",
+    "fingerprint": "ac74f99bfcdff4edd359ca8eede90a09ee64ff2aac8ff874c85b0ae77397441c",
     "result": {
       "candidate_id": "9d476ecf724c65b3",
-      "triage": "not_relevant",
-      "event_type": "aggregation",
-      "event_summary": "مجموعة من الأخبار المتفرقة والعناوين المختلفة في منصة إخبارية.",
+      "triage": "promising",
+      "event_type": "مراقبة صحية",
+      "event_summary": "تستعد السلطات لتنظيم زيارات مفاجئة لمستشفيات ومصحات طنجة في إطار تحركات لتقييم الخدمات الصحية.",
       "event_date": null,
-      "locality": null,
+      "locality": "طنجة",
       "venue": null,
-      "evidence_quote": null,
-      "reason": "محتوى صفحة تجميعية لعدة أخبار غير مترابطة.",
+      "evidence_quote": "زيارات مفاجئة مرتقبة لمستشفيات ومصحات طنجة وسط تحركات رقابية لتقييم الخدمات الصحية",
+      "reason": "خبر محلي يتعلق بتحركات رقابية وتقييم الخدمات الصحية بمستشفيات طنجة.",
       "confidence": 0.9,
       "needs_location_research": false,
       "venue_search_query": null
@@ -45536,52 +45536,52 @@
     }
   },
   "950bd616f859978f": {
-    "fingerprint": "be588f7ef5bb1db0bc32cb09d3488b54771ce62a8c98f4425fb242f6bd021461",
+    "fingerprint": "ea4f8e882580d8c2633693d93d2c99f3fca2584009a23f4b350452d2ec152163",
     "result": {
       "candidate_id": "950bd616f859978f",
-      "triage": "not_relevant",
-      "event_type": "aggregation",
-      "event_summary": "صفحة إخبارية عامة تحتوي على عناوين متعددة ومتفرقة.",
+      "triage": "promising",
+      "event_type": "توقيف أمني",
+      "event_summary": "تم توقيف أستاذ بآسفي على خلفية شبهة تورطه في اعتداء على تلميذ.",
       "event_date": null,
-      "locality": null,
+      "locality": "آسفي",
       "venue": null,
-      "evidence_quote": null,
-      "reason": "محتوى مجمع يفتقر لحدث مفرد رئيسي.",
+      "evidence_quote": "شبهة اعتداء على تلميذ تقود إلى توقيف أستاذ بآسفي",
+      "reason": "توقيف أستاذ بمدينة آسفي بسبب شبهة اعتداء على تلميذ.",
       "confidence": 0.9,
       "needs_location_research": false,
       "venue_search_query": null
     }
   },
   "b978d398d5b4b5d5": {
-    "fingerprint": "2d276c52d483d96f67cfa4523bc476f3f38e4480d095b5a5236b75e8ca77a6ae",
+    "fingerprint": "536d68c82c9c9abb1d9c62a13b91d5312baf42f9b50a9f7219906dca073eed60",
     "result": {
       "candidate_id": "b978d398d5b4b5d5",
       "triage": "not_relevant",
-      "event_type": "news_compilation",
-      "event_summary": "A news aggregator page listing various headlines from across Morocco.",
+      "event_type": "مقال رأي وتحليل",
+      "event_summary": "مقال يطرح تساؤلات حول جغرافية الرأسمال البشري والتنمية بين أكدال الرياض بالرباط وبوشاون بإقليم فجيج.",
       "event_date": null,
-      "locality": null,
+      "locality": "الرباط",
       "venue": null,
-      "evidence_quote": null,
-      "reason": "This is a news aggregator hub page rather than a single concrete local news report.",
-      "confidence": 0.95,
+      "evidence_quote": "من أكدال الرياض بالرباط إلى بوشاون بإقليم فجيج.. هل ما زالت جغرافية الرأسمال البشري تعكس جغرافية التنمية بالمغرب؟",
+      "reason": "مقالات تحليلية عامة حول التنمية وليست خبراً عن حدث محلي مباشر.",
+      "confidence": 0.8,
       "needs_location_research": false,
       "venue_search_query": null
     }
   },
   "d6b53c690bcad31e": {
-    "fingerprint": "7bf289af34ebad96dc4e6b56d8317f920ada79c140afa807cef9c6e5977ad72b",
+    "fingerprint": "869ad3fc8236592f321af557aac37c5ee060d38507120013dc8b2040af3dc527",
     "result": {
       "candidate_id": "d6b53c690bcad31e",
-      "triage": "not_relevant",
-      "event_type": "news_compilation",
-      "event_summary": "A general news aggregator page containing multiple unrelated national headlines.",
+      "triage": "promising",
+      "event_type": "شؤون تعليمية وبرلمانية",
+      "event_summary": "وصلت معاناة طلبة الخميسات بسبب غياب مؤسسة جامعية إلى قبة البرلمان.",
       "event_date": null,
-      "locality": null,
-      "venue": null,
-      "evidence_quote": null,
-      "reason": "News aggregator index page without a single primary local event focus.",
-      "confidence": 0.95,
+      "locality": "الخميسات",
+      "venue": "البرلمان",
+      "evidence_quote": "معاناة طلبة الخميسات بسبب غياب مؤسسة جامعية تصل إلى البرلمان",
+      "reason": "موضوع محلي يخص مدينة الخميسات وعرض في البرلمان.",
+      "confidence": 0.9,
       "needs_location_research": false,
       "venue_search_query": null
     }
@@ -45638,20 +45638,20 @@
     }
   },
   "d5a805ebc5335713": {
-    "fingerprint": "cf94059ea3f3e43224f7716613952f15988a83e7da9a6debbaa4246ef7dce352",
+    "fingerprint": "a8d849eb66f3fcffeeefd4680ca82fe1404bd8ecce8afff76b906e479dc5c945",
     "result": {
       "candidate_id": "d5a805ebc5335713",
       "triage": "promising",
-      "event_type": "court case / public safety",
-      "event_string": "القضاء يصدر أحكامه في قضية الاعتداء على سائق تطبيق «Toogo» بالدار البيضاء",
-      "event_date": "2026-12-18",
-      "locality": "الدار البيضاء",
+      "event_type": "courts/public safety",
+      "event_summary": "Casablanca court issues verdicts in the assault case involving a Toogo app driver.",
+      "event_date": null,
+      "locality": "Casablanca",
       "venue": null,
       "evidence_quote": "القضاء يصدر أحكامه في قضية الاعتداء على سائق تطبيق «Toogo» بالدار البيضاء",
-      "reason": "A court in Casablanca has issued rulings regarding the assault on a Toogo app driver.",
-      "confidence": 0.95,
-      "needs_location_research": true,
-      "venue_search_query": "محكمة الاستئناف بالدار البيضاء"
+      "reason": "Covers the same court ruling regarding the Toogo assault in Casablanca.",
+      "confidence": 0.9,
+      "needs_location_research": false,
+      "venue_search_query": null
     }
   },
   "8afa42d525a1be80": {
@@ -45808,37 +45808,37 @@
     }
   },
   "a6c4b0d007d46911": {
-    "fingerprint": "6b8d98a09caa91b248075a67d5df1f51f115c64b3f34161ef72cecd6be592137",
+    "fingerprint": "ebf6fd8fb2a4a07c0a73886ca39f009eb3ed6a8d660ed9c22c1c095df4ef5d92",
     "result": {
       "candidate_id": "a6c4b0d007d46911",
       "triage": "promising",
-      "event_type": "crime / security",
-      "event_string": "أمن الرحمة بالدار البيضاء يوقف مروج مخدرات بحوزته 1570 قرصا مهلوسا",
-      "event_date": null,
+      "event_type": "security",
+      "event_summary": "أمن الرحمة بالدار البيضاء يوقف مروج مخدرات بحوزته 1570 قرصا مهلوسا.",
+      "event_date": "2026-12-18",
       "locality": "الدار البيضاء",
       "venue": "الرحمة",
-      "evidence_quote": "أمن الرحمة بالدار البيضاء يوقف مروج مخدرات بحوزته 1570 قرصا مهلوسا",
-      "reason": "Police in the Al Rahma district of Casablanca arrested a drug dealer possessing 1,570 psychotropic pills.",
-      "confidence": 0.95,
-      "needs_location_research": true,
-      "venue_search_query": "منطقة امن الرحمة الدار البيضاء"
+      "evidence_quote": "أمن الرحمة بالدار البيضاء يوقف مروج مخدرات بحوزته 1570 قرصا مهلوسا.",
+      "reason": "توقيف مشتبه فيه في ترويج المخدرات وحجز قرص مهلوس بمنطقة الرحمة بالدار البيضاء.",
+      "confidence": 0.9,
+      "needs_location_research": false,
+      "venue_search_query": "منطقة الرحمة الدار البيضاء"
     }
   },
   "3bc736331fcf5135": {
-    "fingerprint": "692fe38a7f821e6b97c747f44c09750cd900b6bb49ae8684fe64a1a268fdbbed",
+    "fingerprint": "114231bf3eeac5e4e8530cf3e9357e66c59fa2b70cf46c792c490d874ea84bc1",
     "result": {
       "candidate_id": "3bc736331fcf5135",
-      "triage": "promising",
-      "event_type": "legal_election",
-      "event_summary": "عبد الكبير طبيح ينتخب نقيبا جديدا لهيئة المحامين بالدار البيضاء.",
+      "triage": "maybe",
+      "event_type": "courts/public safety",
+      "event_summary": "انتخاب عبد الكبير طبيح نقيبا جديدا لهيئة المحامين بالدار البيضاء.",
       "event_date": "2026-12-18",
       "locality": "الدار البيضاء",
       "venue": null,
       "evidence_quote": "عبد الكبير طبيح نقيبا جديدا لهيئة المحامين بالدار البيضاء",
-      "reason": "انتخاب نقيب جديد لهيئة المحامين بالدار البيضاء يعد خبرا محليا بارزاً.",
-      "confidence": 0.9,
-      "needs_location_research": false,
-      "venue_search_query": null
+      "reason": "خبر انتخاب نقيب المحامين بالدار البيضاء مع ذكر المكان بصفة عامة.",
+      "confidence": 0.7,
+      "needs_location_research": true,
+      "venue_search_query": "هيئة المحامين بالدار البيضاء"
     }
   },
   "82caf1b0ec1a3ec1": {
@@ -45859,18 +45859,18 @@
     }
   },
   "4b1735bb7aab1a87": {
-    "fingerprint": "ae8ea51a950b13d4c11eefc418deb317c1bd691b218263ca7b4474dd569a88e3",
+    "fingerprint": "fb63243bea4104a76bc596de60b7359788728bc4ac8aa9c0d76dbca00bea745b",
     "result": {
       "candidate_id": "4b1735bb7aab1a87",
       "triage": "promising",
-      "event_type": "public_safety",
-      "event_summary": "أمن الدار البيضاء يوقف مشتبها فيه بترويج المخدرات ويحجز 1570 قرصا مهلوسا بمنطقة الرحمة.",
+      "event_type": "security",
+      "event_summary": "أمن الدار البيضاء يوقف مشتبها في ترويج المخدرات ويحجز 1570 قرصا مهلوسا بمنطقة الرحمة.",
       "event_date": "2026-12-18",
       "locality": "الدار البيضاء",
-      "venue": "منطقة الرحمة",
+      "venue": "الرحمة",
       "evidence_quote": "أمن الدار البيضاء يوقف مشتبها في ترويج المخدرات ويحجز 1570 قرصا مهلوسا بمنطقة الرحمة",
-      "reason": "عملية أمنية محلية موثقة في الدار البيضاء.",
-      "confidence": 0.95,
+      "reason": "عملية أمنية أسفرت عن حجز أقراص مهلوسة وتوقيف مشتبه בו بمنطقة الرحمة.",
+      "confidence": 0.9,
       "needs_location_research": false,
       "venue_search_query": "منطقة الرحمة الدار البيضاء"
     }
@@ -45927,20 +45927,20 @@
     }
   },
   "6b022eb96a573a5b": {
-    "fingerprint": "534472bf823241a7e80d424d535e037a71a13be2b671050a0887f92d5e4427fa",
+    "fingerprint": "79218cc58309ea0b86d5c8d86e96c8c3acdfc4fd1c0434042c58221d5fab9b06",
     "result": {
       "candidate_id": "6b022eb96a573a5b",
       "triage": "promising",
-      "event_type": "crime_incident",
-      "event_summary": "A charred body was found inside a real estate office in Marrakech.",
+      "event_type": "accident_security",
+      "event_summary": "العثور على جثة متفحمة داخل مكتب لبيع العقارات بمدينة مراكش.",
       "event_date": null,
-      "locality": "Marrakech",
+      "locality": "مراكش",
       "venue": null,
       "evidence_quote": "العثور على جثة متفحمة داخل مكتب لبيع العقارات بمراكش",
-      "reason": "Reports a concrete local crime incident in Marrakech involving the discovery of a body.",
-      "confidence": 0.9,
+      "reason": "حادثة أمنية محلية وقعت في مراكش.",
+      "confidence": 0.85,
       "needs_location_research": true,
-      "venue_search_query": "مكتب لبيع العقارات مراكش"
+      "venue_search_query": null
     }
   },
   "a7aa5c55ddd212a4": {
@@ -45978,19 +45978,19 @@
     }
   },
   "11a2ba7216f94265": {
-    "fingerprint": "745abc15e2992562863dc691cb39090049033edd484c0eca237f3053239a3abe",
+    "fingerprint": "74c13686e47b8e1695e54b9a242e7cae832caf22be9b4827d84662b43f187bcb",
     "result": {
       "candidate_id": "11a2ba7216f94265",
-      "triage": "promising",
+      "triage": "maybe",
       "event_type": "public_affairs",
-      "event_summary": "Unemployment in the Laayoune region exceeds the national average, prompting a review of integration programs.",
+      "event_summary": "معدلات البطالة بجهة العيون تتجاوز المعدل الوطني وسط كشف الوزارة عن حصيلة برامج الإدماج.",
       "event_date": null,
-      "locality": "Laayoune",
+      "locality": "العيون",
       "venue": null,
       "evidence_quote": "البطالة بجهة العيون تتجاوز المعدل الوطني",
-      "reason": "Covers regional economic and employment statistics and public policy for Laayoune.",
-      "confidence": 0.9,
-      "needs_location_research": false,
+      "reason": "يتعلق بتقرير حول البطالة في جهة العيون ولكنه مقتطف من عنوان رئيسي دون تفاصيل مكانية دقيقة أو حدث يومي محدد.",
+      "confidence": 0.6,
+      "needs_location_research": true,
       "venue_search_query": null
     }
   },
@@ -46063,20 +46063,20 @@
     }
   },
   "1d0f1a41737b26e4": {
-    "fingerprint": "3968de364bbca19ef49cedd4da9a290b2c417e9cb99f19c34d7452a0cf644f92",
+    "fingerprint": "32a09c8c4f8d5114ee4b0bcaaaca7957a4b6f09274012f9a321cf90532b899b8",
     "result": {
       "candidate_id": "1d0f1a41737b26e4",
       "triage": "promising",
-      "event_type": "court ruling",
-      "event_summary": "أدانت ابتدائية عين السبع سائقي الأجرة بالحبس النافذ في قضية الاعتداء على سائق تطبيقات.",
-      "event_date": "2026-12-18",
+      "event_type": "legal",
+      "event_summary": "عبد الكبير طبيح ينتخب نقيبا جديدا لهيئة المحامين بالدار البيضاء.",
+      "event_date": null,
       "locality": "الدار البيضاء",
-      "venue": "المحكمة الابتدائية بعين السبع",
-      "evidence_quote": "ابتدائية عين السبع تدين سائقي الأجرة بالحبس النافذ في قضية الاعتداء على سائق \"التطبيقات\"",
-      "reason": "Describes a specific local court ruling in Casablanca involving taxi drivers and an app driver.",
+      "venue": "هيئة المحامين بالدار البيضاء",
+      "evidence_quote": "عبد الكبير طبيح نقيبا جديدا لهيئة المحامين بالدار البيضاء",
+      "reason": "خبر انتخاب نقيب المحامين بالدار البيضاء حدث محلي بارز.",
       "confidence": 0.9,
       "needs_location_research": false,
-      "venue_search_query": "المحكمة الابتدائية عين السبع الدار البيضاء"
+      "venue_search_query": "هيئة المحامين بالدار البيضاء"
     }
   },
   "7423f7ab4b921637": {
@@ -46148,20 +46148,20 @@
     }
   },
   "2fb7bb23e82049bf": {
-    "fingerprint": "ebd2d962bd1751015321d36cab3a97165583f79e6a86f66fdc620d92b19dde58",
+    "fingerprint": "dea09aa6fe737d9dd46eb92ccf1d2bad2275b7a97126dd6344174007600b3f09",
     "result": {
       "candidate_id": "2fb7bb23e82049bf",
       "triage": "promising",
-      "event_type": "accident",
-      "event_summary": "لقي أربعيني مصرعه إثر صدمه من شاحنة كبيرة بمدخل دوار بلعكيد بواحة سيدي إبراهيم بمراكش.",
-      "event_date": "2026-12-18",
+      "event_type": "municipal_services",
+      "event_summary": "سلطات مراكش تستعد لمحاصرة الفيلات والشقق المرشحة لاحتضان احتفلات رأس السنة.",
+      "event_date": null,
       "locality": "مراكش",
-      "venue": "دوار بلعكيد واحة سيدي إبراهيم",
-      "evidence_quote": "عاجل.. شاحنة من الحجم الكبير تنهي حياة أربعيني بمدخل دوار بلعكيد بواحة سيدي إبراهيم",
-      "reason": "Reports a fatal traffic accident in a specific locality near Marrakesh.",
-      "confidence": 0.95,
-      "needs_location_research": true,
-      "venue_search_query": "دوار بلعكيد واحة سيدي إبراهيم مراكش"
+      "venue": null,
+      "evidence_quote": "سلطات مراكش تستعد لمحاصرة الفيلات والشقق المرشحة لاحتضان احتفلات رأس السنة",
+      "reason": "إجراء أمني محلي للسلطات في مراكش بمناسبة احتفلات رأس السنة.",
+      "confidence": 0.9,
+      "needs_location_research": false,
+      "venue_search_query": null
     }
   },
   "e9829d5ecae99c38": {
@@ -46386,19 +46386,19 @@
     }
   },
   "4e6da8dc6209f83b": {
-    "fingerprint": "df72c2fa74ac3248bf47f58b011cfc8799a75df6acd6ae5c67d4771fffd7ef5c",
+    "fingerprint": "a3f40802094e74678ecdd1ff8d854b0c0fc11397198b90998986b0a89f52d66d",
     "result": {
       "candidate_id": "4e6da8dc6209f83b",
       "triage": "promising",
       "event_type": "environment",
-      "event_summary": "European Commission services recommended excluding Morocco from the initial list of countries permitted to import non-ferrous metal waste from the EU pending further environmental guarantees.",
+      "event_summary": "The European Commission has recommended excluding Morocco from the initial list of countries permitted to import non-ferrous metal waste from the EU while requesting additional environmental guarantees for other waste categories.",
       "event_date": "2026-12-15",
-      "locality": "Morocco",
+      "locality": "المغرب",
       "venue": null,
       "evidence_quote": "أوصت المصالح التابعة للمفوضية الأوروبية باستبعاد المغرب من اللائحة الأولى للدول المسموح بتصدير نفايات المعادن غير الحديدية إليها",
-      "reason": "Covers a formal regulatory policy development regarding waste export to Morocco.",
-      "confidence": 0.95,
-      "needs_location_research": false,
+      "reason": "Covers bilateral environmental and waste management policy developments involving Morocco and the EU.",
+      "confidence": 0.9,
+      "needs_location_research": true,
       "venue_search_query": null
     }
   },
@@ -46505,20 +46505,20 @@
     }
   },
   "a22c0317da0ef4ef": {
-    "fingerprint": "b8bdd7f7e0cb89919c801c0d541ca72cdecfe6032f4b02aea037e8f5eed1bc96",
+    "fingerprint": "f979505734d5d4122d1516691dce531eb079b435bd55a33e2a2b11f05b746d6a",
     "result": {
       "candidate_id": "a22c0317da0ef4ef",
       "triage": "maybe",
-      "event_type": "legal_incident",
-      "event_summary": "An educational framework was suspended and referred to a disciplinary council following an alleged assault on a minor inside a school in Safi.",
+      "event_type": "education safety",
+      "event_summary": "An educational framework in Safi was suspended and referred to a disciplinary council following an alleged assault on a minor inside a school.",
       "event_date": null,
       "locality": "آسفي",
       "venue": null,
-      "evidence_quote": "اعتـ.داء على قاصـ.ر داخل مدرسة بآسفي.. توقيف إطار تربوي وإحالته على المجلس التأديبي",
-      "reason": "The article text extracted contains a general aggregator template rather than the full story text, but the headline specifies a local incident in Safi.",
+      "evidence_quote": "اعتـ.داء على قاصـ.ر داخل مدرسة بآسفي.. توقيف إطار تربوي",
+      "reason": "Involves a concrete local disciplinary incident in Safi, but the fetched article page lacks full text details due to boilerplate wrapping.",
       "confidence": 0.6,
       "needs_location_research": true,
-      "venue_search_query": "مدرسة بآسفي"
+      "venue_search_query": null
     }
   },
   "1f98bec2a989be3e": {
@@ -46659,20 +46659,20 @@
     }
   },
   "215d50fa9b50bc2d": {
-    "fingerprint": "4ab0ad1ba437f0c8c8cc0e51f6f7ff82ea081c4c92fc88481e45da9cd574f56e",
+    "fingerprint": "f9db7bf610a033ade733e90bb1967530e3d04e4dce6173a18a626f83a8c3a469",
     "result": {
       "candidate_id": "215d50fa9b50bc2d",
-      "triage": "promising",
-      "event_type": "infrastructure",
-      "event_summary": "الشركة الجهوية فاس-مكناس تستثمر 356 مليون درهم لتشيد محطة جديدة لمعالجة المياه العادمة بتازة.",
-      "event_date": "2026-12-17",
-      "locality": "تازة",
+      "triage": "maybe",
+      "event_type": "local_economy",
+      "event_summary": "رهان مغربي لإيصال الحرف التقليدية من الدار البيضاء إلى بانكوك",
+      "event_date": null,
+      "locality": "الدار البيضاء",
       "venue": null,
-      "evidence_quote": "الشركة الجهوية فاس-مكناس تستثمر 356 مليون درهم لتشيد محطة جديدة لمعالجة المياه العادمة بتازة",
-      "reason": "خبر يتعلق بمشروع استثماري محلي لتشيد محطة لمعالجة المياه العادمة بمدينة تازة.",
-      "confidence": 0.9,
-      "needs_location_research": true,
-      "venue_search_query": "محطة معالجة المياه العادمة تازة"
+      "evidence_quote": "من الدار البيضاء إلى بانكوك.. رهان مغربي لإيصال الحرف التقليدية إلى قلب آسيا",
+      "reason": "Relates to local craft industry export from Casablanca, but text is very short and promotional.",
+      "confidence": 0.6,
+      "needs_location_research": false,
+      "venue_search_query": null
     }
   },
   "6bca2daf034cff2f": {
@@ -46897,17 +46897,17 @@
     }
   },
   "80690675cf29c978": {
-    "fingerprint": "661ef316419d1dbb77cfc3fce906ee89a0c75ae64d590abf8ea850f0f0c865cd",
+    "fingerprint": "5ec82ef2d259ac1090203a3a98c8218d82af30e80cba914e51c3caa16230ebe9",
     "result": {
       "candidate_id": "80690675cf29c978",
       "triage": "not_relevant",
-      "event_type": "general_news",
-      "event_summary": "مجموعة من الأخبار المتفرقة حول المغرب.",
+      "event_type": "aggregation",
+      "event_summary": "An automated news aggregator page containing unrelated mixed headlines.",
       "event_date": null,
       "locality": null,
       "venue": null,
       "evidence_quote": null,
-      "reason": "Aggregator landing page containing unrelated headlines.",
+      "reason": "Page content consists entirely of unrelated headlines from various feeds.",
       "confidence": 0.9,
       "needs_location_research": false,
       "venue_search_query": null
@@ -46931,17 +46931,17 @@
     }
   },
   "d28fbcaf9c522b5f": {
-    "fingerprint": "0ef90612d77b1ca185072e661ea0ef87b5eb4e9513eae83ffc98a478e8a270d2",
+    "fingerprint": "9aed7359502ca58df46be62e8b6f9ccae8179c06735abaaec7303fdd872f1611",
     "result": {
       "candidate_id": "d28fbcaf9c522b5f",
       "triage": "not_relevant",
-      "event_type": "general_news",
-      "event_summary": "مجموعة من الأخبار المتفرقة حول المغرب.",
+      "event_type": "generic_news",
+      "event_summary": "An RSS aggregator page featuring miscellaneous headlines without a concrete local event report.",
       "event_date": null,
       "locality": null,
       "venue": null,
       "evidence_quote": null,
-      "reason": "Aggregator landing page containing unrelated headlines.",
+      "reason": "The page text is a template for an aggregated news platform rather than a specific local news report.",
       "confidence": 0.9,
       "needs_location_research": false,
       "venue_search_query": null
@@ -46982,35 +46982,36 @@
     }
   },
   "a3820ff15dfc7e6d": {
-    "fingerprint": "2ab14fbf2c7478358d0d453388f4a52231465a926c368b15ed1c24a751724c26",
+    "fingerprint": "f2c9e2e5eecdd067948c9f8331695eb39723485b1da0c6123116da6c3a1927e5",
     "result": {
       "candidate_id": "a3820ff15dfc7e6d",
       "triage": "promising",
       "event_type": "economy",
-      "event_summary": "الدولة المغربية ووكالة طنجة المتوسط تعلنان عن إعادة هيكلة أصولهما المينائية واللوجستية.",
+      "event_name": "المغرب يعيد هيكلة أصوله المينائية واللوجستية",
+      "event_summary": "The Moroccan state and Tangier Med agency announced a reorganization of their holdings in strategic port assets, increasing TMSA Holding's stake in Marsa Maroc and other entities.",
       "event_date": "2026-12-18",
       "locality": null,
       "venue": null,
       "evidence_quote": "أعلنت الدولة المغربية ووكالة طنجة المتوسط عن إعادة تنظيم مساهماتهما في عدد من الأصول المينائية الاستراتيجية",
-      "reason": "Concrete national-level corporate and port infrastructure restructuring announcement.",
-      "confidence": 0.85,
-      "needs_location_research": true,
+      "reason": "Concrete national-level economic and structural development regarding major Moroccan ports.",
+      "confidence": 0.9,
+      "needs_location_research": false,
       "venue_search_query": null
     }
   },
   "fc0117472e7709fc": {
-    "fingerprint": "d66a59e1bc11e1d57dec45667b225ea0706f9c536d3f4c9f0b2918f9202447f0",
+    "fingerprint": "663dea641624df30780fb91a24ead23c90ced8280a26f42b6e11aea7709da569",
     "result": {
       "candidate_id": "fc0117472e7709fc",
       "triage": "not_relevant",
-      "event_type": "general_news",
-      "event_summary": "مجموعة من الأخبار المتفرقة.",
+      "event_type": "generic_news",
+      "event_summary": "An RSS aggregator page containing links to various unrelated news topics.",
       "event_date": null,
       "locality": null,
       "venue": null,
       "evidence_quote": null,
-      "reason": "Aggregator landing page with headlines.",
-      "confidence": 0.9,
+      "reason": "The article text consists only of sidebar links and general site navigation text rather than a substantive article.",
+      "confidence": 0.95,
       "needs_location_research": false,
       "venue_search_query": null
     }
@@ -47050,19 +47051,19 @@
     }
   },
   "f8948ab91684b1df": {
-    "fingerprint": "8a93eb8446f81fabefe7ada3e63a00b4fc222d77031c362374ba8a406a84b05c",
+    "fingerprint": "cd158ed567a9eacb3458136a8038a7910ed387d6e7aa8fd55a0f7338bd3443c8",
     "result": {
       "candidate_id": "f8948ab91684b1df",
-      "triage": "not_relevant",
-      "event_type": "football_match",
-      "event_summary": "Pyramids and Al Hilal drew 1-1 in a CAF Champions League match.",
-      "event_date": "2026-12-18",
+      "triage": "maybe",
+      "event_type": "sports",
+      "event_summary": "Pyramids drew at home against Al Hilal in the CAF Champions League group stage affecting the Maghreb Fes group standings.",
+      "event_date": null,
       "locality": null,
-      "venue": "ملعب الدفاع الجوي",
+      "venue": null,
       "evidence_quote": null,
-      "reason": "The match took place in Cairo, Egypt, and does not involve a local event inside Morocco despite mentioning a Moroccan club context.",
-      "confidence": 0.95,
-      "needs_location_research": false,
+      "reason": "Page fetch failed with 403 Forbidden, but relates to Moroccan club football context.",
+      "confidence": 0.5,
+      "needs_location_research": true,
       "venue_search_query": null
     }
   },
@@ -47169,18 +47170,18 @@
     }
   },
   "2ad8298f5ce680d3": {
-    "fingerprint": "8a64febc3ccd37aba08931b38cf439699f2a74394428ff87e6f39e2ac430e36a",
+    "fingerprint": "94b91ec8ec71727acfb8a4a2c67abe3519c6d6c923ba94e4e6d80f1c54b50b0d",
     "result": {
       "candidate_id": "2ad8298f5ce680d3",
       "triage": "not_relevant",
-      "event_type": "court_ruling",
-      "event_summary": "Canadian Supreme Court upholds restrictions on religious symbols in public service in Quebec.",
+      "event_type": "syndication_index",
+      "event_summary": "An RSS aggregator page featuring unrelated or Canadian news mixed with various Moroccan headlines.",
       "event_date": null,
       "locality": null,
       "venue": null,
       "evidence_quote": null,
-      "reason": "Foreign news event about Canada, irrelevant to local Moroccan map scope.",
-      "confidence": 1.0,
+      "reason": "This is an aggregator sidebar or index page containing multiple unrelated headlines, mostly not focused on a single local event.",
+      "confidence": 0.9,
       "needs_location_research": false,
       "venue_search_query": null
     }
@@ -47203,18 +47204,18 @@
     }
   },
   "afbb9d98ab425bf4": {
-    "fingerprint": "b299826e46fae8b8b682444a3c028127d4d393d3eb5fb71618bc2352e49bbb7b",
+    "fingerprint": "030935c9d2f0f1eb727d88d2c76d546876d62f0ae2d6dcfcd3df50686461fca5",
     "result": {
       "candidate_id": "afbb9d98ab425bf4",
-      "triage": "promising",
-      "event_type": "diplomatic_visit",
-      "event_summary": "The King of Morocco undertook a visit to South Korea amid discussions regarding defense industry cooperation.",
+      "triage": "not_relevant",
+      "event_type": "foreign_relations",
+      "event_summary": "A high-level diplomatic visit by the Moroccan monarch to South Korea sparked media speculation regarding potential defense cooperation.",
       "event_date": null,
       "locality": null,
       "venue": null,
-      "evidence_quote": "غادر العاهل المغربي محمد السادس بلاده يوم الثلاثاء الماضي متجهاً إلى كوريا الجنوبية",
-      "reason": "High-level national diplomatic and strategic development involving Morocco.",
-      "confidence": 0.9,
+      "evidence_quote": null,
+      "reason": "Deals with international relations and foreign travel rather than a localized domestic event within Morocco.",
+      "confidence": 0.95,
       "needs_location_research": false,
       "venue_search_query": null
     }
@@ -47237,37 +47238,37 @@
     }
   },
   "60f3b30b36d78aba": {
-    "fingerprint": "6e28b08a5270d1204905f279778100351438f777fa35e0f638122eca3612dc9a",
+    "fingerprint": "cb4ef7426c2ad2689b6d99777e169475dc58543dfefe0e3b8b675d0909bb2ca4",
     "result": {
       "candidate_id": "60f3b30b36d78aba",
       "triage": "promising",
       "event_type": "sports",
-      "event_summary": "تعادل بيراميدز والهلال في دوري أبطال إفريقيا يمنح نادي المغرب الفاسي فرصة الارتقاء لوصافة المجموعة الرابعة شريطة الفوز على حوريا كوناكري.",
+      "event_summary": "Following a draw between Pyramids and Al Hilal in the CAF Champions League, MAS Fez faces a crucial opportunity to secure second place in Group D pending their match against Horoya Conakry.",
       "event_date": "2026-12-18",
-      "locality": "فاس",
+      "locality": "Fez",
       "venue": null,
       "evidence_quote": "خدمة ثمينة للمغرب الفاسي، الذي بات أمام فرصة ذهبية للارتقاء إلى وصافة المجموعة الرابعة",
-      "reason": "خبر رياضي محلي يتعلق بنادي المغرب الفاسي ومشاركته القارية.",
+      "reason": "Concerns MAS Fez (Maghreb de Fès) football club context and upcoming continental match.",
       "confidence": 0.9,
       "needs_location_research": false,
       "venue_search_query": null
     }
   },
   "66e8d566bb66695e": {
-    "fingerprint": "7fd4b726d69d82dcf0febd426dd484b7012a756ae82c8b37abda7375ebb2713d",
+    "fingerprint": "adf43a53807cc5d9f31ea81deaf8336cff693f8e1eb96db86a66731ef6bad87a",
     "result": {
       "candidate_id": "66e8d566bb66695e",
-      "triage": "maybe",
-      "event_type": "health / public administration",
-      "event_summary": "توقيف طبيب بمستشفى تطوان إثر رفض استقبال طفل مصاب بكسور.",
-      "event_date": "2026-12-18",
-      "locality": "تطوان",
-      "venue": "مستشفى تطوان",
-      "evidence_quote": "رفض استقبال طفل مصاب بكسور يجر طبيباً بمستشفى تطوان إلى التوقيف",
-      "reason": "مقال موجز يعيد نشر عناوين إخبارية متعددة، لكنه يتضمن خبرا محليا حول واقعة بمستشفى تطوان.",
-      "confidence": 0.7,
+      "triage": "not_relevant",
+      "event_type": "syndication_index",
+      "event_summary": "An RSS aggregator page featuring multiple unrelated national headlines.",
+      "event_date": null,
+      "locality": null,
+      "venue": null,
+      "evidence_quote": null,
+      "reason": "This is a generic news aggregation page template rather than a single specific local news report.",
+      "confidence": 0.9,
       "needs_location_research": false,
-      "venue_search_query": "المستشفى الإقليمي تطوان"
+      "venue_search_query": null
     }
   },
   "97c85bccee1d96e9": {
@@ -47288,17 +47289,17 @@
     }
   },
   "6042a5fec8a65e46": {
-    "fingerprint": "9304e70f5362d8a001c6084b10e80dec2e82e8177b1c67449dffaa84171e7f2c",
+    "fingerprint": "a0e9705ad16ff339b7d2714aa4189b539e60c15e9b3d56f48dfb27d1e366b3c3",
     "result": {
       "candidate_id": "6042a5fec8a65e46",
       "triage": "not_relevant",
-      "event_type": "news roundup",
-      "event_summary": "مجموعة من الأخبار والمقالات المتفرقة حول الشؤون الدولية والوطنية.",
+      "event_type": "syndication_index",
+      "event_summary": "An RSS aggregator page listing miscellaneous international and national political news.",
       "event_date": null,
       "locality": null,
       "venue": null,
       "evidence_quote": null,
-      "reason": "صفحة تجمع عناوين ومقالات إخبارية متعددة ومتنوعة بدون تركيز على حدث محلي محدد.",
+      "reason": "Generic news sidebar/index page containing mixed headlines without a single concrete local event focus.",
       "confidence": 0.9,
       "needs_location_research": false,
       "venue_search_query": null
@@ -47322,53 +47323,53 @@
     }
   },
   "7d0b8693ff13132b": {
-    "fingerprint": "2b0db5707d138c01bd319d2aa66cff08448f7fda77b6bbe6f3857d2fc60263cc",
+    "fingerprint": "ee6b1d7b3e08fb8e2b51983f83f436f1a2fe672e821c5842d2960e8dffdebfa6",
     "result": {
       "candidate_id": "7d0b8693ff13132b",
-      "triage": "maybe",
+      "triage": "promising",
       "event_type": "sports",
-      "event_summary": "مباريات مرتقبة لنهضة بركان والمغرب الفاسي ضمن منافسات دوري أبطال إفريقيا.",
-      "event_date": null,
-      "locality": "بركان",
+      "event_summary": "RS Berkane and MAS Fes prepare for African Champions League matches.",
+      "event_date": "2026-12-18",
+      "locality": "Berkane",
       "venue": null,
-      "evidence_quote": "نهضة بركان لتعزيز موقعه في الصدارة والمغرب الفاسي لإنعاش آمال التأهل",
-      "reason": "تعذر جلب محتوى الصفحة بالكامل، لكن العنوان يشير إلى تغطية رياضية تخص أندية مغربية.",
-      "confidence": 0.5,
+      "evidence_quote": "نهضة بركان لتعزيز موقعه في الصدارة والمغرب الفاسي لإنعاش آمال التأهل لربع نهائي دوري أبطال إفريقيا",
+      "reason": "Covers local sports teams in continental competition.",
+      "confidence": 0.8,
       "needs_location_research": false,
       "venue_search_query": null
     }
   },
   "30d675da9ed46cd0": {
-    "fingerprint": "9a127359fae00acca6eb5df0bc381da8d317ddae3e51eb2d9dc374bba3effcbb",
+    "fingerprint": "117a6e02f2f1759bdccecb353b7b8e13e1e00197f5e5677e5fe340bd7c614100",
     "result": {
       "candidate_id": "30d675da9ed46cd0",
       "triage": "not_relevant",
-      "event_type": "news roundup",
-      "event_summary": "عناوين إخبارية متفرقة لجريدة إلكترونية مغربية.",
+      "event_type": "general_news",
+      "event_summary": "An aggregator page containing multiple unrelated national headlines.",
       "event_date": null,
       "locality": null,
       "venue": null,
       "evidence_quote": null,
-      "reason": "قائمة عناوين رئيسية متفرقة وليست مقالاً إخبارياً تفصيلياً عن حدث واحد.",
+      "reason": "This is an automated news aggregator page listing general headlines rather than a single concrete report about a specific local event.",
       "confidence": 0.9,
       "needs_location_research": false,
       "venue_search_query": null
     }
   },
   "17cbbe38ba915c2c": {
-    "fingerprint": "259493972ba05a26720d2c21aa60b4953241a1e772240b3316dcb1e86fade220",
+    "fingerprint": "2c6eddad0fb84930fa3813e21421d96d8c1270b48d91e30585c7d0ca1b76e732",
     "result": {
       "candidate_id": "17cbbe38ba915c2c",
       "triage": "promising",
-      "event_type": "economy",
-      "event_summary": "الحكومة المغربية تعيد هيكلة الأصول المينائية وتمنح مجموعة 'طنجة المتوسط' الأغلبية في شركة 'مرسى المغرب'.",
+      "event_type": "economic_development",
+      "event_summary": "The Moroccan state has restructured port assets, granting Tangier Med a majority stake in Marsa Maroc and increasing its share in the Tangier Med port authority to 70.2 percent.",
       "event_date": "2026-12-18",
-      "locality": "طنجة",
+      "locality": null,
       "venue": null,
-      "evidence_quote": "أعلنت الدولة المغربية... عن إنجاز عمليات إعادة تنظيم كبرى في المساهمات المينائية واللوجستية المشتركة",
-      "reason": "قرار اقتصادي استراتيجي يتعلق بالقطاع المينائي والبنيات التحتية الوطنية.",
-      "confidence": 1,
-      "needs_location_research": false,
+      "evidence_quote": "أعلنت الدولة المغربية... يوم الجمعة 18 دجنبر 2026، عن إنجاز عمليات إعادة تنظيم كبرى في المساهمات المينائية",
+      "reason": "Concrete national-level economic and port sector restructuring involving major Moroccan entities.",
+      "confidence": 0.95,
+      "needs_location_research": true,
       "venue_search_query": null
     }
   },
@@ -47390,53 +47391,53 @@
     }
   },
   "01e80bf103848ffe": {
-    "fingerprint": "1cb4d7bb581d564048dc0fb2ae0385bc8d184a222ea91d1b712737def72752cc",
+    "fingerprint": "7ff522d1378af2623f068ba490112608c9d8a460616a4c4413ae842067cc9094",
     "result": {
       "candidate_id": "01e80bf103848ffe",
-      "triage": "promising",
-      "event_type": "police operation / security",
-      "event_summary": "قامت المصالح الأمنية بطنجة بمداهمة عمارة مهجورة بحي علي باي مما أسفر عن توقيف ثلاثة أشخاص.",
+      "triage": "not_relevant",
+      "event_type": "general_news",
+      "event_summary": "An aggregator page containing diverse national and international headlines.",
       "event_date": null,
-      "locality": "طنجة",
-      "venue": "حي علي باي",
-      "evidence_quote": "طنجة.. مداهمة أمنية لعمارة مهجورة بحي علي باي تسفر عن توقيف ثلاثة أشخاص",
-      "reason": "مداهمة أمنية وتوقيف مشتبه بهم في حي محدد بطنجة.",
+      "locality": null,
+      "venue": null,
+      "evidence_quote": null,
+      "reason": "This is an aggregator page listing multiple headlines rather than a single distinct news item.",
       "confidence": 0.9,
       "needs_location_research": false,
-      "venue_search_query": "حي علي باي طنجة"
+      "venue_search_query": null
     }
   },
   "a1a0c65de9491db1": {
-    "fingerprint": "785f09d21ff5ad3b483aeb15b9cd82e53e8e6ba6d4e333ea5b342f64cd9b31f8",
+    "fingerprint": "235ba8381f92208467c7100acd902dde422b0766683a26e54edf650a84630e06",
     "result": {
       "candidate_id": "a1a0c65de9491db1",
-      "triage": "promising",
-      "event_type": "infrastructure / municipal project",
-      "event_summary": "تم تدشين خزان للماء بالحي الحسني بالدار البيضاء يكفي لسقي مساحة تناهز ألفي هكتار.",
+      "triage": "not_relevant",
+      "event_type": "general_news",
+      "event_summary": "An aggregator page containing various national news briefs.",
       "event_date": null,
-      "locality": "الدار البيضاء",
-      "venue": "الحي الحسني",
-      "evidence_quote": "الدار البيضاء: تدشين خزان للماء بالحي الحسني يكفي لسقي مساحة تناهز ألفي هكتار",
-      "reason": "حدث محلي لتشديشن منشأة مائية في الدار البيضاء.",
-      "confidence": 0.95,
+      "locality": null,
+      "venue": null,
+      "evidence_quote": null,
+      "reason": "This is an aggregator page with multiple distinct headlines rather than a single specific local event report.",
+      "confidence": 0.9,
       "needs_location_research": false,
-      "venue_search_query": "الحي الحسني الدار البيضاء"
+      "venue_search_query": null
     }
   },
   "f68f5e8b5e6f8dc6": {
-    "fingerprint": "7e12800875dc256cef5463eb1787f07bd6d47d7e4447d6cb47d3f734ad707fda",
+    "fingerprint": "6a45940539aee26fa11c89df10c849161eb83ce1d88bdd895ec12abfda8b306a",
     "result": {
       "candidate_id": "f68f5e8b5e6f8dc6",
       "triage": "promising",
-      "event_type": "public safety / crime",
-      "event_summary": "أوقفت مصالح الأمن بآسفي شخصاً على خلفية أعمال تخريب سيارات وتهديد المواطنين بساطور وشبهة اعتداء على تلميذ.",
+      "event_type": "crime_incident",
+      "event_summary": "أمن آسفي يستنفر إثر بلاغات حول تخريب سيارات وتهديد المواطنين بساطور.",
       "event_date": null,
       "locality": "آسفي",
       "venue": null,
       "evidence_quote": "تخريب سيارات وتهديد المواطنين بساطور يستنفر أمن آسفي",
-      "reason": "تطورات أمنية محلية وجرائم تمس الأمن العام في آسفي.",
+      "reason": "Concrete local security incident in Safi.",
       "confidence": 0.9,
-      "needs_location_research": true,
+      "needs_location_research": false,
       "venue_search_query": null
     }
   },
@@ -47492,17 +47493,17 @@
     }
   },
   "c89cbaeec17ab539": {
-    "fingerprint": "95ccbb1431fa427c532469a6df0ec1f649df13b778214eb297d9b2a5c265d901",
+    "fingerprint": "e8953946cdbd260beaba176ae76bb184609580649a643f73d0e0a497b605e824",
     "result": {
       "candidate_id": "c89cbaeec17ab539",
       "triage": "promising",
-      "event_type": "health / legal",
-      "event_summary": "توقيف طبيب بمستشفى التخصصات بتطوان على خلفية رفضه استقبال طفل مصاب بكسور.",
+      "event_type": "health_incident",
+      "event_summary": "توقيف طبيب بمستشفى التخصصات بتطوان إثر رفضه استقبال طفل مصاب بكسور.",
       "event_date": null,
       "locality": "تطوان",
       "venue": "مستشفى التخصصات",
       "evidence_quote": "تطوان.. توقيف طبيب بمستشفى التخصصات بعد رفضه استقبال طفل مصاب بكسور يثير استياءً واسعاً",
-      "reason": "واقعة طبية وإدارية في منشأة صحية محددة بتطوان.",
+      "reason": "Local public health incident and administrative action in Tetouan.",
       "confidence": 0.95,
       "needs_location_research": false,
       "venue_search_query": "مستشفى التخصصات تطوان"
@@ -47560,37 +47561,37 @@
     }
   },
   "e22a22f897461ac2": {
-    "fingerprint": "252762d4cf96bacc44f682fbfab0528719fe3089b445f6048c3fc1d88d6fe743",
+    "fingerprint": "1933bc0b0cd8b732f9d9b54e79611fdd5e2b8908ac6eb568e180faeb381c1293",
     "result": {
       "candidate_id": "e22a22f897461ac2",
-      "triage": "promising",
-      "event_type": "public affairs",
-      "event_summary": "المنصوري تستدعي لفتيت ولقجع وبجيجو والميداوي لتشكيل لجنة تقنية وطنية تشرف على إصلاح قطاع الصحة.",
+      "triage": "not_relevant",
+      "event_type": "general_news",
+      "event_summary": "Aggregated feed containing international headlines and non-local political commentary.",
       "event_date": null,
       "locality": null,
       "venue": null,
-      "evidence_quote": "المنصوري تستدعي لفتيت ولقجع وبجيجو والميداوي لتشكيل لجنة تقنية وطنية تشرف على إصلاح قطاع الصحة",
-      "reason": "Discusses a concrete national public administration development regarding healthcare reform.",
-      "confidence": 0.8,
-      "needs_location_research": true,
+      "evidence_quote": null,
+      "reason": "General news aggregator without a specific local event for the map.",
+      "confidence": 0.9,
+      "needs_location_research": false,
       "venue_search_query": null
     }
   },
   "f58727512bc10b70": {
-    "fingerprint": "9509a58089ffba8a57c5ae7a824e6c24f6d9523c1523f2010ca71b1ca0e28533",
+    "fingerprint": "287d29c8e0c7effaec87db40712935a646815e4abc5c5435163cd42e3c94eae9",
     "result": {
       "candidate_id": "f58727512bc10b70",
-      "triage": "promising",
-      "event_type": "courts/public safety",
-      "event_summary": "انتخاب عبد الكبير طبيح نقيبا جديدا لهيئة المحامين بالدار البيضاء.",
+      "triage": "not_relevant",
+      "event_type": "general_news",
+      "event_summary": "Aggregated news feed containing sports commentary, international news, and scattered headlines.",
       "event_date": null,
-      "locality": "الدار البيضاء",
+      "locality": null,
       "venue": null,
-      "evidence_quote": "انتخاب عبد الكبير طبيح نقيبا جديدا لهيئة المحامين بالدار البيضاء",
-      "reason": "Reports on a specific professional election in Casablanca.",
+      "evidence_quote": null,
+      "reason": "Aggregator snippet page lacking a single focal local event.",
       "confidence": 0.9,
-      "needs_location_research": true,
-      "venue_search_query": "هيئة المحامين بالدار البيضاء"
+      "needs_location_research": false,
+      "venue_search_query": null
     }
   },
   "ae9da4aa72e5665f": {
@@ -47628,20 +47629,20 @@
     }
   },
   "24a43c19360c86fd": {
-    "fingerprint": "cdb5d3a9c22250007566a12faf7608c63050112d1d08eed149e212ddf0a3e803",
+    "fingerprint": "2bc794f371cb490dd45d2f14a5f83c153ed945d6e831534ac4a096adb2f57904",
     "result": {
       "candidate_id": "24a43c19360c86fd",
-      "triage": "promising",
-      "event_type": "accidents/incidents",
-      "event_summary": "حريق كبير يندلع بغابة لايبيكا بالعرائش وسط استنفار.",
-      "event_date": null,
-      "locality": "العرائش",
-      "venue": "غابة لايبيكا",
-      "evidence_quote": "حريق كبير يندلع بغابة لايبيكا بالعرائش وسط استنفار",
-      "reason": "Reports a concrete forest fire incident in Larache.",
-      "confidence": 0.95,
+      "triage": "maybe",
+      "event_type": "weather_forecast",
+      "event_summary": "Weather volatility and strong winds are expected in Morocco on Sunday.",
+      "event_date": "2026-12-20",
+      "locality": null,
+      "venue": null,
+      "evidence_quote": null,
+      "reason": "General weather forecast overview without a specific localized incident in the fetched snippet.",
+      "confidence": 0.4,
       "needs_location_research": true,
-      "venue_search_query": "غابة لايبيكا العرائش"
+      "venue_search_query": null
     }
   },
   "a00ced220ea1e673": {
@@ -47662,37 +47663,37 @@
     }
   },
   "3b81912ecfed2de3": {
-    "fingerprint": "3d469552e313c5a4403dd5c14065a910500d0ed06cb47c73769b02090fc04eaa",
+    "fingerprint": "237b34a08e554250a9affad923f0baf527c4b1579d1e2e7eca3b4c51342cd8c3",
     "result": {
       "candidate_id": "3b81912ecfed2de3",
       "triage": "promising",
-      "event_type": "infrastructure",
-      "event_summary": "أكادير.. الوزير المزواري يتفقد سوق السمك ومركز فرز المنتجات البحرية بميناء الصيد.",
+      "event_type": "official_visit",
+      "event_summary": "Minister Al-Mazouari inspected the fish market and marine product sorting center at the fishing port in Agadir.",
       "event_date": null,
       "locality": "أكادير",
       "venue": "ميناء الصيد بأكادير",
       "evidence_quote": "أكادير.. الوزير المزواري يتفقد سوق السمك ومركز فرز المنتجات البحرية بميناء الصيد",
-      "reason": "Reports an official ministerial inspection visit to fisheries facilities in Agadir.",
-      "confidence": 0.95,
-      "needs_location_research": true,
+      "reason": "Official ministerial inspection of a specific municipal and port infrastructure in Agadir.",
+      "confidence": 0.9,
+      "needs_location_research": false,
       "venue_search_query": "ميناء الصيد أكادير"
     }
   },
   "b5ea8d868fb74a17": {
-    "fingerprint": "8dd36e9f067aba8d16b17d142d47f6db3baa077fb3f40abaa2c17208dea38cb0",
+    "fingerprint": "20809ac8ba5869b4c4b7087a37af8d3ffff559aa7caf7befff2180620f22f2df",
     "result": {
       "candidate_id": "b5ea8d868fb74a17",
       "triage": "promising",
-      "event_type": "local economy",
-      "event_summary": "استثمار فرنسي بـ85 مليون درهم في وحدة لقطع الطيران ببرشيد.",
+      "event_type": "infrastructure_decree",
+      "event_summary": "Official gazette decrees announced for Dar Khroufa dam in Larache and Ida Ou Kourdine dam in Chtouka Aït Baha.",
       "event_date": null,
-      "locality": "برشيد",
-      "venue": null,
-      "evidence_quote": "استثمار فرنسي بـ85 مليون درهم في وحدة لقطع الطيران ببرشيد",
-      "reason": "Reports a concrete industrial investment project in Berrechid.",
-      "confidence": 0.9,
-      "needs_location_research": true,
-      "venue_search_query": "برشيد"
+      "locality": "العرائش",
+      "venue": "سد دار خروفة",
+      "evidence_quote": "سد دار خروفة بالعرائش وسد إدا وكنظيف بشتوكة آيت باها",
+      "reason": "Official government decrees concerning specific major infrastructure projects in Moroccan regions.",
+      "confidence": 0.85,
+      "needs_location_research": false,
+      "venue_search_query": "سد دار خروفة العرائش"
     }
   },
   "c66f3ab1deb7686d": {
@@ -47713,20 +47714,20 @@
     }
   },
   "978c4927872d0bed": {
-    "fingerprint": "7219dbf44689161e2218e778c06d1d1250ad4ce8477c2eb312a30cd5cac10d12",
+    "fingerprint": "513304225a8d1c5fc38673623a0534a04150204769c0208a87309c9a147e582f",
     "result": {
       "candidate_id": "978c4927872d0bed",
       "triage": "promising",
-      "event_type": "municipal services",
-      "event_summary": "جماعة طنجة تبحث اختلالات التدبير المحلي ونقص الموارد البشرية وتحسين الخدمات بالأحياء.",
+      "event_type": "corporate_restructuring",
+      "event_summary": "Tanger Med group strengthens its influence in three strategic port institutions under Fouad Brini's leadership.",
       "event_date": null,
       "locality": "طنجة",
-      "venue": "مقر جماعة طنجة",
-      "evidence_quote": "جماعة طنجة تبحث اختلالات التدبير المحلي ونقص الموارد البشرية وتحسين الخدمات بالأحياء",
-      "reason": "Reports a local municipal council meeting addressing local governance and public services in Tangier.",
-      "confidence": 0.9,
-      "needs_location_research": true,
-      "venue_search_query": "جماعة طنجة"
+      "venue": "طنجة المتوسط",
+      "evidence_quote": "مجموعة طنجة المتوسط تعزز نفوذها في ثلاث مؤسسات استراتيجية",
+      "reason": "Important structural development regarding major national port entities based in Tangier.",
+      "confidence": 0.85,
+      "needs_location_research": false,
+      "venue_search_query": "ميناء طنجة المتوسط طنجة"
     }
   },
   "cc30d0e5c88f9e9a": {
@@ -47798,20 +47799,20 @@
     }
   },
   "b997e00de93aa380": {
-    "fingerprint": "90c5bc6c3346936ceada35c6c0f8481dc663bd4769ff441e454db01aaf268a23",
+    "fingerprint": "dc884459f3394463d7f90ece920a8eb67d04b64a1d3f6d9fb6d3b720dca3b1ab",
     "result": {
       "candidate_id": "b997e00de93aa380",
-      "triage": "not_relevant",
-      "event_type": "noise",
-      "event_summary": "The page is a general news index page containing multiple unrelated links and sidebar teasers.",
-      "event_date": null,
-      "locality": "بني ملال",
-      "venue": null,
-      "evidence_quote": null,
-      "reason": "Link farm or aggregation page without a full article text.",
-      "confidence": 0.95,
-      "needs_location_research": false,
-      "venue_search_query": null
+      "triage": "promising",
+      "event_type": "community_appeal",
+      "event_summary": "Families in Douar Tihouna, Beni Mellal, are appealing for heating provisions as severe cold weather impacts school children.",
+      "event_date": "2026-12-18",
+      "locality": "Beni Mellal",
+      "venue": "دوار تيحونة",
+      "evidence_quote": "البرد القارس يحاصر تلاميذ دوار تيحونة ببني ملال.. وأسر تستغيث لتوفير التدفئة",
+      "reason": "Local community appeal regarding severe weather conditions affecting school children in a specific locality.",
+      "confidence": 0.9,
+      "needs_location_research": true,
+      "venue_search_query": "دوار تيحونة بني ملال"
     }
   },
   "f8cf1445cc0db801": {
@@ -47883,20 +47884,20 @@
     }
   },
   "bb88176b19ac354f": {
-    "fingerprint": "32121648cae6b8410a77a1c4d8404a664140c1edad30f443bcbaf28f808fa863",
+    "fingerprint": "6890276c13d213b2ca6bc50ef3eb2fa76731a629c935efcdb84e52aa4e86000a",
     "result": {
       "candidate_id": "bb88176b19ac354f",
       "triage": "promising",
-      "event_type": "economic restructuring",
-      "event_summary": "State and Tangier Med Special Agency announced the restructuring of port assets, increasing Tangier Med's stake in Marsa Maroc and other port entities.",
+      "event_type": "economy",
+      "event_summary": "أعلنت الدولة والوكالة الخاصة طنجة المتوسط عن إعادة هيكلة مساهماتهما في الأصول المينائية واللوجستية تشمل مرسى المغرب وميناء طنجة المتوسط والناظور غرب المتوسط.",
       "event_date": "2026-12-18",
       "locality": "طنجة",
       "venue": null,
       "evidence_quote": "أعلنت الدولة والوكالة الخاصة طنجة المتوسط، اليوم الجمعة، عن إعادة هيكلة مساهماتهما في الأصول المينائية واللوجستية",
-      "reason": "Major national-level economic and structural development involving major Moroccan ports.",
+      "reason": "تطور اقتصادي ومؤسساتي هام يهم قطاع الموانئ في عدة أقطاب بالمغرب مثل طنجة والناظور.",
       "confidence": 0.9,
-      "needs_location_research": false,
-      "venue_search_query": null
+      "needs_location_research": true,
+      "venue_search_query": "طنجة المتوسط"
     }
   },
   "f9052b85fdd85e27": {
@@ -47934,20 +47935,20 @@
     }
   },
   "330e565a73d1ea4f": {
-    "fingerprint": "1ab87353297e8d020d475860ec0167688ba579c84cf4956b0ced499d3d87353e",
+    "fingerprint": "c8568dda4695f8db221a7426c9ce5699a098df04b6253e48bafd5d65f0b5cd01",
     "result": {
       "candidate_id": "330e565a73d1ea4f",
-      "triage": "not_relevant",
-      "event_type": "news roundup",
-      "event_summary": "An RSS aggregator page listing various headlines from different cities without a single focal event.",
+      "triage": "promising",
+      "event_type": "inspection and closure",
+      "event_summary": "A monitoring campaign at Al Warda market in Tangier resulted in the closure of several meat and poultry shops.",
       "event_date": null,
-      "locality": null,
-      "venue": null,
-      "evidence_quote": null,
-      "reason": "Aggregator landing page containing multiple headlines.",
-      "confidence": 1.0,
+      "locality": "طنجة",
+      "venue": "سوق الوردة",
+      "evidence_quote": "حملة مراقبة بسوق الوردة بطنجة تسفر عن إغلاق عدد من محلات بيع اللحوم والدواجن",
+      "reason": "Describes a concrete local municipal health inspection and enforcement action at a specific market in Tangier.",
+      "confidence": 0.95,
       "needs_location_research": false,
-      "venue_search_query": null
+      "venue_search_query": "سوق الوردة طنجة"
     }
   },
   "6c43fe3e15bfc4d5": {
@@ -47968,103 +47969,103 @@
     }
   },
   "6f63d6b3e750bfb9": {
-    "fingerprint": "bfd70d215b20efa81fc44f891bd7a101b9668f886da4b1861c73ec3b8ebcc2e9",
+    "fingerprint": "6ac1e5d93b6a4fc3fcf0b4374f1e0e2e228a39336c60679f6534a101debc0a4f",
     "result": {
       "candidate_id": "6f63d6b3e750bfb9",
-      "triage": "not_relevant",
-      "event_type": "news roundup",
-      "event_summary": "An automated news aggregation page listing multiple unrelated news headlines.",
+      "triage": "promising",
+      "event_type": "infrastructure inauguration",
+      "event_summary": "A water reservoir was inaugurated in Hay Hassani, Casablanca, with a capacity to irrigate approximately two thousand hectares.",
       "event_date": null,
-      "locality": null,
-      "venue": null,
-      "evidence_quote": null,
-      "reason": "Aggregator page with multiple headlines.",
-      "confidence": 1.0,
+      "locality": "الدار البيضاء",
+      "venue": "الحي الحسني",
+      "evidence_quote": "الدار البيضاء: تدشين خزان للماء بالحي الحسني يكفي لسقي مساحة تناهز ألفي هكتار",
+      "reason": "Reports a concrete municipal infrastructure inauguration event in Casablanca.",
+      "confidence": 0.95,
       "needs_location_research": false,
-      "venue_search_query": null
+      "venue_search_query": "خزان للماء الحي الحسني الدار البيضاء"
     }
   },
   "feb0876877c436f2": {
-    "fingerprint": "675ee38b8bc95858e977fecb680c5bc6a14c965bdd86e572a8bc004601fec5d8",
+    "fingerprint": "f23029359a06709e0cb9a640456c2c1fbb3e16eaa9dd4e46d6a75fbcfba9aae0",
     "result": {
       "candidate_id": "feb0876877c436f2",
       "triage": "not_relevant",
       "event_type": "opinion column",
-      "event_summary": "An opinion piece critiquing government promises and public policies in Morocco.",
-      "event_date": "2026-12-18",
+      "event_summary": "An opinion column discusses government promises, socioeconomic challenges, and citizens' expectations in Morocco.",
+      "event_date": null,
       "locality": null,
       "venue": null,
       "evidence_quote": null,
-      "reason": "Opinion piece/commentary without a specific concrete local event.",
-      "confidence": 1.0,
+      "reason": "General editorial commentary and opinion without a single concrete local event.",
+      "confidence": 0.95,
       "needs_location_research": false,
       "venue_search_query": null
     }
   },
   "141b6ed6bcd8c502": {
-    "fingerprint": "27222817d9375be533681441f69ca42b106f801b5d86a3115ea3d11409d2a42a",
+    "fingerprint": "06ad1f5f4fa223dbd7f84319eab7fd8525b80003965bf1bef43d336820c64f1a",
     "result": {
       "candidate_id": "141b6ed6bcd8c502",
-      "triage": "promising",
+      "triage": "not_relevant",
       "event_type": "cultural exhibition",
-      "event_summary": "Moroccan caftans and zellige were featured in an exhibition in Santiago, Chile, inaugurated by the Moroccan ambassador.",
-      "event_date": "2026-12-18",
+      "event_summary": "Moroccan caftan and zellige are presented in Santiago.",
+      "event_date": null,
       "locality": null,
       "venue": null,
-      "evidence_quote": "El caftán y el zellige marroquíes ocupan un lugar destacado en Santiago los días 17 y 18 de diciembre de 2026",
-      "reason": "Cultural event promoting Moroccan heritage abroad, but outside Morocco (held in Santiago, Chile). Out of map scope.",
-      "confidence": 0.9,
+      "evidence_quote": null,
+      "reason": "Cultural promotion event taking place abroad (Santiago), outside Morocco.",
+      "confidence": 0.95,
       "needs_location_research": false,
       "venue_search_query": null
     }
   },
   "c6be612b84856196": {
-    "fingerprint": "44b31e6cee9f4cd5ed166e74399c5e4420fd3506fcf8f71bdbdba412fe726fe8",
+    "fingerprint": "0b40d36963b512bbb9ab0c530dc25a5265abeb0da20f0f9df625e7001d8c6e58",
     "result": {
       "candidate_id": "c6be612b84856196",
       "triage": "promising",
       "event_type": "weather alert",
-      "event_summary": "La Dirección General de Meteorología de Marruecos emitió una alerta naranja por nevadas y fuertes vientos para el domingo en varias provincias.",
-      "event_date": "2026-12-18",
-      "locality": null,
-      "venue": null,
-      "evidence_quote": "La Dirección General de Meteorología (DGM) emitió una alerta naranja para el domingo en varias provincias de Marruecos",
-      "reason": "Official national meteorological weather warning covering multiple Moroccan provinces.",
-      "confidence": 0.9,
-      "needs_location_research": false,
-      "venue_search_query": null
-    }
-  },
-  "8c0f82ec53708e03": {
-    "fingerprint": "ca90b70cc8c2646d4072ee89a9710be67a4558178328b96d875edb4b67d655a6",
-    "result": {
-      "candidate_id": "8c0f82ec53708e03",
-      "triage": "not_relevant",
-      "event_type": "aggregation",
-      "event_summary": "The fetched page contains only syndicated headlines and site navigation without a specific report about Casablanca Finance City.",
+      "event_summary": "Snowfall and strong gusts of wind are expected this Sunday in several provinces of Morocco.",
       "event_date": null,
       "locality": null,
       "venue": null,
       "evidence_quote": null,
-      "reason": "The page text consists only of unrelated snippets and site boilerplate rather than a full news story.",
-      "confidence": 0.95,
+      "reason": "National weather advisory regarding severe weather conditions across multiple Moroccan provinces.",
+      "confidence": 0.8,
+      "needs_location_research": true,
+      "venue_search_query": null
+    }
+  },
+  "8c0f82ec53708e03": {
+    "fingerprint": "6073a4f3b7082ff5b10557e09b53cc710d32587e95b85a951dea13262dd66684",
+    "result": {
+      "candidate_id": "8c0f82ec53708e03",
+      "triage": "maybe",
+      "event_type": "economic development",
+      "event_summary": "القطب المالي للدار البيضاء يدخل مرحلة جديدة بقيادة ياسمين أبودرار.",
+      "event_date": null,
+      "locality": "الدار البيضاء",
+      "venue": null,
+      "evidence_quote": "القطب المالي للدار البيضاء يدخل مرحلة جديدة بقيادة ياسمين أبودرار",
+      "reason": "The article text appears to be a boilerplate template rather than the full story, but the title and description indicate a local economic development in Casablanca.",
+      "confidence": 0.5,
       "needs_location_research": false,
       "venue_search_query": null
     }
   },
   "938b80f22bd0b20d": {
-    "fingerprint": "6cfd84a8a7b6b66a99fafd6a0f183091ea1fb293fe38adccfb7a84bae22fa686",
+    "fingerprint": "d246082c331a370e87eb53e9970179a5c8699a395cfbb30160e6364122cd4410",
     "result": {
       "candidate_id": "938b80f22bd0b20d",
-      "triage": "not_relevant",
-      "event_type": "aggregation",
-      "event_summary": "The fetched page contains only a list of unrelated news teasers and site template text.",
+      "triage": "maybe",
+      "event_type": "security",
+      "event_summary": "توقيف مروج محتمل للمخدرات وحجز 1570 قرصا مهلوسا بالدار البيضاء.",
       "event_date": null,
-      "locality": null,
+      "locality": "الدار البيضاء",
       "venue": null,
-      "evidence_quote": null,
-      "reason": "The article text lacks a cohesive report on the drug arrest headline, serving merely as a list of links.",
-      "confidence": 0.95,
+      "evidence_quote": "توقيف مروج محتمل للمخدرات وحجز 1570 قرصا مهلوسا بالدار البيضاء",
+      "reason": "The RSS title mentions a drug arrest in Casablanca, but the fetched page text contains unrelated snippets/boilerplates.",
+      "confidence": 0.5,
       "needs_location_research": false,
       "venue_search_query": null
     }
@@ -48121,18 +48122,18 @@
     }
   },
   "4cea3930b2e604f1": {
-    "fingerprint": "f6195ecc6f8ec26ea923d7452717bb05aa413554f74c5bd273fd5977d8e464e4",
+    "fingerprint": "db61d426b52461f1d6ad88a2ef95fb063d0ee365ec3ac5203563e810c98fc100",
     "result": {
       "candidate_id": "4cea3930b2e604f1",
-      "triage": "not_relevant",
-      "event_type": "aggregation",
-      "event_summary": "The fetched page consists only of a list of news headlines and website navigation elements.",
+      "triage": "maybe",
+      "event_type": "labor dispute",
+      "event_summary": "احتقان بقطاع الصحة بالعيون ونقابة تقرر الاحتجاج أمام وزارة الصحة بالرباط.",
       "event_date": null,
-      "locality": null,
+      "locality": "العيون",
       "venue": null,
-      "evidence_quote": null,
-      "reason": "The page fails to provide a full article text for the referenced teasers.",
-      "confidence": 0.95,
+      "evidence_quote": "احتقان بقطاع الصحة بالعيون .. نقابة تقرر الاحتجاج أمام وزارة الصحة بالرباط",
+      "reason": "Mentions health sector tension in Laayoune and a planned protest in Rabat, though the main article text is replaced by website boilerplates.",
+      "confidence": 0.5,
       "needs_location_research": false,
       "venue_search_query": null
     }
@@ -48189,18 +48190,18 @@
     }
   },
   "f27415610b7fb9c2": {
-    "fingerprint": "1df98af06fe9c1092ab982ed8f409ba8f8528e9dbf6c6fbe91763e3e0d4a632b",
+    "fingerprint": "5a6e0410c14ac93674b73fb7a6eae1f224d14139881fbd4ec9bee2cdc68351fc",
     "result": {
       "candidate_id": "f27415610b7fb9c2",
       "triage": "not_relevant",
-      "event_type": "aggregation",
-      "event_summary": "The fetched page contains only an aggregated list of general news headlines and site navigation.",
+      "event_type": "foreign affairs",
+      "event_summary": "رئيسة حكومة جبل طارق الجديدة تتحدى إسبانيا بشأن السيادة البريطانية.",
       "event_date": null,
       "locality": null,
       "venue": null,
       "evidence_quote": null,
-      "reason": "The content lacks a single substantive article text, consisting only of title snippets.",
-      "confidence": 0.95,
+      "reason": "This is a foreign news item about Gibraltar and Spain, irrelevant to local Moroccan events.",
+      "confidence": 1.0,
       "needs_location_research": false,
       "venue_search_query": null
     }
@@ -48240,19 +48241,19 @@
     }
   },
   "9298d8851f35af97": {
-    "fingerprint": "56b9359644c472c59f393c84298c754341d1ec4bfd3417ebbe2908da31f60f37",
+    "fingerprint": "88cc1b36cb058463f90e661aff77d8560460167c87dbc1c99c10c384ed42ca23",
     "result": {
       "candidate_id": "9298d8851f35af97",
-      "triage": "maybe",
-      "event_type": "news_digest",
-      "event_summary": "A news aggregator page listing various local incidents and headlines across Morocco, including security raids in Tangier.",
-      "event_date": "2026-12-18",
-      "locality": "Tangier",
+      "triage": "promising",
+      "event_type": "court",
+      "event_summary": "القاء يصدر أحكامه في قضية الاعتداء على سائق تطبيق «Toogo» بالدار البيضاء، إلى جانب رصد تقارير محلية متفرقة في طنجة وتطوان وخريبكة.",
+      "event_date": null,
+      "locality": "الدار البيضاء",
       "venue": null,
-      "evidence_quote": "طنجة.. مداهمة أمنية لعمارة مهجورة بحي علي باي",
-      "reason": "Aggregator feed containing multiple brief local news headlines; some items are plausible local news but require individual extraction.",
-      "confidence": 0.5,
-      "needs_location_research": true,
+      "evidence_quote": "القضاء يصدر أحكامه في قضية الاعتداء على سائق تطبيق «Toogo» بالدار البيضاء",
+      "reason": "تتضمن المادة أخباراً محلية متعددة أبرزها صدور حكم قضائي في الدار البيضاء، مما يجعلها ملائمة للتغطية المحلية.",
+      "confidence": 0.85,
+      "needs_location_research": false,
       "venue_search_query": null
     }
   },
@@ -48274,20 +48275,20 @@
     }
   },
   "49c100df99123670": {
-    "fingerprint": "d37a95119b443117ceb05510e283f3d32c9e17d8c1362b60d5398b2348a7cb08",
+    "fingerprint": "36ed5a58f51e56847ddecba675eda6b6c854088c321315eb6e1e83660020745a",
     "result": {
       "candidate_id": "49c100df99123670",
       "triage": "maybe",
-      "event_type": "news_digest",
-      "event_summary": "An aggregator page mentioning a local health dispensary closure in Beni Mellal alongside other national headlines.",
-      "event_date": "2026-12-18",
-      "locality": "Beni Mellal",
+      "event_type": "health",
+      "event_summary": "عنوان رئيسي يشير إلى إغلاق مستوصف ببني ملال بينما النص المستخرج يعرض عناوين إخبارية متفرقة.",
+      "event_date": null,
+      "locality": "بني ملال",
       "venue": null,
-      "evidence_quote": "إغلاق مستوصف ببني ملال",
-      "reason": "Brief headline about a dispensary closure in Beni Mellal, but the page content is primarily a general aggregator.",
+      "evidence_quote": "إغلاق مستوصف ببني ملال لأن “الطبيبة ماعجبهاش الحال”",
+      "reason": "العنوان يشير إلى حادثة محلية بخصوص مستوصف في بني ملال، لكن نص الصفحة عبارة عن شريط إخباري مختلط يتطلب تحققاً إضافياً.",
       "confidence": 0.6,
       "needs_location_research": true,
-      "venue_search_query": null
+      "venue_search_query": "مستوصف بني ملال"
     }
   },
   "94d31843ab9503c7": {
@@ -48410,20 +48411,20 @@
     }
   },
   "e47045e2311cc34b": {
-    "fingerprint": "d0a0d5a4227c28ebd03e310860b63a8d4e8ede5fd1f4f7095022505a767b32a9",
+    "fingerprint": "f2d1f7818a477c1ee943cb3e63a68e8dc52a6d441a530b8ac430f37fc590a837",
     "result": {
       "candidate_id": "e47045e2311cc34b",
       "triage": "promising",
-      "event_type": "accident/crime",
-      "event_summary": "A large truck caused the death of a man in his forties at the entrance of Douar Belakid in Targa Oued Itlil (Marrakech).",
-      "event_date": "2026-12-18",
+      "event_type": "accidents/incidents",
+      "event_summary": "تم العثور على جثة متفحمة داخل مكتب لبيع العقارات بمراكش.",
+      "event_date": null,
       "locality": "مراكش",
-      "venue": "دوار بلعكيد بواحة سيدي إبراهيم",
-      "evidence_quote": "شاحنة من الحجم الكبير تنهي حياة أربعيني بمدخل دوار بلعكيد بواحة سيدي إبراهيم",
-      "reason": "Concrete local traffic fatality incident in Marrakech.",
+      "venue": "مكتب لبيع العقارات",
+      "evidence_quote": "العثور على جثة متفحمة داخل مكتب لبيع العقارات بمراكش",
+      "reason": "خبر حول العثور على جثة متفحمة في مكتب عقارات بمراكش، وهو حدث محلي واقعي.",
       "confidence": 0.9,
-      "needs_location_research": false,
-      "venue_search_query": "دوار بلعكيد واحة سيدي إبراهيم مراكش"
+      "needs_location_research": true,
+      "venue_search_query": "مكتب لبيع العقارات مراكش"
     }
   },
   "2644d20a6508a5a9": {
@@ -48444,20 +48445,20 @@
     }
   },
   "26a1ee560b953fac": {
-    "fingerprint": "71a6fcf667e527c9b1cf61fc7d4ef57432e601854a7cea640c8e8f607276f9e7",
+    "fingerprint": "20b42aeff839fafdaf65ed3a52d55363cd1d9a5609ed570462c804e848194cea",
     "result": {
       "candidate_id": "26a1ee560b953fac",
-      "triage": "maybe",
-      "event_type": "municipal inspection / closure",
-      "event_summary": "Authorities in Tetouan closed an unauthorized potato-peeling workshop supplying local restaurants.",
+      "triage": "promising",
+      "event_type": "municipal services",
+      "event_summary": "سيتم تشييد مستشفى إقليمي ثانٍ بسلا على أنقاض سوق الجملة للخضار والفواكه.",
       "event_date": null,
-      "locality": "تطوان",
-      "venue": null,
-      "evidence_quote": "تطوان.. إغلاق محل يُشتبه في استغلاله سراً لتقشير البطاطس وتوزيعها على المطاعم",
-      "reason": "Appears in news ticker/sidebar snippet rather than full text body, but details a specific municipal action in Tetouan.",
-      "confidence": 0.7,
-      "needs_location_research": false,
-      "venue_search_query": null
+      "locality": "سلا",
+      "venue": "سوق الجملة للخضار والفواكه",
+      "evidence_quote": "مستشفى إقليمي ثانٍ سيتم تشييده بسلا على أنقاض سوق الجملة للخضار والفواكه",
+      "reason": "تطوير بنية تحتية صحية ومحلية في مدينة سلا.",
+      "confidence": 0.9,
+      "needs_location_research": true,
+      "venue_search_query": "سوق الجملة للخضار والفواكه سلا"
     }
   },
   "b46a17c5fec9fb3a": {
@@ -48512,20 +48513,20 @@
     }
   },
   "23f8820fd0ff179c": {
-    "fingerprint": "d209b38eb8a75b7dda22c6d512700616582c4e615b339f94779243b16e3fefef",
+    "fingerprint": "5336d83cb64028fd22f66c1e4b9a7498d78232d8c3ebf37027c8030953686a37",
     "result": {
       "candidate_id": "23f8820fd0ff179c",
       "triage": "promising",
-      "event_type": "police operation",
-      "event_summary": "Security services in Casablanca arrested a drug dealer in Al Rahma and seized 1,570 psychotropic pills.",
-      "event_date": "2026-12-18",
+      "event_type": "courts/public safety",
+      "event_summary": "تم توقيف مروج مخدرات بمنطقة الرحمة بالدار البيضاء وحجز 1570 قرصا مهلوسا بحوزته.",
+      "event_date": null,
       "locality": "الدار البيضاء",
       "venue": "الرحمة",
       "evidence_quote": "الدار البيضاء.. توقيف مـ.روج مخـ.درات بالرحمة وحجز 1570 قرصا مهلوسا",
-      "reason": "Concrete police arrest and drug seizure in Casablanca (Al Rahma neighborhood).",
-      "confidence": 0.95,
+      "reason": "عملية أمنية محلية موثقة لتوقيف مروج مخدرات في منطقة الرحمة بالدار البيضاء.",
+      "confidence": 0.9,
       "needs_location_research": false,
-      "venue_search_query": "الرحمة الدار البيضاء"
+      "venue_search_query": null
     }
   },
   "a68112c1e3bab409": {
@@ -48614,18 +48615,18 @@
     }
   },
   "e1c3336741ba586e": {
-    "fingerprint": "8878fc530046cdd2bd7c2b7b4f727575f457a0f46f01a194b5aea4fef6af107c",
+    "fingerprint": "e4139e639a29230a39528aad221945fd5096c691685edaa50b677d3d048d5b89",
     "result": {
       "candidate_id": "e1c3336741ba586e",
-      "triage": "not_relevant",
-      "event_type": "general_news",
-      "event_summary": "صفحة إخبارية تجميعية تتضمن عناوين متعددة ومتنوعة من مختلف المدن دون نص تفصيلي للمقال المطلوب.",
+      "triage": "maybe",
+      "event_type": "courts_public_safety",
+      "event_summary": "صدرت أحكام قضائية في قضية الاعتداء على سائق تطبيق Toogo بالدار البيضاء.",
       "event_date": null,
-      "locality": "تطوان",
+      "locality": "الدار البيضاء",
       "venue": null,
-      "evidence_quote": null,
-      "reason": "محتوى الصفحة عبارة عن شريط إخباري عناوین متفرقة وليس مقالاً إخبارياً تفصيلياً لحدث واحد.",
-      "confidence": 0.8,
+      "evidence_quote": "القضاء يصدر أحكامه في قضية الاعتداء على سائق تطبيق «Toogo» بالدار البيضاء",
+      "reason": "الصفحة عبارة عن تجميع إخباري (مقتطفات)، ولكن الخبر الرئيسي المتعلق بالدار البيضاء وتطوان وطنجة مستمد من عناوين متفرقة مما يتطلب مزيداً من التحقق من النص الكامل للأصل.",
+      "confidence": 0.5,
       "needs_location_research": false,
       "venue_search_query": null
     }
@@ -48648,18 +48649,18 @@
     }
   },
   "9b91863e226eeec5": {
-    "fingerprint": "6c559378d96820dc6bb518ce7c66874f1af1c815083f938dd8abcc17298d574e",
+    "fingerprint": "8e35210f4400c67eb6e820dd69d091acbfe60fe4044f4b0d5aebbf0eda0e7e72",
     "result": {
       "candidate_id": "9b91863e226eeec5",
-      "triage": "not_relevant",
-      "event_type": "general_news",
-      "event_summary": "صفحة تجمع عدة عناوين إخبارية متفرقة من مدن مغربية مختلفة.",
+      "triage": "maybe",
+      "event_type": "courts_public_safety",
+      "event_summary": "أصدر القضاء حكماً بالسجن لمدة سنتين في حق سائق سيارة أثار الجدل بمناوراته الاستعراضية في شوارع طنجة.",
       "event_date": null,
       "locality": "طنجة",
       "venue": null,
-      "evidence_quote": null,
-      "reason": "موقع إخباري يعرض شريطاً لعناوين متعددة ولا يتضمن المقال الكامل للحدث.",
-      "confidence": 0.8,
+      "evidence_quote": "طنجة.. سنتان حبسا لسائق «كيا بيكانتو» الذي أثار الجدل بمناوراته الاستعراضية في الشوارع",
+      "reason": "الصفحة عبارة عن تجميع إخباري (مقتطفات)، والخبر المذكور يتعلق بواقعة في طنجة لكن النص الكامل غير متوفر ضمن المقال المستخرج.",
+      "confidence": 0.5,
       "needs_location_research": false,
       "venue_search_query": null
     }
@@ -48750,20 +48751,20 @@
     }
   },
   "1d5554afc4238dd6": {
-    "fingerprint": "5f0bcb1ff13c0fd3984751f1713ca6469f6336942e4161f19e1c8b39a18e0532",
+    "fingerprint": "a44e82e6dbb0cb1b68619f24f6c13715c3f6701fcf4d2a37721e0d3794fb48aa",
     "result": {
       "candidate_id": "1d5554afc4238dd6",
-      "triage": "promising",
-      "event_type": "sports_club",
-      "event_summary": "IR Tanger continues to organize its internal affairs and expand its base of members.",
-      "event_date": "2026-12-18",
+      "triage": "not_relevant",
+      "event_type": "sports",
+      "event_summary": "مقال إخباري عام حول ترتيبات نادي اتحاد طنجة وتوسيع قاعدة منخرطيه دون تفاصيل محددة لحدث جغرافي بارز.",
+      "event_date": null,
       "locality": "طنجة",
       "venue": null,
       "evidence_quote": "اتحاد طنجة يواصل ترتيب بيته الداخلي ويتجه نحو توسيع قاعدة منخرطيه",
-      "reason": "Local sports club administrative development in Tangier.",
-      "confidence": 0.8,
-      "needs_location_research": true,
-      "venue_search_query": "نادي اتحاد طنجة طنجة"
+      "reason": "صفحة محتوى مستخرج فارغة أو ترويجية عامة لا تحتوي على تفاصيل خبر محلي كافٍ.",
+      "confidence": 0.3,
+      "needs_location_research": false,
+      "venue_search_query": null
     }
   },
   "79d410824904db41": {
@@ -48784,20 +48785,20 @@
     }
   },
   "b88513c0a2739c0a": {
-    "fingerprint": "d060825ac4833dcc9481dbe29b4f70c59d8c91b30c2aa9b9cac19974d4b8ddbd",
+    "fingerprint": "67e47632831bd4c3e93e17340c5258998d0e0eaa6ffc6c23cc06b35166f331f4",
     "result": {
       "candidate_id": "b88513c0a2739c0a",
-      "triage": "promising",
-      "event_type": "professional_election",
-      "event_summary": "Abdelkebir Tabbih was elected as the new batonnier of the Casablanca Bar Association.",
-      "event_date": "2026-12-18",
-      "locality": "الدار البيضاء",
-      "venue": "هيئة المحامين بالدار البيضاء",
-      "evidence_quote": "عبد الكبير طبيح نقيبا جديدا لهيئة المحامين بالدار البيضاء",
-      "reason": "Local professional election in Casablanca.",
+      "triage": "not_relevant",
+      "event_type": "scrap",
+      "event_summary": "صفحة إخبارية عامة تحتوي على عناوين متفرقة دون تفاصيل كافية حول حدث محلي محدد.",
+      "event_date": null,
+      "locality": null,
+      "venue": null,
+      "evidence_quote": null,
+      "reason": "المحتوى عبارة عن موجز إخباري عام وغير مرتب بخبر محلي واضح أو تفاصيل كافية.",
       "confidence": 0.9,
-      "needs_location_research": true,
-      "venue_search_query": "هيئة المحامين بالدار البيضاء"
+      "needs_location_research": false,
+      "venue_search_query": null
     }
   },
   "c209962b168a93f8": {
@@ -49158,20 +49159,20 @@
     }
   },
   "c6dbb8828926f2df": {
-    "fingerprint": "45e45522fa0e2002b52323873d4b956063219bdedf814b3b6050c43794cd44b7",
+    "fingerprint": "e4ddedc94683cbd8a630ed03936b01950dcdabeee8adbf76a5a9761f7565b07c",
     "result": {
       "candidate_id": "c6dbb8828926f2df",
       "triage": "promising",
-      "event_type": "community_event",
-      "event_summary": "جمعية أمل لمرضى اللوكيميا بجهة الدار البيضاء-سطات تنسق حملة للتبرع بالدم بالثانوية التقنية بسطات.",
-      "event_date": "2026-12-18",
-      "locality": "سطات",
-      "venue": "الثانوية التقنية بسطات",
-      "evidence_quote": "جمعية أمل لمرضى اللوكيميا بجهة الدار البيضاء–سطات تنسق حملة للتبرع بالدم بالثانوية التقنية بسطات",
-      "reason": "نشاط محلي تضامني واجتماعي بمدينة سطات.",
-      "confidence": 0.95,
+      "event_type": "economic_event",
+      "event_summary": "افتتاح المعرض الجهوي للصناعة التقليدية بمنتزه مولاي الحسن بمراكش لتعزيز الصناعة التقليدية وإنعاش الرواج الاقتصادي.",
+      "event_date": null,
+      "locality": "مراكش",
+      "venue": "منتزه مولاي الحسن",
+      "evidence_quote": "مراكش.. المعرض الجهوي للصناعة التقليدية يفتح أبوابه بمنتزه مولاي الحسن",
+      "reason": "يصف الحدث المحلي لافتتاح معرض للصناعة التقليدية بمدينة مراكش في مكان محدد.",
+      "confidence": 0.9,
       "needs_location_research": false,
-      "venue_search_query": "الثانوية التقنية سطات"
+      "venue_search_query": "منتزه مولاي الحسن مراكش"
     }
   },
   "64932924c87d06b6": {
@@ -49328,20 +49329,20 @@
     }
   },
   "69f3b6d3e9edd4d4": {
-    "fingerprint": "545f396fa90297fd0c928b51a977bfb612fa85d225b1bc97662a649e1c9290e1",
+    "fingerprint": "a9b2aef6c1eae871e7e4e5c635180709a57d798da72dcf57bc4d9fdb775489f6",
     "result": {
       "candidate_id": "69f3b6d3e9edd4d4",
       "triage": "maybe",
-      "event_type": "business_development",
-      "event_summary": "A new Ritz-Carlton hotel featuring 153 units is planned to open in Marrakech before the end of 2027.",
-      "event_date": "2027-12-31",
+      "event_type": "local economy",
+      "event_summary": "A new Ritz-Carlton hotel with 153 units is planned for opening in Marrakech before the end of 2027.",
+      "event_date": null,
       "locality": "مراكش",
       "venue": null,
       "evidence_quote": "«ريتز-كارلتون» جديد بمراكش: 153 وحدة وافتتاح قبل نهاية 2027",
-      "reason": "The page text is a site-wide aggregator, but the headline announces a specific real estate/tourism project development in Marrakech.",
-      "confidence": 0.5,
+      "reason": "Real estate/tourism development project in Marrakech, but page text is syndicated generic boilerplate.",
+      "confidence": 0.6,
       "needs_location_research": true,
-      "venue_search_query": "ريتز كارلتون مراكش"
+      "venue_search_query": null
     }
   },
   "784b056ab8f2139c": {
@@ -49362,20 +49363,20 @@
     }
   },
   "837b47847b4b410f": {
-    "fingerprint": "1e62829f89678493bdcd5faac4a11a2475d210f925dcfbedb135d0a1d578ff5e",
+    "fingerprint": "90c0f0e486ba3813fb73cca210ea36d860cac862a0fc59bf7225719ba1f26ee0",
     "result": {
       "candidate_id": "837b47847b4b410f",
       "triage": "promising",
       "event_type": "sports",
-      "event_summary": "Maghreb Fassi coach Amine El Karma expressed confidence ahead of the CAF Champions League match against Horoya Conakry to be played at the Honorary Stadium in Meknes.",
+      "event_summary": "المغرب الرياضي الفاسي يستضيف فريق حوريا كوناكري الغيني على أرضية الملعب الشرفي بمكناس لحساب الجولة الثالثة من دور مجموعات دوري أبطال إفريقيا.",
       "event_date": "2026-12-19",
-      "locality": "Meknes",
+      "locality": "مكناس",
       "venue": "الملعب الشرفي بمكناس",
-      "evidence_quote": "الملعب الشرفي بمكناس",
-      "reason": "Concrete local sports news involving a Moroccan football club playing an international match at a specific venue in Meknes.",
+      "evidence_quote": "الملعب الشرفي بمكناس، لحساب الجولة الثالثة من دور مجموعات دوري أبطال إفريقيا",
+      "reason": "خبر رياضي محلي يخص مقابلة إفريقية لنادي المغرب الفاسي بمدينة مكناس.",
       "confidence": 0.95,
       "needs_location_research": false,
-      "venue_search_query": "الملعب الشرفي بمكناس Meknes"
+      "venue_search_query": "الملعب الشرفي مكناس"
     }
   },
   "9d003f0ee8b5eaea": {
@@ -49429,20 +49430,20 @@
     }
   },
   "35f7ffa21a63dff7": {
-    "fingerprint": "6b75632f3d9e071679c681b9090ca2ee1a6bba36da702896e14a1b21b3e3df3b",
+    "fingerprint": "2deb6df999379e89f7fb10721425b7c1bb200ed60737b344755f882a06a44049",
     "result": {
       "candidate_id": "35f7ffa21a63dff7",
-      "triage": "not_relevant",
-      "event_type": "aggregation_page",
-      "event_summary": "This page is an automated news aggregator containing only unrelated sidebar headlines without the main article text.",
+      "triage": "promising",
+      "event_type": "health campaign",
+      "event_summary": "جمعية أمل لمرضى اللوكيميا بجهة الدار البيضاء-سطات تنسق حملة للتبرع بالدم بالثانوية التقنية بسطات.",
       "event_date": null,
-      "locality": null,
-      "venue": null,
-      "evidence_quote": null,
-      "reason": "The scraped page text does not contain the article body described in the title/description, only unrelated site headlines and boilerplate.",
-      "confidence": 1.0,
+      "locality": "سطات",
+      "venue": "الثانوية التقنية بسطات",
+      "evidence_quote": "حملة للتبرع بالدم بالثانوية التنية بسطات",
+      "reason": "حملة تبرع بالدم منظمة في مؤسسة تعليمية محلية بسطات.",
+      "confidence": 0.95,
       "needs_location_research": false,
-      "venue_search_query": null
+      "venue_search_query": "الثانوية التقنية سطات"
     }
   },
   "079fc282a3519e43": {
@@ -49528,6 +49529,1453 @@
       "confidence": 0.95,
       "needs_location_research": true,
       "venue_search_query": "Mzab satellite school Taounate"
+    }
+  },
+  "be3f568a35017354": {
+    "fingerprint": "100b4cae08cebd4c8a5830a2b94b15bab8ef582d71a101ccacf3ed4c52d7af3a",
+    "result": {
+      "candidate_id": "be3f568a35017354",
+      "triage": "promising",
+      "event_type": "agricultural trade agreement",
+      "event_summary": "The British and Moroccan governments agreed to increase quotas for Moroccan tomato and fresh cucumber exports and eliminate tariffs.",
+      "event_date": "2026-12-19",
+      "locality": "المغرب",
+      "venue": null,
+      "evidence_quote": "اتفقت الحكومتان البريطانية والمغربية على زيادة حصة صادرات الطماطم المغربية إلى 140 طنّا",
+      "reason": "Covers a significant bilateral agricultural trade development involving Morocco.",
+      "confidence": 0.9,
+      "needs_location_research": false,
+      "venue_search_query": null
+    }
+  },
+  "0604c777874778af": {
+    "fingerprint": "4f1cf8e80c2d6bbbe4ffcb30a355b7eaaae072172d1901587cdea2f07a3ec3d0",
+    "result": {
+      "candidate_id": "0604c777874778af",
+      "triage": "maybe",
+      "event_type": "news aggregator",
+      "event_summary": "An aggregator page containing multiple headlines on local Moroccan developments and court cases.",
+      "event_date": null,
+      "locality": null,
+      "venue": null,
+      "evidence_quote": null,
+      "reason": "This is an aggregator landing page with multiple unrelated snippets, making direct verification of a single primary event challenging without parsing specific items.",
+      "confidence": 0.4,
+      "needs_location_research": true,
+      "venue_search_query": null
+    }
+  },
+  "73cc21df3d5ead57": {
+    "fingerprint": "059527198b44f819b8d7430cd776a6213215da280dc5d64ee4dede3ae7caa02c",
+    "result": {
+      "candidate_id": "73cc21df3d5ead57",
+      "triage": "promising",
+      "event_type": "football match",
+      "event_summary": "Maghreb Fès hosts Guinea's Horoya Conakry at the Honorary Stadium in Meknes for the CAF Champions League group stage.",
+      "event_date": "2026-12-19",
+      "locality": "مكناس",
+      "venue": "الملعب الشرفي بمدينة مكناس",
+      "evidence_quote": "يستضيف فريق المغرب الفاسي المغربي نظيره حوريا كوناكري الغيني، في التاسعة مساء السبت، على الملعب الشرفي بمدينة مكناس",
+      "reason": "Describes a concrete upcoming local sports event in Morocco with a specified venue and date.",
+      "confidence": 1.0,
+      "needs_location_research": false,
+      "venue_search_query": "الملعب الشرفي مكناس"
+    }
+  },
+  "3aced0efa57e9bf7": {
+    "fingerprint": "09b894528e78fa5c6a4b64d2b47839caf2380c3d0342bdde5d2fc1f5cea39d33",
+    "result": {
+      "candidate_id": "3aced0efa57e9bf7",
+      "triage": "maybe",
+      "event_type": "news aggregator",
+      "event_summary": "An aggregator page listing various headlines including a court ruling in Marrakesh and municipal updates.",
+      "event_date": null,
+      "locality": null,
+      "venue": null,
+      "evidence_quote": null,
+      "reason": "Acts as a news feed index rather than a single dedicated article text.",
+      "confidence": 0.4,
+      "needs_location_research": true,
+      "venue_search_query": null
+    }
+  },
+  "0d2b819bc438032c": {
+    "fingerprint": "dec336b53234f85a4f868ae362603e11b99ea48e838940343a4f56d336548156",
+    "result": {
+      "candidate_id": "0d2b819bc438032c",
+      "triage": "not_relevant",
+      "event_type": "fetch error",
+      "event_summary": "Page fetch failed with 403 Forbidden.",
+      "event_date": null,
+      "locality": null,
+      "venue": null,
+      "evidence_quote": null,
+      "reason": "The page could not be retrieved due to a 403 Forbidden HTTP error.",
+      "confidence": 1.0,
+      "needs_location_research": false,
+      "venue_search_query": null
+    }
+  },
+  "9ca29b39463ed0c4": {
+    "fingerprint": "ad433ca00cab502e91651fd00fce7cf8cdd0d49f602f69a42a28d872528840c2",
+    "result": {
+      "candidate_id": "9ca29b39463ed0c4",
+      "triage": "not_relevant",
+      "event_type": "fetch error",
+      "event_summary": "Page fetch failed with 403 Forbidden.",
+      "event_date": null,
+      "locality": null,
+      "venue": null,
+      "evidence_quote": null,
+      "reason": "The page could not be retrieved due to a 403 Forbidden HTTP error.",
+      "confidence": 1.0,
+      "needs_location_research": false,
+      "venue_search_query": null
+    }
+  },
+  "30f60fedb6f4c34d": {
+    "fingerprint": "04672a9b63dbd5538ea58bc2a6f2b0f403cd1c5700bd1e8b5e03c9093f549d44",
+    "result": {
+      "candidate_id": "30f60fedb6f4c34d",
+      "triage": "maybe",
+      "event_type": "news aggregator",
+      "event_summary": "An aggregator page detailing local news briefs such as a regional olive exhibition opening in Guercif.",
+      "event_date": null,
+      "locality": "جرسيف",
+      "venue": null,
+      "evidence_quote": "جرسيف: افتتاح النسخة السادسة من المعرض الجهوي للزيتون",
+      "reason": "Contains snippets of local news but lacks a full dedicated article body, though mentions specific localities like Guercif and Taza.",
+      "confidence": 0.5,
+      "needs_location_research": true,
+      "venue_search_query": null
+    }
+  },
+  "4b29e5463f7dc58e": {
+    "fingerprint": "f5fe2148d0d1ccae8bae46dd118a9e079e36c9c9defba2cea5f8b0b3695bbc12",
+    "result": {
+      "candidate_id": "4b29e5463f7dc58e",
+      "triage": "maybe",
+      "event_type": "news aggregator",
+      "event_summary": "An aggregator page displaying various Moroccan headlines concerning sports support and judicial updates.",
+      "event_date": null,
+      "locality": null,
+      "venue": null,
+      "evidence_quote": null,
+      "reason": "Serves as an index page for multiple news items rather than a single coherent local event report.",
+      "confidence": 0.4,
+      "needs_location_research": true,
+      "venue_search_query": null
+    }
+  },
+  "d45e19ca2826652f": {
+    "fingerprint": "12cfc17615650e525cd758f766f9cba28762877f382a9153b90ab0a6f8637fdf",
+    "result": {
+      "candidate_id": "d45e19ca2826652f",
+      "triage": "promising",
+      "event_type": "arrest",
+      "event_summary": "Thai authorities arrested a 26-year-old Moroccan national in Chonburi province pursuant to an Interpol red notice for cyber offenses.",
+      "event_date": "2026-12-14",
+      "locality": "طنجة",
+      "venue": null,
+      "evidence_quote": "الأبحاث التي باشرتها السلطات المغربية قادت إلى رصد أنشطة مشبوهة داخل شقة بمدينة طنجة",
+      "reason": "Reports on an international arrest linked to a Moroccan investigation and suspect from Tangier.",
+      "confidence": 0.8,
+      "needs_location_research": true,
+      "venue_search_query": null
+    }
+  },
+  "16cc2428be23dced": {
+    "fingerprint": "6142e691e7c91bf6a91f4f5821eb1483f7da375f8d95fd86bad05635811bbf2d",
+    "result": {
+      "candidate_id": "16cc2428be23dced",
+      "triage": "promising",
+      "event_type": "municipal council meeting",
+      "event_summary": "Fez municipal council faced sharp criticism from the opposition during an extraordinary session over a proposed 50,000 dirham cinematic subsidy.",
+      "event_date": "2026-12-18",
+      "locality": "فاس",
+      "venue": null,
+      "evidence_quote": "جدل واسع داخل الدورة الاستثنائية لمجلس جماعة فاس بسبب مقترح تخصيص 50 مليون سنتيم لدعم مشروع سينمائي",
+      "reason": "Details a concrete local municipal controversy and council session in Fez.",
+      "confidence": 0.9,
+      "needs_location_research": true,
+      "venue_search_query": null
+    }
+  },
+  "684fe2cd69fad9b3": {
+    "fingerprint": "5201eac1edfcc07bed26ffa72afdde78c45974ecb7f1c59f077361a6515167ea",
+    "result": {
+      "candidate_id": "684fe2cd69fad9b3",
+      "triage": "promising",
+      "event_type": "defense cooperation",
+      "event_summary": "Morocco and the United States are testing defense technologies at a new center in Tan-Tan.",
+      "event_date": "2026-12-18",
+      "locality": "Tan-Tan",
+      "venue": null,
+      "evidence_quote": "المغرب وأمريكا يختبران تكنولوجيات الدفاع في طانطان",
+      "reason": "Reports on bilateral defense testing in Tan-Tan, fitting local public infrastructure/affairs.",
+      "confidence": 0.8,
+      "needs_location_research": true,
+      "venue_search_query": "مركز الدفاع طانطان"
+    }
+  },
+  "e3577441604ebd23": {
+    "fingerprint": "8e12d5ceb15ba51220d5f4e918c949316d57aaa0b9195afa71ba47071c48d0e8",
+    "result": {
+      "candidate_id": "e3577441604ebd23",
+      "triage": "promising",
+      "event_type": "tax and customs policy",
+      "event_summary": "New fiscal and customs measures are announced to support the preparation for the 2030 World Cup in Morocco.",
+      "event_date": "2026-12-18",
+      "locality": "Morocco",
+      "venue": null,
+      "evidence_quote": "تدابير جبائية وجمركية جديدة لمواكبة تنظيم كأس العالم 2030 بالمغرب",
+      "reason": "National policy development with strong local and regional relevance for the World Cup.",
+      "confidence": 0.7,
+      "needs_location_research": false,
+      "venue_search_query": null
+    }
+  },
+  "493915f20bd5c043": {
+    "fingerprint": "347a0e02f2ffcdde5af4a06a626ead0fa62c49ddb3d789ea2913b72e3d2a6198",
+    "result": {
+      "candidate_id": "493915f20bd5c043",
+      "triage": "maybe",
+      "event_type": "industrial development",
+      "event_summary": "A tour inside the Bensouda textile factory in Fez expected to provide over 7,000 jobs.",
+      "event_date": "2026-12-18",
+      "locality": "Fez",
+      "venue": "مصنع النسيج ببنسودة",
+      "evidence_quote": "مصنع النسيج ببنسودة في فاس",
+      "reason": "Page fetch succeeded but article text appears to be boilerplate comments rather than the full news body, though locality and subject are clear.",
+      "confidence": 0.6,
+      "needs_location_research": true,
+      "venue_search_query": "مصنع النسيج بنسودة فاس"
+    }
+  },
+  "54fbf31fec4ed967": {
+    "fingerprint": "3d482579841d49211c6509cef718c5d9b390e2f224d7ce4933f481b2d12ffdf1",
+    "result": {
+      "candidate_id": "54fbf31fec4ed967",
+      "triage": "promising",
+      "event_type": "trade agreement",
+      "event_summary": "Morocco and Britain agree in principle to expand customs privileges for agricultural products.",
+      "event_date": "2026-12-18",
+      "locality": "Morocco",
+      "venue": null,
+      "evidence_quote": "المغرب وبريطانيا يتفقان مبدئيا على توسيع الامتيازات الجمركية للمنتجات الفلاحية",
+      "reason": "Bilateral trade agreement impacting Moroccan agricultural exporters.",
+      "confidence": 0.7,
+      "needs_location_research": false,
+      "venue_search_query": null
+    }
+  },
+  "cee7f53cfb4effa4": {
+    "fingerprint": "7f7a82ea9af7d89f53367f4009d0e824a440ffcfa202472a281a1a67c277dd6f",
+    "result": {
+      "candidate_id": "cee7f53cfb4effa4",
+      "triage": "promising",
+      "event_type": "transport protest",
+      "event_summary": "A controversial decision at the Tanger Med port threatens the livelihoods of hundreds of transporters and sparks anger.",
+      "event_date": "2026-12-18",
+      "locality": "Tangier",
+      "venue": "طنجة المتوسط",
+      "evidence_quote": "طنجة المتوسط.. قرار مجحف يهدد أرزاق مئات الناقلين ويثير موجة غضب",
+      "reason": "Covers local economic/transportation dispute at Tanger Med port.",
+      "confidence": 0.9,
+      "needs_location_research": true,
+      "venue_search_query": "ميناء طنجة المتوسط"
+    }
+  },
+  "8c90b8d4cfed2b86": {
+    "fingerprint": "7da82e1c4eae99088ad1793f3207a7326afc2181ad6ef9b6147cc2150f6ee22f",
+    "result": {
+      "candidate_id": "8c90b8d4cfed2b86",
+      "triage": "not_relevant",
+      "event_type": "foreign politics",
+      "event_summary": "Spanish People's Party leader Alberto Núñez Feijóo demands Prime Minister Pedro Sánchez reveal details of understandings with Rabat.",
+      "event_date": "2026-12-18",
+      "locality": "Madrid",
+      "venue": null,
+      "evidence_quote": "طالب ألبرتو نونيز فيخو، زعيم الحزب الشعبي الإسباني، رئيس الحكومة بيدرو سانشيز بالكشف عن تفاصيل التفاهمات مع الرباط",
+      "reason": "Focuses on domestic Spanish political debate regarding foreign relations.",
+      "confidence": 0.9,
+      "needs_location_research": false,
+      "venue_search_query": null
+    }
+  },
+  "9f7c7fd424d332e5": {
+    "fingerprint": "7b7832f4853eae505669780f44eb8b51a50eb572f97b95d03780e9fb3f9e0431",
+    "result": {
+      "candidate_id": "9f7c7fd424d332e5",
+      "triage": "promising",
+      "event_type": "law enforcement",
+      "event_summary": "Marrakech security forces arrest a suspect involved in trafficking a new dangerous drug known as 'Tamper'.",
+      "event_date": "2026-12-18",
+      "locality": "Marrakech",
+      "venue": null,
+      "evidence_quote": "امن مراكش يطيح بمروج “التامبر” الخطير",
+      "reason": "Local police arrest regarding drug trafficking in Marrakech.",
+      "confidence": 0.9,
+      "needs_location_research": false,
+      "venue_search_query": null
+    }
+  },
+  "03e0d2fd137a8dcd": {
+    "fingerprint": "96e3815755747b92f141533e2d1da5770d50961c00c991bcc1cdd7d16c9498e3",
+    "result": {
+      "candidate_id": "03e0d2fd137a8dcd",
+      "triage": "promising",
+      "event_type": "tourism development",
+      "event_summary": "The Marrakech-Safi region adopted a new tourism development roadmap for 2027-2032 to join the world's top 30 tourism destinations.",
+      "event_date": "2026-12-18",
+      "locality": "Marrakech",
+      "venue": null,
+      "evidence_quote": "The Marrakech-Safi region has adopted a new roadmap for tourism development covering the 2027-2032 period.",
+      "reason": "Regional municipal and tourism development initiative.",
+      "confidence": 0.9,
+      "needs_location_research": false,
+      "venue_search_query": null
+    }
+  },
+  "dc80a360e5f00bbe": {
+    "fingerprint": "1af02f98733815a0fdb764df8666d9b75d9a38df066633a5c6d3915353e010bb",
+    "result": {
+      "candidate_id": "dc80a360e5f00bbe",
+      "triage": "promising",
+      "event_type": "corporate governance",
+      "event_summary": "Maghreb Arabe Presse (MAP) holds its 41st board of directors meeting.",
+      "event_date": "2026-12-18",
+      "locality": "Morocco",
+      "venue": null,
+      "evidence_quote": "وكالة المغرب العربي للأنباء تعقد مجلسها الإداري الحادي والأربعين",
+      "reason": "Official institutional board meeting of the national news agency.",
+      "confidence": 0.8,
+      "needs_location_research": false,
+      "venue_search_query": null
+    }
+  },
+  "2772b77c0792c5af": {
+    "fingerprint": "2396e1e2f6286ec61e2af6374251022ee0bfb7f9640a4e8272ac53f2041c6505",
+    "result": {
+      "candidate_id": "2772b77c0792c5af",
+      "triage": "not_relevant",
+      "event_type": "aggregation",
+      "event_summary": "This is an automated news aggregator page containing mixed headlines from various regions in Morocco.",
+      "event_date": null,
+      "locality": null,
+      "venue": null,
+      "evidence_quote": null,
+      "reason": "Aggregator or feed page with unrelated multiple headlines.",
+      "confidence": 1.0,
+      "needs_location_research": false,
+      "venue_search_query": null
+    }
+  },
+  "3dcb963c2208a295": {
+    "fingerprint": "d3cbcb82107a4720f3ff3303812fdcce68b859317689681910964445a609ef38",
+    "result": {
+      "candidate_id": "3dcb963c2208a295",
+      "triage": "not_relevant",
+      "event_type": "sports",
+      "event_summary": "A statement by MAS Fes football player Salahdine Ghadamsi regarding upcoming matches and fans.",
+      "event_date": null,
+      "locality": "فاس",
+      "venue": null,
+      "evidence_quote": null,
+      "reason": "Player interview/commentary rather than a concrete local news event.",
+      "confidence": 0.8,
+      "needs_location_research": false,
+      "venue_search_query": null
+    }
+  },
+  "7a092f635e3ae789": {
+    "fingerprint": "8e150be03e80f3fe8f6d2956a1e2be4bc18a46d08ab3543ed6a2f30423091907",
+    "result": {
+      "candidate_id": "7a092f635e3ae789",
+      "triage": "promising",
+      "event_type": "sports",
+      "event_name": "تتويج الجامعة الملكية المغربية لكرة القدم بجائزتين عربيتين",
+      "event_summary": "The Royal Moroccan Football Federation was awarded two Arab sports culture awards in Cairo for achievements during 2025.",
+      "event_date": "2026-12-18",
+      "locality": "القاهرة",
+      "venue": null,
+      "evidence_quote": "توجت الجامعة الملكية المغربية لكرة القدم بجائزتين من الاتحاد العربي للثقافة الرياضية، خلال حفل احتضنته العاصمة المصرية القاهرة، اليوم الجمعة 18 دجنبر 2026",
+      "reason": "Concrete award event involving a Moroccan public sports institution, though held abroad.",
+      "confidence": 0.9,
+      "needs_location_research": false,
+      "venue_search_query": null
+    }
+  },
+  "465f3a3eda2ef753": {
+    "fingerprint": "990db78ecf142d43900469d0a7ff1586c2a1ba3b7e6f9104936bbc5d6556ad66",
+    "result": {
+      "candidate_id": "465f3a3eda2ef753",
+      "triage": "promising",
+      "event_type": "sports",
+      "event_name": "مباراة المغرب الفاسي ضد حوريا كوناكري",
+      "event_summary": "MAS Fes hosts Guinea's Horoya Conakry at the Honorary Stadium in Meknes for the CAF Champions League group stage.",
+      "event_date": "2026-12-19",
+      "locality": "مكناس",
+      "venue": "الملعب الشرفي بمكناس",
+      "evidence_quote": "الملعب الشرفي بمكناس، الذي يستضيف مواجهة المغرب الفاسي المغربي وضيفه حوريا كوناكري الغيني، السبت 19 كانون الأول/ديسمبر 2026",
+      "reason": "Concrete upcoming local sports match event with explicit venue and date.",
+      "confidence": 1.0,
+      "needs_location_research": false,
+      "venue_search_query": "الملعب الشرفي مكناس"
+    }
+  },
+  "8d28ab38ba57b8ec": {
+    "fingerprint": "174d7e173ba9bb10eadbd17b134b2880270fe692731c2b99936d1a1fefcf6815",
+    "result": {
+      "candidate_id": "8d28ab38ba57b8ec",
+      "triage": "promising",
+      "event_type": "infrastructure",
+      "event_name": "المصادقة على مشروع تعزيز إنتاج مياه الشرب بالمغرب",
+      "event_summary": "The European Investment Bank approved a project on December 15, 2026, to strengthen Morocco's drinking water production led by ONEE.",
+      "event_date": "2026-12-15",
+      "locality": null,
+      "venue": null,
+      "evidence_quote": "The European Investment Bank approved a project on December 15, 2026, to strengthen Morocco’s drinking water production.",
+      "reason": "Major national infrastructure project approval with concrete financing and institutional backing.",
+      "confidence": 0.9,
+      "needs_location_research": false,
+      "venue_search_query": null
+    }
+  },
+  "406936188c45f975": {
+    "fingerprint": "1ee81962381f28d19a4856e48fec3829e99007104ba09ff1b40b57034323741c",
+    "result": {
+      "candidate_id": "406936188c45f975",
+      "triage": "promising",
+      "event_type": "public_services",
+      "event_name": "إطلاق بوابة خدمات للنيابة العامة",
+      "event_summary": "Morocco's Public Prosecution Presidency launched the Khadamat portal on Friday, December 18, 2026, allowing citizens to submit and track requests online.",
+      "event_date": "2026-12-18",
+      "locality": null,
+      "venue": null,
+      "evidence_quote": "Morocco’s Public Prosecution Presidency launched Khadamat on Friday, December 18, 2026.",
+      "reason": "Concrete public administration and e-services launch event.",
+      "confidence": 0.95,
+      "needs_location_research": false,
+      "venue_search_query": null
+    }
+  },
+  "c4d057321a34c7b8": {
+    "fingerprint": "7a35b9ce36f79002492a5eebbaad4996796c02fbdc8ca6cbb82281cc15d7a776",
+    "result": {
+      "candidate_id": "c4d057321a34c7b8",
+      "triage": "not_relevant",
+      "event_type": "aggregation",
+      "event_summary": "An automated news aggregation page with mixed unrelated headlines.",
+      "event_date": null,
+      "locality": null,
+      "venue": null,
+      "evidence_quote": null,
+      "reason": "Page fetch content does not match the requested specific article text or is a general news aggregator stub.",
+      "confidence": 0.9,
+      "needs_location_research": false,
+      "venue_search_query": null
+    }
+  },
+  "fbe3062452d53dbd": {
+    "fingerprint": "4ad38be97362b7194916b541f628fa83bb2e62c93ceab37f67b457766e803d5b",
+    "result": {
+      "candidate_id": "fbe3062452d53dbd",
+      "triage": "promising",
+      "event_type": "economic_conference",
+      "event_date": "2026-12-18",
+      "locality": "Kenitra",
+      "venue": null,
+      "evidence_quote": "Kenitra – Morocco is seeking to expand its economic partnership with India by attracting new investments... Speaking at the opening of the 2026 Bharat-Arab Business Conclave on Friday",
+      "reason": "Reports on the Bharat-Arab Business Conclave held in Kenitra with government officials discussing joint investments.",
+      "confidence": 0.9,
+      "needs_location_research": true,
+      "venue_search_query": "Bharat-Arab Business Conclave Kenitra"
+    }
+  },
+  "2296f6f922123de7": {
+    "fingerprint": "7565f465b4da42e54bd5f3e25f6457130089a86b7b4062af445b97d72b89bef4",
+    "result": {
+      "candidate_id": "2296f6f922123de7",
+      "triage": "promising",
+      "event_type": "sports_legal_dispute",
+      "event_date": "2026-12-18",
+      "locality": "Rabat",
+      "venue": null,
+      "evidence_quote": "لجنة الطعون التابعة للمجلس الدولي للتحكيم الرياضي «إيكاس» رفض طلب المغرب استبعاد المحكم الألماني أولريش هاس",
+      "reason": "Covers a significant sports arbitration decision involving the Moroccan Football Federation and CAS regarding the 2025 Africa Cup of Nations.",
+      "confidence": 0.9,
+      "needs_location_research": false,
+      "venue_search_query": null
+    }
+  },
+  "9cbcee6cb4f56ec4": {
+    "fingerprint": "6d174bbe76fc95c2fa81eecbe2c7973641083738f819189a650e92e6d82cd472",
+    "result": {
+      "candidate_id": "9cbcee6cb4f56ec4",
+      "triage": "promising",
+      "event_type": "transport_regulation",
+      "event_date": "2026-12-18",
+      "locality": null,
+      "venue": null,
+      "evidence_quote": "أعلنت وزارة النقل واللوجستيك عن اعتماد إجراءات جديدة تهم المراقبة التقنية للمركبات المستعملة في نشاط النقل السياحي",
+      "reason": "Details a new ministerial circular regarding the periodic technical inspection of tourist transport vehicles in Morocco.",
+      "confidence": 0.9,
+      "needs_location_research": true,
+      "venue_search_query": "وزارة النقل واللوجستيك الرباط"
+    }
+  },
+  "e6241e3ec64ac8c9": {
+    "fingerprint": "087e8666887fea60d0e323ac0a19aa3033ee5bf6f0731230a415a0fbec18cfff",
+    "result": {
+      "candidate_id": "e6241e3ec64ac8c9",
+      "triage": "promising",
+      "event_type": "transport incident",
+      "event_summary": "Un vol easyJet reliant Marrakech à Hambourg a été dérouté vers Lyon en raison d'un problème impliquant un membre d'équipage.",
+      "event_date": "2026-12-18",
+      "locality": "Marrakech",
+      "venue": null,
+      "evidence_quote": "Un avion easyJet Marrakech - Hambourg dérouté vers Lyon",
+      "reason": "Involves a flight departing from Marrakech with an en-route incident, relevant to local aviation and transport news.",
+      "confidence": 0.8,
+      "needs_location_research": false,
+      "venue_search_query": null
+    }
+  },
+  "a8b8425cd6a19ea6": {
+    "fingerprint": "2ae752819ffc145aa405c32195181cdd5b023b51698a12390e7cde7342d6cbff",
+    "result": {
+      "candidate_id": "a8b8425cd6a19ea6",
+      "triage": "not_relevant",
+      "event_type": "foreign politics",
+      "event_summary": "La police espagnole a perquisitionné le siège du parti Vox à Madrid dans le cadre d'une enquête pour corruption financière.",
+      "event_date": "2026-12-18",
+      "locality": "Madrid",
+      "venue": null,
+      "evidence_quote": "داهمت الشرطة، الخميس، مقره المركزي بالعاصمة مدريد",
+      "reason": "Foreign political news concerning Spain without a direct connection to local Moroccan public affairs or events.",
+      "confidence": 1.0,
+      "needs_location_research": false,
+      "venue_search_query": null
+    }
+  },
+  "6463e6b03ff4430f": {
+    "fingerprint": "f5b8cfff136df4344c201a62695b0416249975d47bec55b92e778a8300540f82",
+    "result": {
+      "candidate_id": "6463e6b03ff4430f",
+      "triage": "promising",
+      "event_type": "security",
+      "event_summary": "Security services in Casablanca arrested a drug dealer in Al Rahma and seized 1,570 psychotropic tablets.",
+      "event_date": null,
+      "locality": "الدار البيضاء",
+      "venue": "الرحمة",
+      "evidence_quote": "الدار البيضاء.. توقيف مـ.روج مخـ.درات بالرحمة وحجز 1570 قرصا مهلوسا",
+      "reason": "Describes a specific local police arrest and drug seizure in Casablanca.",
+      "confidence": 0.9,
+      "needs_location_research": false,
+      "venue_search_query": "الرحمة الدار البيضاء"
+    }
+  },
+  "bcadd815679a6d7f": {
+    "fingerprint": "ed8f1fe85c1eb18abd4812f38da1fc79749601ce164800adb67282b087fc1f73",
+    "result": {
+      "candidate_id": "bcadd815679a6d7f",
+      "triage": "maybe",
+      "event_type": "environment",
+      "event_summary": "Residents in Taza / Beni Frassen suffered from three days of indiscriminate waste burning, raising public health concerns regarding local management.",
+      "event_date": null,
+      "locality": "تازة",
+      "venue": "بني فراسن",
+      "evidence_quote": "تازة/بني فراسن: ثلاثة أيام من الحرق العشوائي للنفايات",
+      "reason": "RSS title indicates a local environmental and governance issue, but the page fetch failed so details are limited.",
+      "confidence": 0.5,
+      "needs_location_research": true,
+      "venue_search_query": "بني فراسن تازة"
+    }
+  },
+  "1d18e30ebb8440f4": {
+    "fingerprint": "1deb5f6d83e85e864d580169833ec0538a1ca82a8d63c0398b6fc9f81d77a618",
+    "result": {
+      "candidate_id": "1d18e30ebb8440f4",
+      "triage": "promising",
+      "event_type": "sports",
+      "event_summary": "Morocco bid to host the 2030 World Cup draw at the Royal Theatre in Rabat and the tournament final at the upcoming Hassan II Grand Stadium near Casablanca.",
+      "event_date": null,
+      "locality": "الرباط",
+      "venue": "المسرح الملكي",
+      "evidence_quote": "At the heart of the Moroccan bid sits the Royal Theatre in Rabat, one of the capital's architectural masterpieces.",
+      "reason": "Reports on concrete local infrastructure (Royal Theatre in Rabat and Hassan II Grand Stadium near Casablanca) in the context of the 2030 World Cup bids.",
+      "confidence": 0.95,
+      "needs_location_research": false,
+      "venue_search_query": "المسرح الملكي الرباط"
+    }
+  },
+  "3a8bb68d6a2e7f85": {
+    "fingerprint": "65de9756be8151c2ec5dfe7d8b75094ada8275667ad35e9ed0efb470ec542c0f",
+    "result": {
+      "candidate_id": "3a8bb68d6a2e7f85",
+      "triage": "maybe",
+      "event_type": "cultural_event",
+      "event_summary": "Le Douar is organizing a New Year's Eve celebration centered around Moroccan heritage in Marrakech.",
+      "event_date": null,
+      "locality": "Marrakech",
+      "venue": null,
+      "evidence_quote": "Marrakech : Le Douar organise un réveillon autour du patrimoine marocain",
+      "reason": "Page fetch failed with 403 Forbidden, but the RSS title and snippet clearly indicate a local cultural event in Marrakech.",
+      "confidence": 0.6,
+      "needs_location_research": true,
+      "venue_search_query": "Le Douar Marrakech"
+    }
+  },
+  "26f2fcc0491c8630": {
+    "fingerprint": "fe351d899cbbd2394e91ec715e7f98c9d7ce730a78c453b25c997c0c42eda478",
+    "result": {
+      "candidate_id": "26f2fcc0491c8630",
+      "triage": "promising",
+      "event_type": "crime",
+      "event_summary": "Dar Taliba in Al Hoceima was broken into and belongings of female students were stolen.",
+      "event_date": "2026-12-18",
+      "locality": "الحسيمة",
+      "venue": "دار الطالبة",
+      "evidence_quote": "الحسيمة.. اقتحام دار الطالبة وسرقة أغراض التلميذات",
+      "reason": "Reports a concrete local security incident at a student dormitory in Al Hoceima, though the page fetch failed due to rate limiting, the title clearly states the event.",
+      "confidence": 0.8,
+      "needs_location_research": true,
+      "venue_search_query": "دار الطالبة الحسيمة"
+    }
+  },
+  "b9ac4d9543d593ea": {
+    "fingerprint": "9a4c6009323e00c192757da86643844fe944fc1c3dc90e44cd464b27bb55b68b",
+    "result": {
+      "candidate_id": "b9ac4d9543d593ea",
+      "triage": "promising",
+      "event_type": "weather",
+      "event_summary": "Heavy snowfall covered mountainous areas across Azilal province, prompting authorities to declare a state of high alert.",
+      "event_date": "2026-12-18",
+      "locality": "أزيلال",
+      "venue": null,
+      "evidence_quote": "شهدت مجموعة من المناطق الجبلية التابعة لإقليم أزيلال، اليوم الجمعة، تساقطات ثلجية مهمة",
+      "reason": "Describes concrete weather developments and emergency response actions in Azilal province.",
+      "confidence": 0.95,
+      "needs_location_research": false,
+      "venue_search_query": null
+    }
+  },
+  "7f0c5a7770986100": {
+    "fingerprint": "f84fdd34978e09bd4f6c37717ca2c4a0205890aafbf10bb35574397f29e96aa1",
+    "result": {
+      "candidate_id": "7f0c5a7770986100",
+      "triage": "promising",
+      "event_type": "infrastructure_outage",
+      "event_summary": "A temporary power outage was announced in the cities of Taza and Oued Amlil.",
+      "event_date": "2026-12-18",
+      "locality": "تازة",
+      "venue": null,
+      "evidence_quote": "إعلان عن انقطاع مؤقت للتيار الكهربائي بمدينة تازة ووادي أمليل",
+      "reason": "Reports a concrete municipal service interruption affecting Taza and Oued Amlil.",
+      "confidence": 0.85,
+      "needs_location_research": false,
+      "venue_search_query": null
+    }
+  },
+  "8a35502caa8aa223": {
+    "fingerprint": "a875062f39d2755574f76d388cffc0d849df2d3aa403b64d6142aea7c44663cb",
+    "result": {
+      "candidate_id": "8a35502caa8aa223",
+      "triage": "not_relevant",
+      "event_type": "diplomacy",
+      "event_summary": "The Gambian Foreign Minister reaffirmed his country's support for Morocco's territorial integrity during a meeting in Rabat.",
+      "event_date": "2026-12-18",
+      "locality": "الرباط",
+      "venue": null,
+      "evidence_quote": "Gambia’s foreign minister... reaffirmed his country’s support for Morocco’s sovereignty over the Sahara... in Rabat on Friday",
+      "reason": "High-level bilateral diplomatic visits and general foreign policy statements are excluded from the local-news map scope.",
+      "confidence": 0.9,
+      "needs_location_research": false,
+      "venue_search_query": null
+    }
+  },
+  "f769181da9c64f1b": {
+    "fingerprint": "86a0cfb223ea8cdaf23ad415acb9a57bd399b628d1fc4933e319fdefc2dc453c",
+    "result": {
+      "candidate_id": "f769181da9c64f1b",
+      "triage": "promising",
+      "event_type": "infrastructure_project",
+      "event_summary": "Le Comité stratégique du programme « Igoudar Numérique de Dakhla » s'est réuni pour évaluer l'avancement du campus de data centers verts.",
+      "event_date": "2026-12-15",
+      "locality": "الداخلة",
+      "venue": null,
+      "evidence_quote": "Dakhla : « Igoudar Numérique » franchit une nouvelle étape",
+      "reason": "Local strategic digital infrastructure development in Dakhla.",
+      "confidence": 0.95,
+      "needs_location_research": true,
+      "venue_search_query": "Igoudar Numérique Dakhla"
+    }
+  },
+  "941b1bfbd4943308": {
+    "fingerprint": "94fbf74a295cc3f812898b1b1c8f2cbb05e27f0df94458c85f6ac280fd0aa74e",
+    "result": {
+      "candidate_id": "941b1bfbd4943308",
+      "triage": "promising",
+      "event_type": "weather_disruption",
+      "event_summary": "Thick fog caused flight delays and diversions at Marrakech Menara Airport.",
+      "event_date": "2026-12-18",
+      "locality": "مراكش",
+      "venue": "مطار مراكش المنارة",
+      "evidence_quote": "مطار مراكش المنارة",
+      "reason": "Concrete local weather disruption affecting airport operations with named venue and locality.",
+      "confidence": 0.9,
+      "needs_location_research": false,
+      "venue_search_query": "مطار مراكش المنارة مراكش"
+    }
+  },
+  "f95aa14cfbb0eaef": {
+    "fingerprint": "a858a66772bc685c5a69871b1ca342343ca5daefc339c6db5d63c1b830bc2d08",
+    "result": {
+      "candidate_id": "f95aa14cfbb0eaef",
+      "triage": "not_relevant",
+      "event_type": "international_conference",
+      "event_summary": "Moroccan official Omar Hejira spoke at the Arab-Indian Business Conclave in New Delhi, inviting investments.",
+      "event_date": "2026-12-18",
+      "locality": null,
+      "venue": null,
+      "evidence_quote": "بنيودلهي",
+      "reason": "International trade conference taking place abroad (New Delhi), outside local Moroccan municipal jurisdiction.",
+      "confidence": 0.95,
+      "needs_location_research": false,
+      "venue_search_query": null
+    }
+  },
+  "fd067e6383e29e0d": {
+    "fingerprint": "e1ec5b45449f6cf548b8940582a648cde1269d0a30de5cb5b1c354b748d27dbe",
+    "result": {
+      "candidate_id": "fd067e6383e29e0d",
+      "triage": "not_relevant",
+      "event_type": "sports_interview",
+      "event_summary": "Moroccan international footballer Neil El Aynaoui discussed the national team's prospects for the 2030 World Cup in an interview published in Rabat.",
+      "event_date": "2026-12-18",
+      "locality": "Rabat",
+      "venue": null,
+      "evidence_quote": "Rabat – Moroccan international Neil El Aynaoui believes",
+      "reason": "General sports interview/commentary without a specific local event, match, or municipal development tied to a venue in Morocco.",
+      "confidence": 0.9,
+      "needs_location_research": false,
+      "venue_search_query": null
+    }
+  },
+  "6df063879754f786": {
+    "fingerprint": "41d2d568429b108e185492824e477b975316e8c53451fd4ec66e9fbadb7dd97e",
+    "result": {
+      "candidate_id": "6df063879754f786",
+      "triage": "promising",
+      "event_type": "police_arrest",
+      "event_summary": "Casablanca security authorities arrested a drug dealer and seized 1,570 psychotropic pills.",
+      "event_date": "2026-12-18",
+      "locality": "Casablanca",
+      "venue": null,
+      "evidence_quote": "الدار البيضاء.. توقيف مروج وحجز 1570 قرصا مهلوسا",
+      "reason": "Concrete local security incident involving an arrest and seizure of drugs in Casablanca.",
+      "confidence": 0.85,
+      "needs_location_research": true,
+      "venue_search_query": "مصلحة الشرطة القضائية الدار البيضاء"
+    }
+  },
+  "0a87a17c51c4cb34": {
+    "fingerprint": "7e30826ab92999d9d7fd6791bd9df5fca577b8e1b9adb54dc1d0a01663fc2ca7",
+    "result": {
+      "candidate_id": "0a87a17c51c4cb34",
+      "triage": "promising",
+      "event_type": "economic_restructuring",
+      "event_summary": "The state is restructuring its contributions in the port sector, with Tanger Med Special Agency moving to acquire a majority stake in Marsa Maroc.",
+      "event_date": "2026-12-18",
+      "locality": "Tangier",
+      "venue": null,
+      "evidence_quote": "الوكالة الخاصة طنجة المتوسط",
+      "reason": "Significant national economic and infrastructure restructuring involving major state port entities.",
+      "confidence": 0.8,
+      "needs_location_research": false,
+      "venue_search_query": null
+    }
+  },
+  "ca5e805fa900f264": {
+    "fingerprint": "b1982394cb75db50109f88bbba006609f6240d2858f8e9aef02e55e3f94a06bd",
+    "result": {
+      "candidate_id": "ca5e805fa900f264",
+      "triage": "promising",
+      "event_type": "weather forecast",
+      "event_summary": "Morocco forecasts strong winds and snowfall for several provinces.",
+      "event_date": null,
+      "locality": null,
+      "venue": null,
+      "evidence_quote": null,
+      "reason": "Represents a national weather alert affecting multiple provinces in Morocco.",
+      "confidence": 0.8,
+      "needs_location_research": true,
+      "venue_search_query": null
+    }
+  },
+  "fd5e6e1ccb6fed71": {
+    "fingerprint": "d9853ff4ddb58f3a71cf077ded0362a7cb6d43d90d486f3569a071f1119b6392",
+    "result": {
+      "candidate_id": "fd5e6e1ccb6fed71",
+      "triage": "promising",
+      "event_type": "public health / water testing",
+      "event_summary": "Authorities treated polluted foci and took drinking water samples in Douar Al Raha, Sidi Abdallah Ghiat.",
+      "event_date": null,
+      "locality": "سيدي عبد الله غيات",
+      "venue": "دوار الرحى",
+      "evidence_quote": "معالجة البؤر الملوثة وأخذ عينات من مياه الشرب بدوار الرحى بسيدي عبد الله غيات",
+      "reason": "Details a specific local public health intervention in a named rural commune and village.",
+      "confidence": 0.95,
+      "needs_location_research": false,
+      "venue_search_query": "دوار الرحى سيدي عبد الله غيات"
+    }
+  },
+  "84203016373c5314": {
+    "fingerprint": "fee716f272ec18afa7de96ad1f622d1e323e236e7445188ee195fd613a87bbf4",
+    "result": {
+      "candidate_id": "84203016373c5314",
+      "triage": "not_relevant",
+      "event_type": "diplomatic visit",
+      "event_summary": "An Israeli minister visits Morocco to sign a trade expansion agreement.",
+      "event_date": null,
+      "locality": null,
+      "venue": null,
+      "evidence_quote": null,
+      "reason": "High-level international bilateral relations/diplomacy lack a specific local municipal focus.",
+      "confidence": 0.85,
+      "needs_location_research": false,
+      "venue_search_query": null
+    }
+  },
+  "d407c8218b770119": {
+    "fingerprint": "18636d9d782209bcab55d1ab9a2777d59175d9280f93c1cc562bca2d06704834",
+    "result": {
+      "candidate_id": "d407c8218b770119",
+      "triage": "promising",
+      "event_type": "business expansion",
+      "event_summary": "مكتب استشارات دولي يختار الدار البيضاء لتحضير وجود دائم بالمغرب.",
+      "event_date": "2026-12-18",
+      "locality": "الدار البيضاء",
+      "venue": null,
+      "evidence_quote": "مكتب استشارات دولي يختار الدار البيضاء لتحضير وجود دائم بالمغرب",
+      "reason": "The title indicates a concrete business development event in Casablanca, despite page fetch failure.",
+      "confidence": 0.6,
+      "needs_location_research": false,
+      "venue_search_query": null
+    }
+  },
+  "32b9f2ef39ee8c15": {
+    "fingerprint": "c851d250c1597f3132bf81f62a771814177aebf68bb3d7065d35c6372c2be5b3",
+    "result": {
+      "candidate_id": "32b9f2ef39ee8c15",
+      "triage": "not_relevant",
+      "event_type": "tourism_strategy",
+      "event_summary": "استراتيجية المكتب الوطني المغربي للسفر تهدف إلى وضع المغرب ضمن الوجهات العشر الأكثر جاذبية في العالم.",
+      "event_date": null,
+      "locality": null,
+      "venue": null,
+      "evidence_quote": null,
+      "reason": "خبر وطني استراتيجي عام يتعلق بالسياحة الخارجية والترويج الدولي ولا يرتبط بتطوير محلي محدد.",
+      "confidence": 0.95,
+      "needs_location_research": false,
+      "venue_search_query": null
+    }
+  },
+  "9e52f6d1e94c2768": {
+    "fingerprint": "39b6e60bf374c4d8b79560ac2d02d22a5166a1ccb053dbed28a9c4397970a6fd",
+    "result": {
+      "candidate_id": "9e52f6d1e94c2768",
+      "triage": "promising",
+      "event_type": "culture",
+      "event_summary": "أصدر الفنان الأمازيغي ميمون الرحموني أغنيته الجديدة ثحرياط يوم 17 دجنبر 2026.",
+      "event_date": "2026-12-17",
+      "locality": null,
+      "venue": null,
+      "evidence_quote": "أصدر الفنان الأمازيغي المخضرم ميمون الرحموني... أغنيته الجديدة “ثحرياط” (العاصفة)، وذلك يوم الخميس 17 دجنبر 2026",
+      "reason": "خبر ثقافي فني يتعلق بإصدار أغنية أمازيغية جديدة للفنان ميمون الرحموني، مع تحديد تاريخ الحدث بوضوح.",
+      "confidence": 0.9,
+      "needs_location_research": true,
+      "venue_search_query": null
+    }
+  },
+  "20401559920015dd": {
+    "fingerprint": "938b034ddca5d851b28c0c1dc1ddbd578726e2ae65b1f7eae86fc6c6e113b819",
+    "result": {
+      "candidate_id": "20401559920015dd",
+      "triage": "promising",
+      "event_type": "sports administration",
+      "event_summary": "يستعد نادي اتحاد طنجة لكرة القدم لعقد جمعه العام العادي برسم الموسم الرياضي 2025-2026 بفندق هيلتون هوارة.",
+      "event_date": "2026-12-19",
+      "locality": "طنجة",
+      "venue": "فندق هيلتون هوارة",
+      "evidence_quote": "بفندق هيلتون هوارة، انطلاقاً من الساعة التاسعة صباحاً",
+      "reason": "خبر رياضي ومؤسساتي محلي يتعلق بالجمع العام لنادي اتحاد طنجة في مدينة طنجة.",
+      "confidence": 0.95,
+      "needs_location_research": false,
+      "venue_search_query": "فندق هيلتون هوارة طنجة"
+    }
+  },
+  "7e0528076b381557": {
+    "fingerprint": "b720ab5b0c8977e142933740d67fb454b012aeb66d0ca6b6507dae7bc37c6e84",
+    "result": {
+      "candidate_id": "7e0528076b381557",
+      "triage": "promising",
+      "event_type": "افتتاح مؤسسة",
+      "event_summary": "افتتحت شركة 'أورنج' مديرية جهوية بمدينة العيون لدعم التحول الرقمي بالأقاليم الجنوبية.",
+      "event_date": null,
+      "locality": "العيون",
+      "venue": null,
+      "evidence_quote": "أورنج” تفتح مديرية جهوية بالعيون",
+      "reason": "افتتاح فرع لشركة اتصالات بمدينة العيون.",
+      "confidence": 0.85,
+      "needs_location_research": false,
+      "venue_search_query": null
+    }
+  },
+  "05368fac0dfd0305": {
+    "fingerprint": "c91d2271c726bcbf618a349c7affad4fd5bb82a61007b5de13376a3e97a2b124",
+    "result": {
+      "candidate_id": "05368fac0dfd0305",
+      "triage": "not_relevant",
+      "event_type": "استراتيجية وطنية",
+      "event_summary": "عقد المكتب الوطني المغربي للسياحة اجتماعاً لعرض استراتيجيته الوطنية لاستقطاب السياح وتعزيز الربط الجوي.",
+      "event_date": "2026-12-17",
+      "locality": null,
+      "venue": null,
+      "evidence_quote": "المكتب الوطني المغربي للسياحة لاستقبال 21.8 مليون سائح خلال سنة 2027",
+      "reason": "تقرير حول استراتيجية وطنية للسياحة دون الارتباط بحدث محلي تشغيلي محدد في نقطة جغرافية واحدة.",
+      "confidence": 0.9,
+      "needs_location_research": false,
+      "venue_search_query": null
+    }
+  },
+  "c693d0d7654c92b9": {
+    "fingerprint": "6275525fc41c0f10a6c79015b52fc6f7284ff274e79653e4da28159200203e64",
+    "result": {
+      "candidate_id": "c693d0d7654c92b9",
+      "triage": "maybe",
+      "event_type": "health",
+      "event_summary": "Alleged irregularities concerning a multi-billion regional hospital project in Tetouan.",
+      "event_date": null,
+      "locality": "Tetouan",
+      "venue": "مستشفى جهوي بتطوان",
+      "evidence_quote": "اختلالات بمستشفى جهوي كلف الملايير بتطوان",
+      "reason": "The title points to a concrete local infrastructure/health issue in Tetouan, but page fetching failed so text is missing.",
+      "confidence": 0.5,
+      "needs_location_research": true,
+      "venue_search_query": "مستشفى جهوي بتطوان"
+    }
+  },
+  "4f6769bad060dc73": {
+    "fingerprint": "26c73948a862e03d08c2ce93f20e30626d93513fcd995af8e16db9d25c315f39",
+    "result": {
+      "candidate_id": "4f6769bad060dc73",
+      "triage": "promising",
+      "event_type": "courts/public safety",
+      "event_summary": "The Aïn Sebaâ correctional tribunal in Casablanca issued its verdict in the Toogo ride-hailing driver assault case, handing down prison sentences to two taxi drivers and a suspended sentence to the ride-hailing driver while acquitting the company director.",
+      "event_date": "2026-12-17",
+      "locality": "Casablanca",
+      "venue": "Tribunal correctionnel de Aïn Sebaâ",
+      "evidence_quote": "Le tribunal correctionnel de Aïn Sebaâ, à Casablanca, a rendu son verdict dans l’affaire Toogo à Casablanca, jeudi 17 décembre 2026.",
+      "reason": "Detailed reporting on a significant local court ruling regarding transport tensions in Casablanca.",
+      "confidence": 1.0,
+      "needs_location_research": false,
+      "venue_search_query": "Tribunal correctionnel de Aïn Sebaâ Casablanca"
+    }
+  },
+  "a233025910fb2d97": {
+    "fingerprint": "55651c6ec389542050873e09bc7283cfad50ff7482205cd4bcf3c74fc97c51a5",
+    "result": {
+      "candidate_id": "a233025910fb2d97",
+      "triage": "not_relevant",
+      "event_type": "sports",
+      "event_summary": "استفسار حول القنوات الناقلة لمباراة المغرب الفاسي وحوريا في دوري أبطال أفريقيا.",
+      "event_date": null,
+      "locality": null,
+      "venue": null,
+      "evidence_quote": null,
+      "reason": "دليل تلفزيوني أو بث مباراة خارجية لا يعكس خبراً محلياً ملموساً بالمغرب.",
+      "confidence": 0.9,
+      "needs_location_research": false,
+      "venue_search_query": null
+    }
+  },
+  "92ff71d9326b2e0b": {
+    "fingerprint": "6f1d59893c9e564e8398076712d220f57b3a35f47c0e4681fd51c12eb689a301",
+    "result": {
+      "candidate_id": "92ff71d9326b2e0b",
+      "triage": "not_relevant",
+      "event_type": "national_regulation",
+      "event_summary": "وزارة الفلاحة المغربية تترقب المصادقة على دفتر تحلصات جديد ينظم قطاع استيراد التمور وتحديد حصة 80 ألف طن لعام 2027.",
+      "event_date": "2027-01-01",
+      "locality": null,
+      "venue": null,
+      "evidence_quote": "يتجه قطاع استيراد التمور بالمغرب نحو مزيد من التنظيم",
+      "reason": "تنظيم وطني عام لقطاع الاستيراد ولا يرتبط بفعالية محلية محددة في مدينة أو قرية معينة.",
+      "confidence": 0.95,
+      "needs_location_research": false,
+      "venue_search_query": null
+    }
+  },
+  "973431e7e602b447": {
+    "fingerprint": "710767bcc942b489537c9b6445b2016bd6de6aa8ac4d2772b789e7efd0c345c5",
+    "result": {
+      "candidate_id": "973431e7e602b447",
+      "triage": "not_relevant",
+      "event_type": "foreign_politics",
+      "event_summary": "مقال تحليلي حول تشكيل الحكومة الإسبانية ومواقف الأطراف السياسية وتصريحات الدبلوماسية المغربية.",
+      "event_date": null,
+      "locality": null,
+      "venue": null,
+      "evidence_quote": null,
+      "reason": "تعليق سياسي وخارجي عام غير متعلق بتطور محلي مباشر داخل المغرب.",
+      "confidence": 1.0,
+      "needs_location_research": false,
+      "venue_search_query": null
+    }
+  },
+  "ebec15d8a62b65cb": {
+    "fingerprint": "514160ea3deea662f8ee3db31c45e8a8bd608ad0a93b9e37cb4f1f6f78ee3016",
+    "result": {
+      "candidate_id": "ebec15d8a62b65cb",
+      "triage": "promising",
+      "event_type": "culture",
+      "event_summary": "انطلاق فعاليات المهرجان الوطني لسينما الشباب في ورزازات بتكريمات فنية ومهنية.",
+      "event_date": null,
+      "locality": "ورزازات",
+      "venue": null,
+      "evidence_quote": "ورزازات.. تكريمات فنية ومهنية تفتتح المهرجان الوطني لسينما الشباب",
+      "reason": "خبر يتعلق بمهرجان سينمائي محلي بمدينة ورزازات.",
+      "confidence": 0.85,
+      "needs_location_research": true,
+      "venue_search_query": "المهرجان الوطني لسينما الشباب ورزازات"
+    }
+  },
+  "cb89156501c3c328": {
+    "fingerprint": "e0499e16b74b11c2c193e34e394b80ea2e003f80c2c11096549fd3601879e3de",
+    "result": {
+      "candidate_id": "cb89156501c3c328",
+      "triage": "not_relevant",
+      "event_type": "tag_page",
+      "event_summary": "This is a generic tag archive page for Interpol Rabat articles on Hespress English without a specific local event.",
+      "event_date": null,
+      "locality": "رباط",
+      "venue": null,
+      "evidence_quote": null,
+      "reason": "Tag or category index page rather than a concrete news report.",
+      "confidence": 1.0,
+      "needs_location_research": false,
+      "venue_search_query": null
+    }
+  },
+  "4b9d0deb97958d01": {
+    "fingerprint": "962c97fac33c71a634e264551ca57e03479695837939638ac5c3f4076302bb85",
+    "result": {
+      "candidate_id": "4b9d0deb97958d01",
+      "triage": "promising",
+      "event_type": "sports infrastructure",
+      "event_summary": "Morocco proposed the Grand Theatre of Rabat as a potential venue to host the group stage draw for the 2030 World Cup.",
+      "event_date": null,
+      "locality": "الرباط",
+      "venue": "المسرح الكبير بالرباط",
+      "evidence_quote": "اقترح المسرح الكبير بالرباط لاحتضان مراسم القرعة",
+      "reason": "Discusses concrete logistical proposals for a 2030 World Cup event venue in Rabat.",
+      "confidence": 0.9,
+      "needs_location_research": false,
+      "venue_search_query": "المسرح الكبير بالرباط"
+    }
+  },
+  "01851b400f7f9923": {
+    "fingerprint": "ed95c8c490146465a7f1c04dc80a366d32e18ec88e0e62924ce7878deee0435f",
+    "result": {
+      "candidate_id": "01851b400f7f9923",
+      "triage": "promising",
+      "event_type": "courts/public safety",
+      "event_summary": "A Casablanca court sentenced two taxi drivers to six months in prison following a ride-hailing assault case.",
+      "event_date": null,
+      "locality": "Casablanca",
+      "venue": "Casablanca Court",
+      "evidence_quote": "Casablanca Court Sentences Two Taxi Drivers to Six Months in Ride-Hailing Assault Case",
+      "reason": "Concrete local court ruling in Casablanca involving taxi drivers and a ride-hailing assault case.",
+      "confidence": 0.85,
+      "needs_location_research": true,
+      "venue_search_query": "Casablanca Court Casablanca"
+    }
+  },
+  "a06983ead93d40fd": {
+    "fingerprint": "66821594163861e2708d7a387eab82f3d3194990e99e53f019b06653ca555314",
+    "result": {
+      "candidate_id": "a06983ead93d40fd",
+      "triage": "promising",
+      "event_type": "community events",
+      "event_summary": "Rabat commemorated the centenary of the creation of the labor inspection corps in Morocco.",
+      "event_date": null,
+      "locality": "Rabat",
+      "venue": null,
+      "evidence_quote": "Rabat: Commémoration du centenaire de la création du corps de l'Inspection du travail au Maroc",
+      "reason": "Official commemorative event held in Rabat regarding the labor inspection corps.",
+      "confidence": 0.85,
+      "needs_location_research": true,
+      "venue_search_query": null
+    }
+  },
+  "d5ecc9a3dd812d8b": {
+    "fingerprint": "e0301adc27d61546e465d58b571aedc29de0d5c886c978be0dc2a7353dbec9b7",
+    "result": {
+      "candidate_id": "d5ecc9a3dd812d8b",
+      "triage": "promising",
+      "event_type": "culture",
+      "event_summary": "Ouarzazate marked the grand closing of the 14th edition of the National Festival of Ahwach Arts.",
+      "event_date": null,
+      "locality": "Ouarzazate",
+      "venue": null,
+      "evidence_quote": "Ouarzazate : Clôture en apothéose de la 14e édition du festival national des arts d’Ahwach",
+      "reason": "Local cultural festival closing event in Ouarzazate.",
+      "confidence": 0.85,
+      "needs_location_research": true,
+      "venue_search_query": null
+    }
+  },
+  "a517fb5adeb8ef30": {
+    "fingerprint": "69e00f27d96221b7860b8527e0d7e0d7c39350d5c00243f884c591dcef129ea9",
+    "result": {
+      "candidate_id": "a517fb5adeb8ef30",
+      "triage": "promising",
+      "event_type": "local economy",
+      "event_summary": "A meeting was held in Laayoune discussing artificial intelligence and digital technology for the development of the southern provinces.",
+      "event_date": null,
+      "locality": "Laayoune",
+      "venue": null,
+      "evidence_quote": "Laâyoune : L'IA et le numérique au service du développement des Provinces du Sud",
+      "reason": "Local institutional meeting/conference held in Laayoune on regional development and technology.",
+      "confidence": 0.85,
+      "needs_location_research": true,
+      "venue_search_query": null
+    }
+  },
+  "abcddb69e4138257": {
+    "fingerprint": "a81e18325d84ad04f7a4fee9f97e1c284fbf2183f3a984f046f220f2dbc06e06",
+    "result": {
+      "candidate_id": "abcddb69e4138257",
+      "triage": "promising",
+      "event_type": "local economy",
+      "event_summary": "Le salon provincial des produits du terroir s'est tenu à Figuig pour valoriser les richesses oasiennes.",
+      "event_date": null,
+      "locality": "Figuig",
+      "venue": null,
+      "evidence_quote": "Figuig : Le salon provincial des produits du terroir",
+      "reason": "Le titre indique clairement un événement économique local à Figuig malgré l'échec de l'extraction de la page.",
+      "confidence": 0.8,
+      "needs_location_research": true,
+      "venue_search_query": "salon provincial des produits du terroir Figuig"
+    }
+  },
+  "f4ff1113d995380d": {
+    "fingerprint": "df428525b9fa24504df7aaffb0055f47e1db65055d90cfe929c31b37fdf3abb8",
+    "result": {
+      "candidate_id": "f4ff1113d995380d",
+      "triage": "not_relevant",
+      "event_type": "national defense",
+      "event_summary": "Morocco and the United States establish a joint military training center in Africa.",
+      "event_date": null,
+      "locality": null,
+      "venue": null,
+      "evidence_quote": null,
+      "reason": "Broad bilateral national defense agreement without a specific local municipal focus.",
+      "confidence": 0.9,
+      "needs_location_research": false,
+      "venue_search_query": null
+    }
+  },
+  "1037df8291f387ed": {
+    "fingerprint": "2ab11f09c79f2c27830e7d86d57b67d96eb7338fb8baadc57ae6193a04ca9883",
+    "result": {
+      "candidate_id": "1037df8291f387ed",
+      "triage": "maybe",
+      "event_type": "industrial investment",
+      "event_summary": "France's IDMM is set to invest 85 million dirhams in an aerospace components factory in Morocco.",
+      "event_date": null,
+      "locality": null,
+      "venue": null,
+      "evidence_quote": null,
+      "reason": "Mentions a concrete investment project, but lacks the specific Moroccan city or locality in the available snippet.",
+      "confidence": 0.6,
+      "needs_location_research": true,
+      "venue_search_query": "IDMM factory Morocco aerospace"
+    }
+  },
+  "1517459503f6a690": {
+    "fingerprint": "60c7bcdbc0e8a33bc43b6c3328c52f668d49434154517bdc89e60a2b3b28634f",
+    "result": {
+      "candidate_id": "1517459503f6a690",
+      "triage": "maybe",
+      "event_type": "security operation",
+      "event_summary": "المركز القضائي للدرك بمراكش يحجز كمية مهمة من المخدرات.",
+      "event_date": null,
+      "locality": "مراكش",
+      "venue": null,
+      "evidence_quote": "المركز القضائي للدرك بمراكش يحجز كمية مهمة من المخدرات",
+      "reason": "تعذر جلب محتوى الصفحة بالكامل ولكن العنوان يوضح تدخلا أمنيا في مراكش.",
+      "confidence": 0.7,
+      "needs_location_research": false,
+      "venue_search_query": null
+    }
+  },
+  "2b4fe0e67cc62141": {
+    "fingerprint": "65fa9e5142a1db2a7b99aa80c67e0b2e79343b3677dcafd982ea520fcefd29db",
+    "result": {
+      "candidate_id": "2b4fe0e67cc62141",
+      "triage": "promising",
+      "event_type": "conference",
+      "event_summary": "اجتمع رؤساء أركان القوات البرية الإفريقية في نادي الضباط بالرباط لبحث تحديث الجيوش وتعزيز التعاون العسكري.",
+      "event_date": "2026-12-17",
+      "locality": "الرباط",
+      "venue": "نادي الضباط بالرباط",
+      "evidence_quote": "نادي الضباط بالرباط",
+      "reason": "خبر مؤكد عن ندوة عسكرية دولية انعقدت في مكان محدد بالرباط.",
+      "confidence": 1.0,
+      "needs_location_research": false,
+      "venue_search_query": "نادي الضباط الرباط"
+    }
+  },
+  "a8e1b3ea64b85a03": {
+    "fingerprint": "4b7e3f161ed944b5205881a0bb72163e28afc9ef7f37c5eaa60482bc1f52c17c",
+    "result": {
+      "candidate_id": "a8e1b3ea64b85a03",
+      "triage": "maybe",
+      "event_type": "natural_disaster",
+      "event_summary": "Report on earthquakes near Khemisset over the past 48 hours.",
+      "event_date": null,
+      "locality": "Khemisset",
+      "venue": null,
+      "evidence_quote": null,
+      "reason": "Mentions earthquakes in Khemisset but page extraction failed, leaving details incomplete.",
+      "confidence": 0.6,
+      "needs_location_research": true,
+      "venue_search_query": null
+    }
+  },
+  "89577326bd152ad7": {
+    "fingerprint": "7bdbe22493c81be2353702521b9934dbcb1d5e600360b3f09449bc5280315326",
+    "result": {
+      "candidate_id": "89577326bd152ad7",
+      "triage": "promising",
+      "event_type": "accident/incident",
+      "event_summary": "Un incident de collision entre un avion de RAM et un appareil qatari s'est produit à Errachidia avec des dégâts limités et une enquête du BEA ouverte.",
+      "event_date": "2026-12-17",
+      "locality": "Errachidia",
+      "venue": null,
+      "evidence_quote": "Collision entre un Boeing de RAM et un avion qatari à Errachidia",
+      "reason": "Concrete local aviation incident reported with investigation underway.",
+      "confidence": 0.85,
+      "needs_location_research": true,
+      "venue_search_query": "Aéroport Errachidia Moulay Ali Cherif"
+    }
+  },
+  "665a99dc59fb72a7": {
+    "fingerprint": "cde98dc7f0a656b06f8222d0fa38c2bf01e07e2ccc674231c5b7a7ceba352750",
+    "result": {
+      "candidate_id": "665a99dc59fb72a7",
+      "triage": "promising",
+      "event_type": "public affairs",
+      "event_summary": "The regional committee for human development in Mohammedia discussed several projects and partnership agreements.",
+      "event_date": null,
+      "locality": "Mohammedia",
+      "venue": null,
+      "evidence_quote": "المحمدية: اللجنة الإقليمية للتنمية البشرية تتدارس عددا من المشاريع واتفاقيات الشراكة",
+      "reason": "Covers a concrete local public affairs meeting in Mohammedia despite page fetch failure.",
+      "confidence": 0.8,
+      "needs_location_research": false,
+      "venue_search_query": null
+    }
+  },
+  "068a8d0db9751066": {
+    "fingerprint": "955c878f7f80430582a5a55f592cbec58947edde723301bb02fe3314c6d909ad",
+    "result": {
+      "candidate_id": "068a8d0db9751066",
+      "triage": "not_relevant",
+      "event_type": "diplomacy",
+      "event_summary": "Morocco and Kuwait signed nine agreements to expand bilateral cooperation across key sectors.",
+      "event_date": null,
+      "locality": null,
+      "venue": null,
+      "evidence_quote": null,
+      "reason": "Bilateral international diplomacy between nations lacks a specific local Moroccan municipal event focus.",
+      "confidence": 0.8,
+      "needs_location_research": false,
+      "venue_search_query": null
+    }
+  },
+  "93b91a1ab96e1861": {
+    "fingerprint": "4b00db5e9afd131d238e60f1e659bfe28345aad2b9d19f603f25c7324cbd506d",
+    "result": {
+      "candidate_id": "93b91a1ab96e1861",
+      "triage": "maybe",
+      "event_type": "economy",
+      "event_summary": "The increase of the corporate tax on cement companies in Morocco to 40% has sparked anger among manufacturers.",
+      "event_date": null,
+      "locality": "المغرب",
+      "venue": null,
+      "evidence_quote": "زيادة الضريبة على شركات الإسمنت بالمغرب إلى 40% تثير غضب المصنعين",
+      "reason": "Plausible national/local economic development but page extraction failed and exact local venue is missing.",
+      "confidence": 0.7,
+      "needs_location_research": true,
+      "venue_search_query": null
+    }
+  },
+  "0e699d377a8f005a": {
+    "fingerprint": "cadd59376dcca504e27f3dff42a38d67711164a42209dcf38b2ff0bdb21da5b6",
+    "result": {
+      "candidate_id": "0e699d377a8f005a",
+      "triage": "promising",
+      "event_type": "infrastructure",
+      "event_summary": "A new 70,000 m³ drinking water reservoir was inaugurated in Hay Hassani, Casablanca.",
+      "event_date": "2026-12-16",
+      "locality": "Casablanca",
+      "venue": "Hay Hassani",
+      "evidence_quote": "Casablanca : inauguration d’un réservoir d’eau potable de 70.000 m³ à Hay Hassani",
+      "reason": "Concrete municipal infrastructure project with explicit locality and venue, despite page fetch status.",
+      "confidence": 0.9,
+      "needs_location_research": false,
+      "venue_search_query": "réservoir d’eau potable Hay Hassani Casablanca"
+    }
+  },
+  "e50c7783ed663461": {
+    "fingerprint": "3b3d9c5d6a08b1cf2a161485f76133e4f9a17cdb179177f862049df19e973dd8",
+    "result": {
+      "candidate_id": "e50c7783ed663461",
+      "triage": "not_relevant",
+      "event_type": "international relations",
+      "event_summary": "Morocco increased support for Palestinian artisans and handicrafts.",
+      "event_date": null,
+      "locality": null,
+      "venue": null,
+      "evidence_quote": null,
+      "reason": "This is a national/international cultural and diplomatic initiative rather than a specific local news event in a Moroccan municipality.",
+      "confidence": 0.95,
+      "needs_location_research": false,
+      "venue_search_query": null
+    }
+  },
+  "8d91033e47332bee": {
+    "fingerprint": "8172478a242cabf9d8232474d5006aaa3990002209d974378ff0b4e191b5d710",
+    "result": {
+      "candidate_id": "8d91033e47332bee",
+      "triage": "not_relevant",
+      "event_type": "generic",
+      "event_summary": "Generic news aggregator homepage feed with no specific local event.",
+      "event_date": null,
+      "locality": null,
+      "venue": null,
+      "evidence_quote": null,
+      "reason": "Failed page fetch and generic aggregate feed title without concrete event details.",
+      "confidence": 1.0,
+      "needs_location_research": false,
+      "venue_search_query": null
+    }
+  },
+  "8faf217a98ba028a": {
+    "fingerprint": "41ea9216e603d175f88a958ed2a2873a5ae6014cca35a60e5790583866a26b34",
+    "result": {
+      "candidate_id": "8faf217a98ba028a",
+      "triage": "maybe",
+      "event_type": "public_safety",
+      "description": "Police in Casablanca arrested an individual in possession of thousands of hallucinogenic pills and cocaine.",
+      "event_summary": "An individual was arrested in Casablanca in possession of thousands of hallucinogenic pills and cocaine.",
+      "event_date": null,
+      "locality": "الدار البيضاء",
+      "venue": null,
+      "evidence_quote": "الدار البيضاء.. توقيف شخص بحوزته آلاف الأقراص المهلوسة والكوكايين",
+      "reason": "Title clearly indicates a localized security incident in Casablanca, though the page fetch failed and details are limited to the RSS title.",
+      "confidence": 0.8,
+      "needs_location_research": false,
+      "venue_search_query": null
+    }
+  },
+  "854730a2374effc4": {
+    "fingerprint": "9f9d71129e31341bf2226d3b85683c3243401d0a7490d905649bce2ae776d864",
+    "result": {
+      "candidate_id": "854730a2374effc4",
+      "triage": "maybe",
+      "event_type": "business",
+      "event_summary": "Chedi has signed two hotels in Morocco, according to industry news.",
+      "event_date": null,
+      "locality": null,
+      "venue": null,
+      "evidence_quote": null,
+      "reason": "Mentions a hotel development in Morocco but lacks specific locality details due to failed page fetch.",
+      "confidence": 0.5,
+      "needs_location_research": true,
+      "venue_search_query": null
+    }
+  },
+  "8b0470cc257b365b": {
+    "fingerprint": "97f3b3f8c68683ed1e2c297bff6e1147f87f8545daea3a9c03d9b31e2a296332",
+    "result": {
+      "candidate_id": "8b0470cc257b365b",
+      "triage": "promising",
+      "event_type": "security_exercise",
+      "event_summary": "A joint security exercise was held between Moroccan and German police services in Ifrane to exchange expertise in managing complex crime scenes.",
+      "event_date": null,
+      "locality": "إفران",
+      "venue": null,
+      "evidence_quote": "إفران: تمرين أمني مشترك بين مصالح الشرطة المغربية والألمانية",
+      "reason": "Concrete local security event involving international cooperation in Ifrane.",
+      "confidence": 0.85,
+      "needs_location_research": true,
+      "venue_search_query": "إفران"
+    }
+  },
+  "dd332f0ce0467982": {
+    "fingerprint": "b15749962e632b81159d3ae62a5c0133e03057d0336b86e73e476ce9935b86fe",
+    "result": {
+      "candidate_id": "dd332f0ce0467982",
+      "triage": "promising",
+      "event_type": "infrastructure",
+      "event_summary": "The Guelmim-Oued Noun regional council approved an agreement to fund and implement small dams and hill lakes worth over 1.5 billion dirhams.",
+      "event_date": null,
+      "locality": "كلميم",
+      "venue": null,
+      "evidence_quote": "مجلس جهة كلميم واد نون يصادق على اتفاقية لتمويل وإنجاز برنامج السدود الصغرى والبحيرات التلية",
+      "reason": "Important regional infrastructure development project in Guelmim-Oued Noun.",
+      "confidence": 0.85,
+      "needs_location_research": true,
+      "venue_search_query": "مجلس جهة كلميم واد نون"
+    }
+  },
+  "0e540a827f1b411a": {
+    "fingerprint": "33218302ff1ce211a447e0f1454ea07107c23405546d9b7e80a4129436fb50df",
+    "result": {
+      "candidate_id": "0e540a827f1b411a",
+      "triage": "promising",
+      "event_type": "sports incident",
+      "event_summary": "An amateur football player from Raja Beni Mellal passed away.",
+      "event_date": null,
+      "locality": "بني ملال",
+      "venue": null,
+      "evidence_quote": "لاعب رجاء بني ملال",
+      "reason": "Reports a local sports tragedy involving a player from a known club in Beni Mellal, suitable for local news mapping.",
+      "confidence": 0.8,
+      "needs_location_research": true,
+      "venue_search_query": "ملعب بني ملال"
+    }
+  },
+  "350438b49ca20683": {
+    "fingerprint": "e8148f7d5a248e1164cb7cb858ede70c634a181ba8e22784061d9fe87e4836d0",
+    "result": {
+      "candidate_id": "350438b49ca20683",
+      "triage": "maybe",
+      "event_type": "sports",
+      "event_summary": "نظم بمدينة جرسيف سباق خطوات النصر المكرس لثقافة الرياضة النسوية.",
+      "event_date": null,
+      "locality": "جرسيف",
+      "venue": null,
+      "evidence_quote": "جرسيف.. سباق \"خطوات النصر\" يكرس ثقافة الرياضة النسوية",
+      "reason": "العنوان يشير إلى نشاط رياضي نسوي بمدينة جرسيف، لكن محتوى الصفحة غير مستخرج ويتطلب التحقق.",
+      "confidence": 0.7,
+      "needs_location_research": true,
+      "venue_search_query": "سباق خطوات النصر جرسيف"
     }
   }
 }
