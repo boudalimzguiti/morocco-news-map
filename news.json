@@ -1,6 +1,71 @@
 {
-  "last_updated": "2026-12-20T18:02:13.021489Z",
+  "last_updated": "2026-12-20T22:12:27.377034Z",
   "articles": [
+    {
+      "id": "auto-ed961a1600c069c3",
+      "title": "Club of Moroccan Magistrates National Council Meets in Sale, Renews Advocacy on Allowances and Judicial Independence - Fes News Media",
+      "summary": "The National Council of the Club of Moroccan Magistrates held its meeting in Sale to discuss judicial independence and magistrates' professional conditions.",
+      "category": "Society",
+      "city": "Hotel Dawliz, Sale",
+      "lat": 34.0285097,
+      "lng": -6.815504,
+      "date": "2026-12-20",
+      "published_at": "2026-12-20T20:18:43Z",
+      "source_name": "Fes News Media",
+      "url": "https://fesnews.media/324150/club-of-moroccan-magistrates-national-council-sale-communique-dec-2026/"
+    },
+    {
+      "id": "auto-97a852a3548e4a65",
+      "title": "Three New Year Traditions Find Common Ground in Rabat",
+      "summary": "Rabat hosted an intercultural New Year celebration bringing together Moroccan, Amazigh, and Russian traditions through folklore festivities.",
+      "category": "Society",
+      "city": "Rabat",
+      "lat": 34.02088,
+      "lng": -6.84165,
+      "date": "2026-12-20",
+      "published_at": "2026-12-20T19:49:13Z",
+      "source_name": "Morocco World News",
+      "url": "https://www.moroccoworldnews.com/2026/12/352073/three-new-year-traditions-find-common-ground-in-rabat/"
+    },
+    {
+      "id": "auto-b0d038c93842903c",
+      "title": "Nabil Haryouli to Make WFL Debut in Casablanca",
+      "summary": "The World Fighting League announced its debut kickboxing event in Morocco, scheduled for February 6, 2027, at Complexe Sportif Mohammed V in Casablanca.",
+      "category": "Sports",
+      "city": "Complexe Sportif Mohammed V, Casablanca",
+      "lat": 33.5804328,
+      "lng": -7.6456045,
+      "date": "2026-12-20",
+      "published_at": "2026-12-20T19:37:08Z",
+      "source_name": "Morocco World News",
+      "url": "https://www.moroccoworldnews.com/2026/12/352072/nabil-haryouli-to-make-wfl-debut-in-casablanca/"
+    },
+    {
+      "id": "auto-5913ce71fb922733",
+      "title": "Maroc / États-Unis : Essai inédit d’évacuation médicale autonome à Tan-Tan – Mali Actu",
+      "summary": "The Royal Armed Forces of Morocco and US AFRICOM conducted an autonomous medical evacuation trial using an AI-piloted aircraft in Tan-Tan.",
+      "category": "Society",
+      "city": "Centre africain d’entraînement et d’expérimentation multidomaine (AMTEC), Tan-Tan",
+      "lat": 28.438,
+      "lng": -11.103,
+      "date": "2026-12-20",
+      "published_at": "2026-12-20T19:29:19Z",
+      "source_name": "Mali Actu",
+      "url": "https://maliactu.net/maroc-etats-unis-essai-inedit-devacuation-medicale-autonome-a-tan-tan/"
+    },
+    {
+      "id": "auto-8eb186a70ba5c70c",
+      "title": "مجموعة ماريوت الدولية تعزّز محفظة فنادقها الفاخرة في المغرب - الجريدة 24",
+      "summary": "مجموعة ماريوت الدولية تعزّز محفظة فنادقها الفاخرة في المغرب - الجريدة 24",
+      "category": "Economy",
+      "city": "طريق أمزميز, Marrakech",
+      "lat": 31.6323358,
+      "lng": -8.0802014,
+      "date": "2026-12-20",
+      "published_at": "2026-12-20T17:33:30Z",
+      "source_name": "الجريدة 24",
+      "url": "https://aljarida24.ma/p/actualites/366592/"
+    },
     {
       "id": "auto-4fe3e71c8e65f4f1",
       "title": "Fez’s Atlas neighbourhood calls for shelter for people sleeping rough in cold weather - Fes News Media",
@@ -30,28 +95,15 @@
     {
       "id": "auto-41188776627a4698",
       "title": "Former Raja Casablanca President Mohamed Aouzal Dies at 84",
-      "summary": "Former Raja Club Athletic president Mohamed Aouzal passed away at the age of 84 following an illness.",
+      "summary": "Former Raja Club Athletic president Mohamed Aouzal passed away on Sunday, December 20, 2026, at the age of 84 following an illness.",
       "category": "Society",
-      "city": "Casablanca",
-      "lat": 33.57311,
-      "lng": -7.58984,
+      "city": "Ain Sebaa local prison, Casablanca",
+      "lat": 33.6098538,
+      "lng": -7.5523115,
       "date": "2026-12-20",
       "published_at": "2026-12-20T16:08:03Z",
       "source_name": "Morocco World News",
       "url": "https://www.moroccoworldnews.com/2026/12/352047/former-raja-casablanca-president-mohamed-aouzal-dies-at-84/"
-    },
-    {
-      "id": "auto-be84d593238f90ea",
-      "title": "أخبار المغرب العاجلة",
-      "summary": "The Water and Forests agency denied gazelle hunting in Sidi Ifni and reported three other hunting violations.",
-      "category": "Society",
-      "city": "Sidi Ifni",
-      "lat": 29.3792,
-      "lng": -10.173,
-      "date": "2026-12-20",
-      "published_at": "2026-12-20T15:44:48Z",
-      "source_name": "Google News",
-      "url": "https://inews.ma/news/8875590"
     },
     {
       "id": "auto-d784d17bf4c7f6bb",
@@ -65,19 +117,6 @@
       "published_at": "2026-12-20T15:36:35Z",
       "source_name": "Fes News Media",
       "url": "https://fesnews.media/324132/grand-stade-fez-2030-smart-digital-brain-green-stadium-fifa/"
-    },
-    {
-      "id": "auto-4c94e1638e71f191",
-      "title": "مشاهدة مباراة حسنية أكادير والنادي المكناسي بث مباشر علي الرياضية المغربية 3 في الدوري المغربي",
-      "summary": "Hassania Agadir plays against Wydad de Fès (Maghreb de Fès / Moghreb Athletic de Tetouan / or similar local club context) in the Botola Pro Moroccan League.",
-      "category": "Sports",
-      "city": "Agadir",
-      "lat": 30.42018,
-      "lng": -9.59815,
-      "date": "2026-12-20",
-      "published_at": "2026-12-20T15:10:01Z",
-      "source_name": "صحيفة اخبارنا",
-      "url": "https://www.akhbrna.ae/sports/mwad-mbaraa-hsnya-akadyr-walnady/"
     },
     {
       "id": "auto-248e4eac1f708180",
@@ -210,19 +249,6 @@
       "url": "https://fesnews.media/324129/grand-stade-fez-2030-sgtm-contract-engineering-local-economy/"
     },
     {
-      "id": "auto-33d71c8b250f703e",
-      "title": "بديعة الراضي تُنتخب بالإجماع لولاية جديدة على رأس رابطة كاتبات المغرب",
-      "summary": "Badiâa Radi was unanimously re-elected as president of the Moroccan Women Writers Association during its extraordinary national congress in Rabat.",
-      "category": "Society",
-      "city": "Rabat",
-      "lat": 34.02088,
-      "lng": -6.84165,
-      "date": "2026-12-20",
-      "published_at": "2026-12-20T12:15:01Z",
-      "source_name": "Elhadat24",
-      "url": "https://www.elhadat24.com/culture/299853/"
-    },
-    {
       "id": "auto-96cd17be615d3548",
       "title": "LDC CAF : le Horoya AC tombe au Maroc et s’éloigne de la qualification",
       "summary": "Horoya AC suffered a 4-0 defeat against Maghreb de Fès at the Stade d’Honneur in Meknes during the CAF Champions League group stage.",
@@ -249,32 +275,6 @@
       "url": "https://inews.ma/article/8875105"
     },
     {
-      "id": "auto-02140512edd1dd65",
-      "title": "ضربة أمنية بالداوديات تُسقط مروّجاً للمخدرات والخمور وتحجز كيلوغرامين من المعجون وكمية من الكوكايين - مراكش الاخبارية",
-      "summary": "A security operation in the Daoudiat district of Marrakesh led to the arrest of a drug dealer and the seizure of illegal substances.",
-      "category": "Society",
-      "city": "الداوديات, مراكش",
-      "lat": 31.653858,
-      "lng": -7.9938905,
-      "date": "2026-12-20",
-      "published_at": "2026-12-20T11:00:37Z",
-      "source_name": "مراكش الاخبارية",
-      "url": "https://marrakech7.com/0-711/"
-    },
-    {
-      "id": "auto-91d02045e9b0f1cd",
-      "title": "المغرب يعزز أسطوله السككي بـ40 قاطرة صينية جديدة استعدادا لمونديال 2030 - جريدة السفير 24 Assafir",
-      "summary": "المكتب الوطني للسكك الحديدية يتسلم 40 قاطرة جديدة مصنعة في الصين عبر ميناء الدار البيضاء استعداداً لمونديال 2030.",
-      "category": "Economy",
-      "city": "ميناء الدار البيضاء, الدار البيضاء",
-      "lat": 33.5989919,
-      "lng": -7.6120293,
-      "date": "2026-12-20",
-      "published_at": "2026-12-20T10:39:05Z",
-      "source_name": "السفير 24",
-      "url": "https://assafir24.ma/220712/"
-    },
-    {
       "id": "auto-45f432792c2f473d",
       "title": "مراكش.. قرب تفويت استغلال مواقف السيارات والدراجات وسط تساؤلات حول التعريفة ومجانية الوقوف - المراكشية ..أول إخبارية في المغرب",
       "summary": "تستعد جماعة المشور القصبة بمراكش لتفويت استغلال مواقف السيارات والدراجات برسم سنة 2027.",
@@ -286,19 +286,6 @@
       "published_at": "2026-12-20T10:10:36Z",
       "source_name": "المراكشية",
       "url": "https://www.almarrakchia.net/parkings-marrakech-mechouar-kasbah-2027/"
-    },
-    {
-      "id": "auto-c93f8f81cd5a2aba",
-      "title": "بحث تعزيز التعاون الاقتصادي بين \"رجال الأعمال\" و\"اتحاد مقاولات المغرب\"",
-      "summary": "بحث رئيس جمعية رجال الأعمال الأردنيين مع رئيس فرع الاتحاد العام لمقاولات المغرب بطنجة تعزيز التعاون الاقتصادي.",
-      "category": "Economy",
-      "city": "ميناء طنجة المتوسط, طنجة",
-      "lat": 35.4477578,
-      "lng": -6.0230397,
-      "date": "2026-12-20",
-      "published_at": "2026-12-20T09:31:12Z",
-      "source_name": "وكالة عمان جو الاخبارية",
-      "url": "https://www.ammanjo.co/article/285193"
     },
     {
       "id": "auto-f2625ba1eb857862",
@@ -327,6 +314,19 @@
       "url": "https://ar.sport.le360.ma/football/ligue-des-champions-caf/Y23A7UN6LBBEDAUH6KGYF4O65Q/"
     },
     {
+      "id": "auto-a58a4fa10d048edb",
+      "title": "Dutch suspect accused of organizing deadly Overasselt attack arrested in Morocco",
+      "summary": "Dutch suspect accused of organizing deadly Overasselt attack arrested in Morocco",
+      "category": "Society",
+      "city": "Rabat",
+      "lat": 34.02088,
+      "lng": -6.84165,
+      "date": "2026-12-20",
+      "published_at": "2026-12-20T07:45:15Z",
+      "source_name": "NL Times",
+      "url": "https://nltimes.nl/2026/12/20/dutch-suspect-accused-organizing-deadly-overasselt-attack-arrested-morocco"
+    },
+    {
       "id": "auto-8cad6443b56b61b2",
       "title": "دوري أبطال إفريقيا.. الزمالك ونهضة بركان يعزّزان صدارتهما ورباعية للمغرب الفاسي | التلفزيون العربي",
       "summary": "Nahdat Berkane defeated Simba SC 1-0 at the municipal stadium in Berkane, and Maghreb Fes won 4-0 against Horoya AC in CAF Champions League matches.",
@@ -338,19 +338,6 @@
       "published_at": "2026-12-20T07:32:22Z",
       "source_name": "التلفزيون العربي",
       "url": "https://www.alaraby.com/news/%D8%AF%D9%88%D8%B1%D9%8A-%D8%A3%D8%A8%D8%B7%D8%A7%D9%84-%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D9%88%D9%86%D9%87%D8%B6%D8%A9-%D8%A8%D8%B1%D9%83%D8%A7%D9%86-%D9%8A%D8%B9%D8%B2%D8%B2%D8%A7%D9%86-%D8%B5%D8%AF%D8%A7%D8%B1%D8%AA%D9%87%D9%85%D8%A7-%D9%88%D8%B1%D8%A8%D8%A7%D8%B9%D9%8A%D8%A9-%D9%84%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D8%A7%D9%84%D9%81%D8%A7%D8%B3%D9%8A"
-    },
-    {
-      "id": "auto-0177c841d10186b0",
-      "title": "أرادي كابيتال تتفق على شراء أنفابلاس مول بالدار البيضاء - Detafour",
-      "summary": "Aradei Capital agreed to purchase AnfaPlace Mall in Casablanca.",
-      "category": "Economy",
-      "city": "AnfaPlace Mall, Casablanca",
-      "lat": 33.598333,
-      "lng": -7.6642509,
-      "date": "2026-12-20",
-      "published_at": "2026-12-20T07:06:28Z",
-      "source_name": "Detafour",
-      "url": "https://detafour.com/%D8%A3%D8%B1%D8%A7%D8%AF%D9%8A-%D9%83%D8%A7%D8%A8%D9%8A%D8%AA%D8%A7%D9%84-%D8%B4%D8%B1%D8%A7%D8%A1-%D8%A3%D9%86%D9%81%D8%A7%D8%A8%D9%84%D8%A7%D8%B3-%D9%85%D9%88%D9%84/"
     },
     {
       "id": "auto-ff59a34c11be8b18",
@@ -371,8 +358,8 @@
       "summary": "The Nador West Med port project strengthens Morocco's position as a maritime hub, according to the MSC Group CEO.",
       "category": "Economy",
       "city": "ميناء الناظور غرب المتوسط, Nador",
-      "lat": 35.16813,
-      "lng": -2.93352,
+      "lat": 35.2411,
+      "lng": -3.1699,
       "date": "2026-12-20",
       "published_at": "2026-12-20T05:31:52Z",
       "source_name": "| MapNews",
@@ -390,6 +377,19 @@
       "published_at": "2026-12-20T04:41:01Z",
       "source_name": "اخبارك نت",
       "url": "http://akhbarak.net/news/details/49617419/3/%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9-%D8%A8%D9%8A%D8%B1%D8%A7%D9%85%D9%8A%D8%AF%D8%B2-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D8%A7%D9%84%D9%81%D8%A7%D8%B3%D9%8A-%D9%8A%D9%81%D9%88%D8%B2-%D8%B9%D9%84%D9%89-%D8%AD%D9%88%D8%B1%D9%8A%D8%A7-%D9%83%D9%88%D9%86%D8%A7%D9%83%D8%B1%D9%8A-%D8%A8%D8%B1%D8%A8%D8%A7%D8%B9%D9%8A%D8%A9-%D9%81%D9%8A-%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A3%D8%A8%D8%B7%D8%A7%D9%84"
+    },
+    {
+      "id": "auto-c9ac1db85d9ced90",
+      "title": "المغرب التطواني يعزز انفتاحه على أندية الهواة بعمالة المضيق الفنيدق",
+      "summary": "رئيس نادي المغرب التطواني يجري زيارات ميدانية إلى مدينتي مرتيل والفنيدق لتعزيز التعاون مع أندية الهواة.",
+      "category": "Sports",
+      "city": "ملعب حيضرة, الفنيدق",
+      "lat": 35.8261512,
+      "lng": -5.3646683,
+      "date": "2026-12-20",
+      "published_at": "2026-12-20T00:00:00Z",
+      "source_name": "هالة أنفو",
+      "url": "https://halainfo.ma/2026/12/20/%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d8%a7%d9%84%d8%aa%d8%b7%d9%88%d8%a7%d9%86%d9%8a-%d9%8a%d8%b9%d8%b2%d8%b2-%d8%a7%d9%86%d9%81%d8%aa%d8%a7%d8%ad%d9%87-%d8%b9%d9%84%d9%89-%d8%a3%d9%86%d8%af%d9%8a/"
     },
     {
       "id": "auto-1f4f7b36dd22b787",
@@ -429,6 +429,19 @@
       "published_at": "2026-12-19T23:32:05Z",
       "source_name": "belbalady",
       "url": "https://belbalady.net/7733766"
+    },
+    {
+      "id": "auto-32a9b33ef918288e",
+      "title": "أخبار المغرب العاجلة",
+      "summary": "تم توقيف ثلاثة قاصرين بقبضة الأمن على خلفية سرقة صيدلية ببني ملال.",
+      "category": "Society",
+      "city": "بني ملال",
+      "lat": 32.3336981,
+      "lng": -6.3535899,
+      "date": "2026-12-19",
+      "published_at": "2026-12-19T23:28:36Z",
+      "source_name": "Google News",
+      "url": "https://inews.ma/news/8874257"
     },
     {
       "id": "auto-1472d216207d4d53",
@@ -483,6 +496,19 @@
       "url": "https://alquds.com/ar/posts/529885-moroccan-teams-win-african-champions-league-matches"
     },
     {
+      "id": "auto-c064542d78fa9a78",
+      "title": "AS FAR Snatch Late Winner to Beat Azam FC in CAF Confederation Cup",
+      "summary": "AS FAR secured a 1-0 victory over Tanzania's Azam FC at the Olympic Stadium in Rabat during the CAF Confederation Cup group stage.",
+      "category": "Sports",
+      "city": "Olympic Stadium, Rabat",
+      "lat": 33.9598204,
+      "lng": -6.889071,
+      "date": "2026-12-19",
+      "published_at": "2026-12-19T22:39:59Z",
+      "source_name": "Morocco World News",
+      "url": "https://www.moroccoworldnews.com/2026/12/351981/as-far-snatch-late-winner-to-beat-azam-fc-in-caf-confederation-cup/"
+    },
+    {
       "id": "auto-940b135e6ddc95cf",
       "title": "Fez-Saiss Airport Set for Major DVOR/DME Air Navigation Upgrade Under 39.84M MAD ONDA Modernization Program - Fes News Media",
       "summary": "Fez-Saiss International Airport is set to undergo a major 39.84 million dirham air navigation upgrade of its DVOR/DME systems under an ONDA modernization program.",
@@ -507,6 +533,19 @@
       "published_at": "2026-12-19T22:00:17Z",
       "source_name": "H-NEWS",
       "url": "https://hnews.ma/118979/"
+    },
+    {
+      "id": "auto-4966e74d6c27086c",
+      "title": "أمين الكرمة يشيد بفوز المغرب الفاسي على حوريا كوناكري",
+      "summary": "Maghreb Fes defeated Horoya Conakry in the CAF Champions League group stage match held at the Honorary Stadium in Meknes.",
+      "category": "Sports",
+      "city": "الملعب الشرفي بمدينة مكناس, مكناس",
+      "lat": 33.8911836,
+      "lng": -5.5394126,
+      "date": "2026-12-19",
+      "published_at": "2026-12-19T21:57:20Z",
+      "source_name": "radiomars.ma",
+      "url": "https://radiomars.ma/أمين-الكرمة-فوز-المغرب-الفاسي-حوريا-كو/"
     },
     {
       "id": "auto-2aa15ee258e9cbaa",
@@ -535,19 +574,6 @@
       "url": "https://tanwer.ma/2026/12/19/مراكش-تناقش-مستقبل-الصحراء-المغربية-ب/"
     },
     {
-      "id": "auto-e53630e92b4a00fd",
-      "title": "المغرب الفاسي يشعل المنافسة.. ترتيب مجموعة بيراميدز بدوري الأبطال | مصراوي",
-      "summary": "فاز فريق المغرب الفاسي على نظيره حوريا كوناكري الغيني بنتيجة 4-0 على الملعب الشرفي بمدينة مكناس ضمن دوري أبطال إفريقيا.",
-      "category": "Sports",
-      "city": "الملعب الشرفي بمدينة مكناس, مكناس",
-      "lat": 33.8911836,
-      "lng": -5.5394126,
-      "date": "2026-12-19",
-      "published_at": "2026-12-19T21:50:55Z",
-      "source_name": "Masrawy",
-      "url": "https://www.masrawy.com/sports/sports-arab-international/details/2026/12/19/3096514/%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D8%A7%D9%84%D9%81%D8%A7%D8%B3%D9%8A-%D9%8A%D8%B4%D8%B9%D9%84-%D8%A7%D9%84%D9%85%D9%86%D8%A7%D9%81%D8%B3%D8%A9-%D8%AA%D8%B1%D8%AA%D9%8A%D8%A8-%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9-%D8%A8%D9%8A%D8%B1%D8%A7%D9%85%D9%8A%D8%AF%D8%B2-%D8%A8%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A3%D8%A8%D8%B7%D8%A7%D9%84"
-    },
-    {
       "id": "auto-f9510eabbcf241d0",
       "title": "نهضة بركان المغربي يهزم سيمبا التنزاني بركلة جزاء في دوري أبطال أفريقيا",
       "summary": "RS Berkane defeated Tanzania's Simba SC 1-0 in a CAF Champions League match.",
@@ -559,19 +585,6 @@
       "published_at": "2026-12-19T21:45:00Z",
       "source_name": "Al Wahda News",
       "url": "https://alwahdanews.ae/articles/%D9%86%D9%87%D8%B6%D8%A9-%D8%A8%D8%B1%D9%83%D8%A7%D9%86-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%D9%8A-%D9%8A%D9%87%D8%B2%D9%85-%D8%B3%D9%8A%D9%85%D8%A8%D8%A7-%D8%A7%D9%84%D8%AA%D9%86%D8%B2%D8%A7%D9%86%D9%8A-%D8%A8%D8%B1%D9%83%D9%84%D8%A9-%D8%AC%D8%B2%D8%A7%D8%A1-%D9%81%D9%8A-%D8%AF%D9%88%D8%B1%D9%8A-%D8%A3%D8%A8%D8%B7%D8%A7%D9%84-%D8%A3%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7"
-    },
-    {
-      "id": "auto-d2ba8ccf1f56eee6",
-      "title": "المغرب الفاسي يهزم حوريا كوناكري برباعية نظيفة في دوري أبطال أفريقيا",
-      "summary": "Maghreb de Fès beat Guinea's Horoya AC 4-0 at the Stade d'Honneur in Meknes in the CAF Champions League.",
-      "category": "Sports",
-      "city": "الملعب الشرفي بمكناس, Meknes",
-      "lat": 33.89352,
-      "lng": -5.54727,
-      "date": "2026-12-19",
-      "published_at": "2026-12-19T21:38:00Z",
-      "source_name": "يابلادي",
-      "url": "https://ar.yabiladi.com/articles/details/211097/المغرب-الفاسي-يهزم-حوريا-كوناكري.html"
     },
     {
       "id": "auto-91138e56a70756fd",
@@ -782,6 +795,19 @@
       "url": "https://www.365scores.com/ar/news/magazine/%d9%85%d8%a8%d8%a7%d8%b4%d8%b1-%d9%85%d8%a8%d8%a7%d8%b1%d8%a7%d8%a9-%d9%86%d9%87%d8%b6%d8%a9-%d8%a8%d8%b1%d9%83%d8%a7%d9%86-%d8%b6%d8%af-%d8%b3%d9%8a%d9%85%d8%a8%d8%a7-%d9%81%d9%8a-%d8%a7%d9%84%d8%ac/"
     },
     {
+      "id": "auto-8a5b08d9f3090259",
+      "title": "مشاهدة مباراة نهضة بركان وسيمبا بث مباشر علي قناة beIN SPORTS 2 في دوري أبطال أفريقيا",
+      "summary": "Renaissance Sportive de Berkane plays against Simba SC of Tanzania in the CAF Champions League group stage at the Municipal Stadium of Berkane.",
+      "category": "Sports",
+      "city": "الملعب البلدي لبركان, Berkane",
+      "lat": 34.9272637,
+      "lng": -2.3261015,
+      "date": "2026-12-19",
+      "published_at": "2026-12-19T18:31:10Z",
+      "source_name": "صحيفة اخبارنا",
+      "url": "https://www.akhbrna.ae/sports/mshahda-mbaraa-nhda-brkan-wsymba/"
+    },
+    {
       "id": "auto-0719d0fce21d0969",
       "title": "Morocco awards royal decorations to 294 serving and retired police personnel - Fes News Media",
       "summary": "A total of 294 serving and retired members of Morocco’s General Directorate of National Security received royal decorations presided over by Abdellatif Hammouchi.",
@@ -806,19 +832,6 @@
       "published_at": "2026-12-19T18:20:26Z",
       "source_name": "كِشـ24",
       "url": "https://kech24.com/%d8%b7%d9%86%d8%ac%d8%a9-%d8%a7%d9%84%d9%85%d8%aa%d9%88%d8%b3%d8%b7-%d8%a7%d9%84%d9%82%d8%a7%d8%a8%d8%b6%d8%a9-%d8%aa%d8%b9%d8%b2%d8%b2-%d8%b3%d9%8a%d8%b7%d8%b1%d8%aa%d9%87%d8%a7-%d8%b9%d9%84%d9%89-%d9%85%d8%b1%d8%b3%d9%89-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8.html"
-    },
-    {
-      "id": "auto-34cf42d182a36362",
-      "title": "أخبار المغرب العاجلة",
-      "summary": "مجموعة سوس ماسة الصحية تتحرك لمعالجة الاختلالات المسجلة في مستشفى إنزكان.",
-      "category": "Society",
-      "city": "مستشفى إنزكان, إنزكان",
-      "lat": 30.357194,
-      "lng": -9.5470647,
-      "date": "2026-12-19",
-      "published_at": "2026-12-19T17:57:58Z",
-      "source_name": "Google News",
-      "url": "https://inews.ma/news/8873648"
     },
     {
       "id": "auto-e21e4de27ef0bbeb",
@@ -956,8 +969,8 @@
       "summary": "The CAF Champions League group stage match between Maghreb Fès and Horoya AC is hosted at the Honorary Stadium in Meknes.",
       "category": "Sports",
       "city": "الملعب الشرفي بمكناس, Meknes",
-      "lat": 33.8915,
-      "lng": -5.53957,
+      "lat": 33.89352,
+      "lng": -5.54727,
       "date": "2026-12-19",
       "published_at": "2026-12-19T12:37:55Z",
       "source_name": "قناة ومنصة المشهد - أخبار العالم اليوم",
@@ -1031,7 +1044,7 @@
     {
       "id": "auto-150e73a1a72a5d77",
       "title": "المغرب التطواني يترقب مواجهتين صعبتين أمام المغرب الفاسي والجيش الملكي",
-      "summary": "المغرب أتلتيك تطوان يستعد لاستقبال الجيش الملكي بملعب سانية الرمل ضمن منافسات البطولة الوطنية الاحترافية.",
+      "summary": "يستعد فريق المغرب أتلتيك تطوان لاستقبال الجيش الملكي بملعب سانية الرمل ضمن منافسات البطولة الوطنية الاحترافية.",
       "category": "Sports",
       "city": "ملعب سانية الرمل, تطوان",
       "lat": 35.5938571,
@@ -1066,32 +1079,6 @@
       "published_at": "2026-12-19T11:19:15Z",
       "source_name": "inews.ma",
       "url": "https://inews.ma/article/8872796-%D9%85%D8%B5%D8%B1%D8%B9%20%D9%81%D8%AA%D8%A7%D8%AA%D9%8A%D9%86%20%D8%A5%D8%AB%D8%B1%20%D8%A7%D9%86%D9%87%D9%8A%D8%A7%D8%B1%20%D8%B5%D8%AE%D8%B1%D9%8A%20%D8%A8%D8%B4%D8%A7%D8%B7%D8%A6%20%D8%B4%D9%85%D8%A7%D9%84%20%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D8%B1-%D9%84%D9%83%D9%85"
-    },
-    {
-      "id": "auto-e40f4d8bbd73b96d",
-      "title": "Inside Emirates’ new Dh20 million luxury lounge at Casablanca airport",
-      "summary": "Emirates opened a new Dh20 million luxury lounge at Casablanca Mohammed V International Airport.",
-      "category": "Economy",
-      "city": "Casablanca Mohammed V International Airport, Casablanca",
-      "lat": 33.3692836,
-      "lng": -7.5870086,
-      "date": "2026-12-19",
-      "published_at": "2026-12-19T09:54:07Z",
-      "source_name": "Gulf News",
-      "url": "https://gulfnews.com/business/aviation/emirates-opens-dh20-million-luxury-lounge-at-casablanca-airport-1.500789567"
-    },
-    {
-      "id": "auto-acc7864c7d6e1dda",
-      "title": "أخبار المغرب العاجلة",
-      "summary": "Residents near the Marrakech stadium and in other neighborhoods have raised various local concerns regarding traffic lights, road rehabilitation, and reckless driving.",
-      "category": "Society",
-      "city": "Marrakech",
-      "lat": 31.62947,
-      "lng": -7.98108,
-      "date": "2026-12-19",
-      "published_at": "2026-12-19T09:49:04Z",
-      "source_name": "inews.ma",
-      "url": "https://inews.ma/article/8872629"
     },
     {
       "id": "auto-676dedba50f7525f",
@@ -1224,19 +1211,6 @@
       "url": "https://www.youm7.com/story/2026/12/19/مجموعة-بيراميدز-المغرب-الفاسي-يسعى-لإنقاذ-مشواره-الأفريقي-أمام-حوريا/7659968"
     },
     {
-      "id": "auto-6d4f9f558eae84b3",
-      "title": "نهضة بركان يواصل انطلاقته القوية إفريقيًا.. والمغرب الفاسي يحقق فوزه الأول برباعية",
-      "summary": "RS Berkane defeated Simba SC 1-0 and Maghreb de Fès defeated Horoya Conakry 4-0 in the CAF Champions League group stage.",
-      "category": "Sports",
-      "city": "Berkane",
-      "lat": 34.9185,
-      "lng": -2.3229,
-      "date": "2026-12-19",
-      "published_at": "2026-12-19T00:00:00Z",
-      "source_name": "شبكة مصدر الاخبارية",
-      "url": "https://msdrnews.com/133657/نهضة-بركان-يواصل-انطلاقته-القوية-إفريقيا-والمغرب-الفاسي-يحقق-فوزه-الأول-برباعية"
-    },
-    {
       "id": "auto-1d55b1d9bf10d926",
       "title": "عضو بجماعة فاس هذه نقطة سوداء فتاريخك - Attasiaa",
       "summary": "A member of the Fez municipal council was criticized in a political exchange.",
@@ -1287,175 +1261,6 @@
       "published_at": "2026-12-18T22:38:34Z",
       "source_name": "Morocco World News",
       "url": "https://www.moroccoworldnews.com/2026/12/351853/marrakech-safi-aims-to-join-worlds-30-top-tourism-destinations-by-2032/"
-    },
-    {
-      "id": "auto-960e7d80b19249fd",
-      "title": "الرباط.. افتتاح معرض \"مقامات صوفية\" للفنان التشكيلي محمد مكوار | Page 1424 | MAP - | MapNews",
-      "summary": "تم افتتاح معرض \"مقامات صوفية\" للفنان التشكيلي محمد مكوار في مدينة الرباط.",
-      "category": "Society",
-      "city": "الرباط",
-      "lat": 35.6863307,
-      "lng": -5.3284684,
-      "date": "2026-12-18",
-      "published_at": "2026-12-18T22:10:57Z",
-      "source_name": "| MapNews",
-      "url": "https://www.mapnews.ma/ar/actualites/%D8%AB%D9%82%D8%A7%D9%81%D8%A9/%D8%A7%D9%84%D8%B1%D8%A8%D8%A7%D8%B7-%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD-%D9%85%D8%B9%D8%B1%D8%B6-%D9%85%D9%82%D8%A7%D9%85%D8%A7%D8%AA-%D8%B5%D9%88%D9%81%D9%8A%D8%A9-%D9%84%D9%84%D9%81%D9%86%D8%A7%D9%86-%D8%A7%D9%84%D8%AA%D8%B4%D9%83%D9%8A%D9%84%D9%8A-%D9%85%D8%AD%D9%85%D8%AF-%D9%85%D9%83%D9%88%D8%A7%D8%B1?page=1423"
-    },
-    {
-      "id": "auto-d28fbcaf9c522b5f",
-      "title": "أخبار المغرب العاجلة",
-      "summary": "تم تجديد التأكيد على موقف غامبيا من الصحراء المغربية خلال لقاء رسمي عُقد في العاصمة الرباط.",
-      "category": "Society",
-      "city": "الرباط",
-      "lat": 34.011215,
-      "lng": -6.821654,
-      "date": "2026-12-18",
-      "published_at": "2026-12-18T21:05:53Z",
-      "source_name": "Google News",
-      "url": "https://inews.ma/news/8871736"
-    },
-    {
-      "id": "auto-fbe3062452d53dbd",
-      "title": "Morocco Seeks to Expand Economic Ties With India Through Joint Investments",
-      "summary": "Morocco Seeks to Expand Economic Ties With India Through Joint Investments",
-      "category": "Economy",
-      "city": "Kenitra",
-      "lat": 34.26101,
-      "lng": -6.5802,
-      "date": "2026-12-18",
-      "published_at": "2026-12-18T21:04:24Z",
-      "source_name": "Morocco World News",
-      "url": "https://www.moroccoworldnews.com/2026/12/351845/morocco-seeks-to-expand-economic-ties-with-india-through-joint-investments/"
-    },
-    {
-      "id": "auto-f6074865a981a343",
-      "title": "وجدة.. اطلاق أشغال بناء المركز الاستشفائي الجهوي الجديد - | MapNews",
-      "summary": "Launch of construction works for the new regional hospital center in Oujda.",
-      "category": "Economy",
-      "city": "المركز الاستشفائي الجهوي الجديد, وجدة",
-      "lat": 34.6953147,
-      "lng": -1.901267,
-      "date": "2026-12-18",
-      "published_at": "2026-12-18T20:26:27Z",
-      "source_name": "| MapNews",
-      "url": "https://www.mapnews.ma/ar/actualites/%D8%AC%D9%87%D8%A7%D8%AA/%D9%88%D8%AC%D8%AF%D8%A9-%D8%A7%D8%B7%D9%84%D8%A7%D9%82-%D8%A3%D8%B4%D8%BA%D8%A7%D9%84-%D8%A8%D9%86%D8%A7%D8%A1-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B4%D9%81%D8%A7%D8%A6%D9%8A-%D8%A7%D9%84%D8%AC%D9%87%D9%88%D9%8A-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF"
-    },
-    {
-      "id": "auto-e6241e3ec64ac8c9",
-      "title": "Un avion easyJet Marrakech - Hambourg dérouté vers Lyon après 3h20 de vol à cause d'un membre d'équipage - Actu.fr",
-      "summary": "Un vol easyJet reliant Marrakech à Hambourg a été dérouté vers Lyon en raison d'un problème impliquant un membre d'équipage.",
-      "category": "Sports",
-      "city": "Marrakech",
-      "lat": 31.62947,
-      "lng": -7.98108,
-      "date": "2026-12-18",
-      "published_at": "2026-12-18T19:33:32Z",
-      "source_name": "Actu.fr",
-      "url": "https://actu.fr/auvergne-rhone-alpes/colombier-saugnieu_69299/un-avion-easyjet-marrakech-hambourg-deroute-vers-lyon-apres-3h20-de-vol-a-cause-d-un-membre-d-equipage_65201963.html"
-    },
-    {
-      "id": "auto-6463e6b03ff4430f",
-      "title": "أخبار المغرب العاجلة",
-      "summary": "The Ministry of Health dismissed health officials in Ouarzazate and reinstated a previously dismissed official.",
-      "category": "Society",
-      "city": "Ouarzazate",
-      "lat": 30.91894,
-      "lng": -6.89341,
-      "date": "2026-12-18",
-      "published_at": "2026-12-18T19:30:33Z",
-      "source_name": "Google News",
-      "url": "https://inews.ma/news/8871651"
-    },
-    {
-      "id": "auto-f538e8d6345acdbb",
-      "title": "Rabat: Remise des certificats aux lauréats de la promotion 2026 de l'IMFRED - | MapNews",
-      "summary": "A certificate delivery ceremony for the graduating class of 2026 of IMFRED took place in Rabat.",
-      "category": "Society",
-      "city": "Rabat",
-      "lat": 34.02088,
-      "lng": -6.84165,
-      "date": "2026-12-18",
-      "published_at": "2026-12-18T19:20:42Z",
-      "source_name": "| MapNews",
-      "url": "https://www.mapnews.ma/fr/actualites/politique/rabat-remise-des-certificats-aux-laur%C3%A9ats-de-la-promotion-2026-de-limfred"
-    },
-    {
-      "id": "auto-babd1ef2acc7ba2d",
-      "title": "Ryanair Adds New Dublin-Tangier Route for 2027",
-      "summary": "Ryanair announced a new direct flight route connecting Dublin and Tangier for 2027.",
-      "category": "Society",
-      "city": "طنجة",
-      "lat": 35.7625681,
-      "lng": -5.8295062,
-      "date": "2026-12-18",
-      "published_at": "2026-12-18T19:14:02Z",
-      "source_name": "Morocco World News",
-      "url": "https://www.moroccoworldnews.com/2026/12/351831/ryanair-adds-new-dublin-tangier-route-for-2027/"
-    },
-    {
-      "id": "auto-dbdf12dfea31dd88",
-      "title": "La batalla no se limita a la final: Marruecos compite con España y Portugal con una joya de Rabat | Goal.com Espana",
-      "summary": "Morocco is competing to host the 2030 World Cup draw using the Rabat Grand Theatre as a proposed venue.",
-      "category": "Economy",
-      "city": "السرع الملكي في الرباط, الرباط",
-      "lat": 33.9676686,
-      "lng": -6.8606551,
-      "date": "2026-12-18",
-      "published_at": "2026-12-18T19:11:17.048000Z",
-      "source_name": "Goal.com",
-      "url": "https://www.goal.com/es/noticias/la-batalla-no-se-limita-a-la-final-marruecos-compite-con-espana-y-portugal-con-una-joya-arquitectonica-de-rabat/bltbd4ad983eb73d06f"
-    },
-    {
-      "id": "auto-3a8bb68d6a2e7f85",
-      "title": "Marrakech : Le Douar organise un réveillon autour du patrimoine marocain - Lebrief",
-      "summary": "Le Douar is organizing a New Year's Eve celebration centered around Moroccan heritage in Marrakech.",
-      "category": "Society",
-      "city": "Marrakech",
-      "lat": 31.6273858,
-      "lng": -8.0075097,
-      "date": "2026-12-18",
-      "published_at": "2026-12-18T18:26:00Z",
-      "source_name": "Lebrief",
-      "url": "https://www.lebrief.ma/100177400-le-douar-organise-un-reveillon/"
-    },
-    {
-      "id": "auto-6042a5fec8a65e46",
-      "title": "أخبار المغرب العاجلة",
-      "summary": "Russian bookings to Morocco have doubled, with Marrakech leading as the top destination for New Year holidays.",
-      "category": "Economy",
-      "city": "مراكش",
-      "lat": 31.6171435,
-      "lng": -7.9905543,
-      "date": "2026-12-18",
-      "published_at": "2026-12-18T18:10:28Z",
-      "source_name": "Google News",
-      "url": "https://inews.ma/news/8871560"
-    },
-    {
-      "id": "auto-30d675da9ed46cd0",
-      "title": "أخبار المغرب العاجلة",
-      "summary": "A workshop was held in Fez to rehabilitate the Indian hemp (cannabis) sector and enhance its competitiveness.",
-      "category": "Economy",
-      "city": "فاس",
-      "lat": 33.9902792,
-      "lng": -4.9878276,
-      "date": "2026-12-18",
-      "published_at": "2026-12-18T18:09:14Z",
-      "source_name": "Google News",
-      "url": "https://inews.ma/news/8871545"
-    },
-    {
-      "id": "auto-66e8d566bb66695e",
-      "title": "أخبار المغرب العاجلة",
-      "summary": "A doctor at the Tetouan hospital was suspended following the refusal to admit a child suffering from fractures.",
-      "category": "Society",
-      "city": "مستشفى تطوان, تطوان",
-      "lat": 35.5758338,
-      "lng": -5.3780143,
-      "date": "2026-12-18",
-      "published_at": "2026-12-18T18:05:24Z",
-      "source_name": "Google News",
-      "url": "https://inews.ma/news/8871575"
     }
   ]
 }
