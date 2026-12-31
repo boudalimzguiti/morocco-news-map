@@ -1,6 +1,71 @@
 {
-  "last_updated": "2026-12-31T00:26:34.845160Z",
+  "last_updated": "2026-12-31T06:20:53.635415Z",
   "articles": [
+    {
+      "id": "auto-8f35dba1573d24c1",
+      "title": "أطروحة جامعية بفاس تضع احتكار سوق الاتصالات بالمغرب تحت المجهر",
+      "summary": "An academic thesis at the University of Feas examined the telecommunications market monopoly in Morocco and proposed adding a fourth operator to enhance competition.",
+      "category": "Society",
+      "city": "جامعة فاس, فاس",
+      "lat": 33.9902792,
+      "lng": -4.9878276,
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T23:57:08Z",
+      "source_name": "ANFASPRESS",
+      "url": "https://anfaspress.com/news/voir/185535-2026-12-30-11-57-08"
+    },
+    {
+      "id": "auto-2cc9c9473eab89d5",
+      "title": "الداخلة.. توقيف شخص وحجز معمل تقليدي لتقطير مسكر الماحيا بشارع الطاح",
+      "summary": "Security forces in Dakhla arrested a 37-year-old man and dismantled a traditional illicit alcohol distillation lab on Al-Tach Street.",
+      "category": "Society",
+      "city": "شارع الطاح, الداخلة",
+      "lat": 23.6976427,
+      "lng": -15.9392365,
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T23:28:47Z",
+      "source_name": "أحداث الداخلة",
+      "url": "https://ahdatdakhla.com/%d8%a7%d9%84%d8%af%d8%a7%d8%ae%d9%84%d8%a9-%d8%aa%d9%88%d9%82%d9%8a%d9%81-%d8%b4%d8%ae%d8%b5-%d9%88%d8%ad%d8%ac%d8%b2-%d9%85%d8%b9%d9%85%d9%84-%d8%aa%d9%82%d9%84%d9%8a%d8%af%d9%8a-%d9%84%d8%aa%d9%82/"
+    },
+    {
+      "id": "auto-8ec8fb4d35646503",
+      "title": "أخبار المغرب العاجلة",
+      "summary": "أمن مراكش يوقف نقاشة حناء بساحة جامع الفنا للاشتباه في تورطها في النصب على سائحة أجنبية.",
+      "category": "Society",
+      "city": "ساحة جامع الفنا, Marrakech",
+      "lat": 31.6257914,
+      "lng": -7.9888582,
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T22:48:06Z",
+      "source_name": "Google News",
+      "url": "https://inews.ma/news/8899680"
+    },
+    {
+      "id": "auto-b9386fd622bf197e",
+      "title": "جنايات سطات تصدر عقوبة المؤبد بحق \"سفاح ابن أحمد\"",
+      "summary": "قضت محكمة الاستئناف بسطات بالسجن المؤبد في حق المتهم الملقب بـ\"سفاح ابن أحمد\" على خلفية تورطه في جريمة قتل مزدوجة.",
+      "category": "Politics",
+      "city": "محكمة الاستئناف بسطات, Settat",
+      "lat": 33.001,
+      "lng": -7.618,
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T22:47:18Z",
+      "source_name": "Attasiaa",
+      "url": "https://www.attasiaa.com/%d8%ac%d9%86%d8%a7%d9%8a%d8%a7%d8%aa-%d8%b3%d8%b7%d8%a7%d8%aa-%d8%aa%d8%b5%d8%af%d8%b1-%d8%b9%d9%82%d9%88%d8%a8%d8%a9-%d8%a7%d9%84%d9%85%d8%a4%d8%a8%d8%af-%d8%a8%d8%ad%d9%82-%d8%b3%d9%81%d8%a7%d8%ad/"
+    },
+    {
+      "id": "auto-53bf0740c9414f89",
+      "title": "لطيفة الطيبي تطالب بتعزيز الرحلات الجوية من الناظور نحو الرباط ومدن مغربية أخرى - zaiocity.net | زايوسيتي.نت",
+      "summary": "النائبة البرلمانية لطيفة الطيبي توجّه سؤالاً كتابياً تطالب فيه بتعزيز الرحلات الجوية من مطار الناظور العروي نحو الرباط ومدن أخرى.",
+      "category": "Society",
+      "city": "مطار الناظور العروي, Nador",
+      "lat": 34.9876945,
+      "lng": -3.0366815,
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T22:41:17Z",
+      "source_name": "zaiocity.net | زايوسيتي.نت",
+      "url": "https://zaiocity.net/2026/12/30/لطيفة-الطيبي-تطالب-بتعزيز-الرحلات-الج/"
+    },
     {
       "id": "auto-9e8c6e23bffd9db0",
       "title": "Wydad Casablanca beat AS FAR, first home win in 205 days",
@@ -13,19 +78,6 @@
       "published_at": "2026-12-30T22:31:02Z",
       "source_name": "DNE Africa",
       "url": "https://africa.dailynewsegypt.com/wydad-casablanca-beat-as-far/"
-    },
-    {
-      "id": "auto-a425211b2f6d948a",
-      "title": "بني ملال خنيفرة.. توقيع ميثاق جهوي جديد لتحفيز الاستثمار وتحسين مناخ الأعمال في أفق 2030 ..اخبار محلية",
-      "summary": "The Beni Mellal-Khenifra region signed a new regional business climate charter for 2027-2030 to boost investment and local economic development.",
-      "category": "Economy",
-      "city": "Beni Mellal",
-      "lat": 32.33725,
-      "lng": -6.34983,
-      "date": "2026-12-30",
-      "published_at": "2026-12-30T22:21:39Z",
-      "source_name": "برس بي",
-      "url": "https://arabic.pressbee.net/show11204355.html?title=بني-ملال-خنيفرة-توقيع-ميثاق-جهوي-جديد-لتحفيز-الاستثمار-وتحسين-منا"
     },
     {
       "id": "auto-bd0300b79568ca9c",
@@ -56,15 +108,41 @@
     {
       "id": "auto-3d7adf6602e98ee5",
       "title": "مؤجل الجولة الـ8.. نهضة بركان يهزم الفتح والمغرب الفاسي يكتفي بالتعادل أمام الدفاع الجديدي",
-      "summary": "RS Berkane defeated FUS Rabat 1-0 at the Municipal Stadium in Berkane, while Difaâ El Jadida drew with Maghreb Fès on December 30, 2026.",
+      "summary": "Renaissance Berkane defeated Fath Union Sport 1-0 at the Municipal Stadium of Berkane in an Botola Pro postponed match.",
       "category": "Sports",
-      "city": "الملعب البلدي ببركان, Berkane",
+      "city": "الملعب البلدي ببركان, بركان",
       "lat": 34.9272637,
       "lng": -2.3261015,
       "date": "2026-12-30",
-      "published_at": "2026-12-30T22:00:34Z",
-      "source_name": "Le 360 Sport Arabe",
+      "published_at": "2026-12-30T22:01:04Z",
+      "source_name": "سبورت Le360",
       "url": "https://ar.sport.le360.ma/football/H4A7TG23YRBVBO7LBPUQOKCKCM/"
+    },
+    {
+      "id": "auto-1c190a40fa27ee4b",
+      "title": "عامل زاكورة يحذر من إتلاف محاصيل البطيخ المخالفة | Attasiaa التاســــعة",
+      "summary": "The provincial authorities of Zagora held a meeting on December 30, 2026, to tighten controls on watermelon farming and warned that non-compliant crops could face destruction.",
+      "category": "Society",
+      "city": "عمالة زاكورة, زاكورة",
+      "lat": 34.0206392,
+      "lng": -6.8243949,
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T21:35:03Z",
+      "source_name": "Attasiaa",
+      "url": "https://www.attasiaa.com/%d8%b9%d8%a7%d9%85%d9%84-%d8%b2%d8%a7%d9%83%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%a8%d8%b7%d9%8a%d8%ae/"
+    },
+    {
+      "id": "auto-f2615386d58bbec3",
+      "title": "من طنجة إلى الجزيرة الخضراء.. إسبانيا تحاصر \"أسطول الحشيش\" المغربي - الأيام نيوز",
+      "summary": "Spanish security authorities at the Port of Algeciras arrested two travelers coming from Tangier and seized 69 packages of hashish.",
+      "category": "Politics",
+      "city": "ميناء الجزيرة الخضراء, طنجة",
+      "lat": 35.8360447,
+      "lng": -5.5564777,
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T21:19:32Z",
+      "source_name": "الأيام نيوز",
+      "url": "https://elayem.news/من-طنجة-إلى-الجزيرة-الخضراء-إسبانيا-تح/"
     },
     {
       "id": "auto-b5466044a89fcae8",
@@ -78,6 +156,32 @@
       "published_at": "2026-12-30T20:40:04Z",
       "source_name": "Attasiaa",
       "url": "https://www.attasiaa.com/%d8%aa%d8%a7%d9%88%d9%86%d8%a7%d8%aa-%d8%aa%d8%b9%d8%b1%d8%b6-%d8%ad%d8%b5%d9%8a%d9%84%d8%a9-%d9%85%d8%b4%d8%a7%d8%b1%d9%8a%d8%b9-%d8%a7%d9%84%d8%aa%d9%86%d9%85%d9%8a%d8%a9-%d8%a7%d9%84%d8%a8%d8%b4/"
+    },
+    {
+      "id": "auto-4584be23c114e5a1",
+      "title": "الوداد يحسم الكلاسيكو أمام الجيش الملكي والرجاء ينجو من فخ وداد تمارة (فيديو)",
+      "summary": "Wydad Casablanca defeated AS FAR 1-0 in a postponed Botola Pro match at Mohammed V Stadium, while Raja Casablanca drew 1-1 with Wydad Temara.",
+      "category": "Sports",
+      "city": "المركب الرياضي محمد الخامس, Casablanca",
+      "lat": 33.5804328,
+      "lng": -7.6456045,
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T20:29:20Z",
+      "source_name": "الجزيرة نت",
+      "url": "https://www.aljazeera.net/sport/2026/12/30/%d8%a7%d9%84%d8%b1%d8%ac%d8%a7%d8%a1-%d9%88%d8%af%d8%a7%d8%af-%d8%aa%d9%85%d8%a7%d8%b1%d8%a9-%d8%aa%d8%b9%d8%a7%d8%af%d9%84-%d8%af%d9%88%d8%b1%d9%8a-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8"
+    },
+    {
+      "id": "auto-624c5aaa265ab9d1",
+      "title": "Botola Pro: Wydad Beat AS FAR, Raja Held by Wydad Temara",
+      "summary": "Wydad Casablanca won 1-0 against AS FAR at Mohammed V Stadium and Raja Casablanca drew 1-1 with Wydad Temara in Botola Pro fixtures.",
+      "category": "Sports",
+      "city": "Mohammed V Stadium, Casablanca",
+      "lat": 33.5828249,
+      "lng": -7.6468329,
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T20:19:37Z",
+      "source_name": "Morocco World News",
+      "url": "https://www.moroccoworldnews.com/2026/12/353555/botola-pro-wydad-beat-as-far-raja-held-by-wydad-temara/"
     },
     {
       "id": "auto-bc19ffde6af4ecb9",
@@ -119,19 +223,6 @@
       "url": "https://www.elestrechodigital.com/2026/12/30/boluda-lines-conectara-los-puertos-de-cadiz-agadir-y-las-palmas-con-una-nueva-linea-maritima-de-mercancias"
     },
     {
-      "id": "auto-f4e3833fc0f76081",
-      "title": "أخبار المغرب العاجلة",
-      "summary": "تسليم اختصاصات تدبير الشأن الرياضي من مديرية التعليم إلى مديرية الشباب في إطار التوجه الحكومي الجديد بمدينة جرسيف.",
-      "category": "Society",
-      "city": "جرسيف",
-      "lat": 34.9848741,
-      "lng": -3.2442007,
-      "date": "2026-12-30",
-      "published_at": "2026-12-30T19:21:34Z",
-      "source_name": "inews.ma",
-      "url": "https://inews.ma/news/8899293"
-    },
-    {
       "id": "auto-82aaea357db2d6e5",
       "title": "سلطات زاكورة تشدد المراقبة على زراعة البطيخ بنوعيه",
       "summary": "عقدت اللجنة الإقليمية المكلفة بتتبع ومراقبة زراعة البطيخ بزاكورة اجتماعا لتعزيز المراقبة الميدانية وحماية الموارد المائية.",
@@ -158,43 +249,17 @@
       "url": "https://www.hesport.com/الحدادي-لهسبورت-المغرب-بلدي-الثاني-وس-465300.html"
     },
     {
-      "id": "auto-3a606b02d714c37c",
-      "title": "الطريق السيار مراكش – الدار البيضاء.. مصرع ثلاثة أشخاص في اصطدام بين شاحنة وسيارة خفيفة",
-      "summary": "Three people were killed in a collision between a truck and a light vehicle on the highway connecting Marrakech and Casablanca.",
-      "category": "Society",
-      "city": "الطريق السيار مراكش الدار البيضاء, مراكش",
-      "lat": 32.4658391,
-      "lng": -7.9283426,
-      "date": "2026-12-30",
-      "published_at": "2026-12-30T18:18:20Z",
-      "source_name": "مراكش الآن",
-      "url": "https://www.marrakechalaan.com/article-711046"
-    },
-    {
       "id": "auto-b3f5e5e12802c85f",
-      "title": "One moment, please... Loader",
-      "summary": "ONCF is set to permanently close Casablanca's Ennassim train station on January 2.",
+      "title": "ONCF to Permanently Close Casablanca’s Ennassim Train Station on January 2",
+      "summary": "Morocco's National Railways Office (ONCF) announced the permanent closure of Casablanca's Ennassim train station starting January 2, 2027, as part of the Kenitra-Marrakech high-speed rail project.",
       "category": "Sports",
-      "city": "Ennassim Train Station, Casablanca",
-      "lat": 33.5175,
-      "lng": -7.65839,
+      "city": "محطة النسيم, الدار البيضاء",
+      "lat": 33.5379708,
+      "lng": -7.6531473,
       "date": "2026-12-30",
-      "published_at": "2026-12-30T17:45:36Z",
+      "published_at": "2026-12-30T17:43:27Z",
       "source_name": "Morocco World News",
       "url": "https://www.moroccoworldnews.com/2026/12/353527/oncf-to-permanently-close-casablancas-ennassim-train-station-on-january-2/"
-    },
-    {
-      "id": "auto-f509bf8e51f9e594",
-      "title": "أطباء جرسيف يصعدون احتجاجاتهم بسبب عدم التحاق ثلاثة اختصاصيين بالمستشفى الإقليمي",
-      "summary": "Independent union of public sector physicians in Guercif announced a warning protest on January 5, 2027, over unfulfilled specialist appointments.",
-      "category": "Society",
-      "city": "المستشفى الإقليمي لجرسيف, Guercif",
-      "lat": 34.2356822,
-      "lng": -3.3474783,
-      "date": "2026-12-30",
-      "published_at": "2026-12-30T17:30:57Z",
-      "source_name": "العمق المغربي",
-      "url": "https://al3omk.com/1223620.html"
     },
     {
       "id": "auto-626a60da194a810f",
@@ -223,15 +288,28 @@
       "url": "https://www.mapnews.ma/ar/actualites/%D8%AB%D9%82%D8%A7%D9%81%D8%A9/%D8%A7%D9%84%D8%B5%D9%88%D9%8A%D8%B1%D8%A9-%D8%A7%D9%84%D8%AC%D8%A7%D8%B2-%D9%88%D8%A7%D9%84%D9%81%D9%84%D8%A7%D9%85%D9%86%D9%83%D9%88-%D9%88%D8%A7%D9%84%D9%85%D9%88%D8%B3%D9%8A%D9%82%D9%89-%D8%A7%D9%84%D8%B5%D9%88%D9%81%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D8%AE%D8%AA%D8%AA%D8%A7%D9%85-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D8%A9-%D8%A7%D9%84%D9%8010-%D9%84%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86-%E2%80%9C%D8%A7%D9%84%D8%AC%D8%A7%D8%B2"
     },
     {
+      "id": "auto-7320e553552a1230",
+      "title": "أوكايمدن تختنق.. سيارات وسط المروج وبحيرة مهددة بالتدهور والأجوادي يدق ناقوس الخطر",
+      "summary": "أثار نائب برلماني عبر سؤال كتابي تفاقم المشاكل البيئية وتدهور بحيرة ومروج محطة أوكايمدن بإقليم الحوز بسبب الاستعمال العشوائي للمركبات.",
+      "category": "Society",
+      "city": "محطة أوكايمدن, أوكايمدن",
+      "lat": 31.205279,
+      "lng": -7.8613235,
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T17:00:06Z",
+      "source_name": "مراكش الاخبارية",
+      "url": "https://marrakech7.com/00210-2/"
+    },
+    {
       "id": "auto-4460ba457adfe040",
-      "title": "One moment, please... Loader",
-      "summary": "شركة بولودا تطلق خطا بحريا جديدا يربط بين أكادير وجزر الكناري وقادس.",
+      "title": "Boluda Launches New Shipping Route Between Agadir, Canary Islands and Cadiz",
+      "summary": "أعلنت شركة الشحن الإسبانية بولودا عن إطلاق خط بحري جديد لنقل البضائع يربط بين أكادير وجزر الكناري وقادس.",
       "category": "Economy",
-      "city": "أكادير",
+      "city": "ميناء أكادير, أكادير",
       "lat": 30.4228299,
       "lng": -9.6419175,
       "date": "2026-12-30",
-      "published_at": "2026-12-30T16:50:30Z",
+      "published_at": "2026-12-30T16:49:39Z",
       "source_name": "Morocco World News",
       "url": "https://www.moroccoworldnews.com/2026/12/353505/boluda-launches-new-shipping-route-between-agadir-canary-islands-and-cadiz/"
     },
@@ -275,6 +353,45 @@
       "url": "https://ahdatdakhla.com/%d8%a8%d9%86%d9%83%d9%8a%d8%b1%d8%a7%d9%86-%d9%8a%d8%aa%d9%85%d8%b3%d9%83-%d8%a8%d8%b1%d9%88%d8%a7%d9%8a%d8%a9-%d9%87%d8%af%d9%8a%d8%a9-%d8%a7%d9%84%d9%81%d9%88%d8%af%d9%83%d8%a7-%d9%88/"
     },
     {
+      "id": "auto-5a8089190af69387",
+      "title": "Bourse de Casablanca : le MASI poursuit sa progression pour une troisième séance",
+      "summary": "The Casablanca Stock Exchange closed its session on Wednesday, December 30, 2026, with the MASI index progressing by 0.44% to 16,310.72 points.",
+      "category": "Society",
+      "city": "Bourse de Casablanca, Casablanca",
+      "lat": 33.5964284,
+      "lng": -7.604221,
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T16:06:41Z",
+      "source_name": "Boursenews.ma",
+      "url": "https://boursenews.ma/article/marches/bourse-de-casablanca-cloture-du-30-decembre-2026"
+    },
+    {
+      "id": "auto-6f495282e9b68918",
+      "title": "خط بحري جديد يربط أكادير بجزر الكناري وقادس.. تحول مرتقب في نقل الصادرات المغربية نحو إسبانيا - جريدة الساحل بريس",
+      "summary": "Spanish shipping company Boluda Lines announced a new regular maritime route connecting the port of Agadir to Las Palmas in the Canary Islands and Cádiz in southern Spain.",
+      "category": "Sports",
+      "city": "מיناء أكادير, Agadir",
+      "lat": 30.4205162,
+      "lng": -9.5838532,
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T15:56:47Z",
+      "source_name": "جريدة الساحل بريس",
+      "url": "https://sahelpress.com/خط-بحري-جديد-يربط-أكادير-بجزر-الكناري-و/"
+    },
+    {
+      "id": "auto-f03dc687aba704e5",
+      "title": "Morocco to host UEFA and CAF coaching licence workshop in Rabat",
+      "summary": "The Royal Moroccan Football Federation is set to host a joint UEFA and CAF coaching licence workshop in Rabat from January 4 to 7, 2027.",
+      "category": "Sports",
+      "city": "Rabat",
+      "lat": 34.0212812,
+      "lng": -6.726044,
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T15:55:00Z",
+      "source_name": "Yabiladi.com",
+      "url": "https://en.yabiladi.com/articles/details/211905/morocco-host-uefa-coaching-licence.html"
+    },
+    {
       "id": "auto-ed608e848aa06e20",
       "title": "El Papa acepta la renuncia del arzobispo de Rabat, investigado por abusos sexuales - EL PAÍS",
       "summary": "Pope Leo XIV accepted the resignation of Rabat Archbishop Cristóbal López Romero amid an investigation into sexual abuse allegations.",
@@ -312,19 +429,6 @@
       "published_at": "2026-12-30T15:32:17Z",
       "source_name": "أوراس",
       "url": "https://www.awras.com/%d8%a7%d8%aa%d9%87%d8%a7%d9%85%d8%a7%d8%aa-%d8%a8%d8%a7%d8%b9%d8%aa%d8%af%d8%a7%d8%a1%d8%a7%d8%aa-%d8%ac%d9%86%d8%b3%d9%8a%d8%a9-%d9%81%d9%8a-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d8%aa%d8%b7%d9%8a/"
-    },
-    {
-      "id": "auto-c30024def1d3b1a3",
-      "title": "One moment, please... Loader",
-      "summary": "Mario León Dorado succeeded Cardinal Cristóbal López Romero as the Archbishop of Rabat.",
-      "category": "Society",
-      "city": "Rabat",
-      "lat": 34.02088,
-      "lng": -6.84165,
-      "date": "2026-12-30",
-      "published_at": "2026-12-30T15:30:33Z",
-      "source_name": "Morocco World News",
-      "url": "https://www.moroccoworldnews.com/2026/12/353472/mario-leon-dorado-succeeds-cardinal-lopez-romero-as-archbishop-of-rabat/"
     },
     {
       "id": "auto-3e7ea50677511011",
@@ -366,6 +470,32 @@
       "url": "https://www.365scores.com/ar/news/magazine/%d8%aa%d8%b4%d9%83%d9%8a%d9%84-%d8%a7%d9%84%d8%b1%d8%ac%d8%a7%d8%a1-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6%d9%8a-%d8%b6%d8%af-%d9%88%d8%af%d8%a7%d8%af-%d8%aa%d9%85%d8%a7%d8%b1%d8%a9-%d9%81%d9%8a-%d8%a7/"
     },
     {
+      "id": "auto-98a38cf973d10ae6",
+      "title": "Rabat Bakeries Welcome 2027 With Festive Cake Displays",
+      "summary": "Bakeries across Rabat are featuring festive cake displays and decorations to welcome the New Year 2027.",
+      "category": "Society",
+      "city": "Rabat",
+      "lat": 34.02088,
+      "lng": -6.84165,
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T15:07:43Z",
+      "source_name": "Morocco World News",
+      "url": "https://www.moroccoworldnews.com/2026/12/353468/rabat-bakeries-welcome-2027-with-festive-cake-displays/"
+    },
+    {
+      "id": "auto-56a7ca3bfb0815ff",
+      "title": "تازة: مطالب برلمانية بإنقاذ محطة التزلج «بويبلان» وإخراجها من دائرة النسيان",
+      "summary": "A parliamentary question urged urgent government intervention to restore and reactivate the historic Bouyblane ski station in the Taza province.",
+      "category": "Society",
+      "city": "محطة التزلج بويبلان, Taza",
+      "lat": 34.2133,
+      "lng": -4.0103,
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T14:47:14Z",
+      "source_name": "فاس نيوز",
+      "url": "https://fesnews.net/taza-news/551752/taza-bouyblane-ski-station-parliament-tourism/"
+    },
+    {
       "id": "auto-7bb2f71a229fc8fa",
       "title": "الكلاب الضالة تقض مضجع فاس.. شكاية رسمية تصل مكتب العمدة والسلطات تستنفر",
       "summary": "Residents of the Atlas neighborhood in Fez submitted an official complaint regarding the growing stray dog menace threatening public safety.",
@@ -377,19 +507,6 @@
       "published_at": "2026-12-30T14:07:28Z",
       "source_name": "فاس نيوز",
       "url": "https://fesnews.net/fes-news/551745/fes-stray-dogs-atlas-city-wide-crisis/"
-    },
-    {
-      "id": "auto-f7b995671642a7fe",
-      "title": "الفاتيكان يعلن استقالة رئيس أساقفة الرباط وتعيين ماريو ليون دورادو خلفاً له",
-      "summary": "The Vatican announced the resignation of the Archbishop of Rabat, Cardinal Cristóbal López Romero, and appointed Mario León Dorado as his successor.",
-      "category": "Society",
-      "city": "أبرشية الرباط, Rabat",
-      "lat": 34.0218454,
-      "lng": -6.8408929,
-      "date": "2026-12-30",
-      "published_at": "2026-12-30T13:22:34Z",
-      "source_name": "مراكش الآن",
-      "url": "https://www.marrakechalaan.com/article-710986"
     },
     {
       "id": "auto-8ef1d06f2ad2f569",
@@ -444,30 +561,43 @@
       "url": "https://telquel.ma/instant-t/2026/12/30/agadir-canaries-une-nouvelle-route-maritime-pour-les-exportations-marocaines_2025358/"
     },
     {
-      "id": "auto-2405e51393d26b68",
-      "title": "الفاتيكان يعلن تغييرا على رأس أبرشية الرباط | Attasiaa التاســــعة",
-      "summary": "The Vatican announced the resignation of Cardinal Cristóbal López Romero as Archbishop of Rabat amid investigations into misconduct allegations, appointing Father Mario León Dorado as his successor.",
-      "category": "Society",
-      "city": "أبرشية الرباط, Rabat",
-      "lat": 34.0218454,
-      "lng": -6.8408929,
-      "date": "2026-12-30",
-      "published_at": "2026-12-30T12:49:23Z",
-      "source_name": "Attasiaa",
-      "url": "https://www.attasiaa.com/%d8%a7%d9%84%d9%81%d8%a7%d8%aa%d9%8a%d9%83%d8%a7%d9%86-%d9%8a%d8%b9%d9%84%d9%86-%d8%aa%d8%ba%d9%8a%d9%8a%d8%b1%d8%a7-%d8%b9%d9%84%d9%89-%d8%b1%d8%a3%d8%b3-%d8%a3%d8%a8%d8%b1%d8%b4%d9%8a%d8%a9-%d8%a7/"
-    },
-    {
       "id": "auto-dd9a07c517e0e557",
       "title": "أخبار المغرب العاجلة",
-      "summary": "تسجيل أسعار مرتفعة للخضر والفواكه بسوق الجملة بالدار البيضاء حيث تجاوزت الأفوكا 20 درهما والتفاح المستورد 30 درهما للكيلوغرام.",
-      "category": "Economy",
+      "summary": "رصد أسعار الخضر والفواكه بسوق الجملة بالدار البيضاء.",
+      "category": "Society",
       "city": "سوق الجملة بالدار البيضاء, الدار البيضاء",
       "lat": 30.3854264,
       "lng": -9.4938645,
       "date": "2026-12-30",
-      "published_at": "2026-12-30T12:41:29Z",
+      "published_at": "2026-12-30T12:41:30Z",
       "source_name": "Google News",
       "url": "https://inews.ma/news/8898471"
+    },
+    {
+      "id": "auto-a0b9974e77caf7c1",
+      "title": "شحنة من المغرب ضمن أبرز صفقات الوقود غير المعتادة في 2026 | Attasiaa التاســــعة",
+      "summary": "شحنة بنزين صُنفت ضمن الصفقات غير المألوفة انطلقت من ميناء طنجة نحو ميناء مورمانسك الروسي في 2026.",
+      "category": "Economy",
+      "city": "ميناء طنجة, طنجة",
+      "lat": 35.4461434,
+      "lng": -6.0234148,
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T12:26:53Z",
+      "source_name": "Attasiaa",
+      "url": "https://www.attasiaa.com/%d8%b4%d8%ad%d9%86%d8%a9-%d9%85%d9%86-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d8%b6%d9%85%d9%86-%d8%a3%d8%a8%d8%b1%d8%b2-%d8%b5%d9%81%d9%82%d8%a7%d8%aa-%d8%a7%d9%84%d9%88%d9%82%d9%88%d8%af/"
+    },
+    {
+      "id": "auto-d1189142ea0f8d83",
+      "title": "Fez-Meknes Region Welcomes $24.3 Million Chinese Textile Investment",
+      "summary": "The Regional Investment Center of Fez-Meknes approved a $24.3 million Chinese textile investment by NEWSEGA in the Ain Cheggag industrial zone.",
+      "category": "Society",
+      "city": "Ain Cheggag industrial zone, Ain Cheggag",
+      "lat": 33.887389,
+      "lng": -5.036853,
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T12:22:54Z",
+      "source_name": "Morocco World News",
+      "url": "https://www.moroccoworldnews.com/2026/12/353443/fez-meknes-region-welcomes-24-3-million-chinese-textile-investment/"
     },
     {
       "id": "auto-77c2920f0ed2ea07",
@@ -484,16 +614,29 @@
     },
     {
       "id": "auto-bf1922ddd3ff0840",
-      "title": "One moment, please... Loader",
-      "summary": "Morocco successfully reintegrated 16,165 students back into schools across the Casablanca-Settat region.",
+      "title": "Morocco Reintegrates 16,165 Students Into Schools in Casablanca-Settat Region",
+      "summary": "The Casablanca-Settat region successfully reintegrated 16,165 students back into the education system during the 2026-2027 school year.",
       "category": "Society",
-      "city": "Casablanca",
-      "lat": 33.57311,
-      "lng": -7.58984,
+      "city": "Regional Center for Education and Training Professions (CRMEF), Casablanca-Settat",
+      "lat": 33.5945144,
+      "lng": -7.6200284,
       "date": "2026-12-30",
-      "published_at": "2026-12-30T12:19:12Z",
+      "published_at": "2026-12-30T12:16:57Z",
       "source_name": "Morocco World News",
       "url": "https://www.moroccoworldnews.com/2026/12/353438/morocco-reintegrates-16165-students-into-schools-in-casablanca-settat-region/"
+    },
+    {
+      "id": "auto-c80e2055c17b19bd",
+      "title": "مستشفى ابن طفيل ومركز الفحوصات الخارجية بمراكش.. حين يتحول العلاج إلى رحلة مفتوحة من الانتظار والمعاناة",
+      "summary": "Patients at Ibn Tofail Hospital and the Outpatient Center in Marrakech face long wait times and administrative hurdles.",
+      "category": "Society",
+      "city": "Ibn Tofail Hospital, Marrakech",
+      "lat": 31.6415509,
+      "lng": -8.0157378,
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T12:00:51Z",
+      "source_name": "مراكش الاخبارية",
+      "url": "https://marrakech7.com/0-793/"
     },
     {
       "id": "auto-379c61884caa1031",
@@ -510,29 +653,55 @@
     },
     {
       "id": "auto-d92dba069529b89e",
-      "title": "One moment, please... Loader",
-      "summary": "تحديث مرافق الوصول ذات الأولوية في مطار الدار البيضاء استعداداً لسنة 2030.",
+      "title": "Casablanca Airport Upgrades Priority Arrivals Ahead of 2030",
+      "summary": "Mohammed V International Airport in Casablanca introduced a new arrivals area dedicated to business-class passengers and diplomats to improve processing times ahead of 2030.",
       "category": "Economy",
-      "city": "مطار محمد الخامس الدولي, الدار البيضاء",
+      "city": "Mohammed V International Airport, Casablanca",
       "lat": 33.3692836,
       "lng": -7.5870086,
       "date": "2026-12-30",
-      "published_at": "2026-12-30T10:17:51Z",
+      "published_at": "2026-12-30T10:16:50Z",
       "source_name": "Morocco World News",
       "url": "https://www.moroccoworldnews.com/2026/12/353414/casablanca-airport-upgrades-priority-arrivals-ahead-of-2030/"
     },
     {
-      "id": "auto-a4ead8494913fd17",
+      "id": "auto-f4f43962beee9710",
       "title": "أخبار المغرب العاجلة",
-      "summary": "A security raid on five prostitution apartments in Marrakech leads to the arrest of 14 individuals.",
+      "summary": "The PJD party branch in Errachidia issued a statement regarding street vendor regulations and public domain clearance.",
       "category": "Society",
-      "city": "Marrakech",
+      "city": "Errachidia",
+      "lat": 31.93115,
+      "lng": -4.42625,
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T10:01:06Z",
+      "source_name": "Google News",
+      "url": "https://inews.ma/news/8898079"
+    },
+    {
+      "id": "auto-5455fe01cacc4cd1",
+      "title": "Las Palmas y Agadir tendrán línea de carga: Boluda une Canarias, Marruecos y Cádiz con 3 escalas",
+      "summary": "Boluda Lines is launching a new regular cargo shipping route connecting Las Palmas, Agadir, and Cádiz.",
+      "category": "Sports",
+      "city": "Port of Agadir, Agadir",
+      "lat": 30.4228299,
+      "lng": -9.6419175,
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T09:53:44Z",
+      "source_name": "Infopuertos",
+      "url": "https://infopuertos.com/las-palmas-y-agadir-boluda-linea-cadiz/"
+    },
+    {
+      "id": "auto-befa6ecb5862c41b",
+      "title": "أخبار المغرب العاجلة",
+      "summary": "A plaque scandal at Douar Abdel-Salam cemetery in Marrakech exposed alleged grave speculation practices.",
+      "category": "Society",
+      "city": "مقبرة دوار عبد السلام, Marrakech",
       "lat": 31.62947,
       "lng": -7.98108,
       "date": "2026-12-30",
-      "published_at": "2026-12-30T09:15:56Z",
+      "published_at": "2026-12-30T09:50:59Z",
       "source_name": "Google News",
-      "url": "https://inews.ma/news/8897973"
+      "url": "https://inews.ma/news/8898056"
     },
     {
       "id": "auto-d0d1cb6ddab70c8a",
@@ -561,24 +730,11 @@
       "url": "https://en.hespress.com/151993-marrakech-schedules-846-incoming-flights-for-new-year-week.html"
     },
     {
-      "id": "auto-cd6fb5be29462de7",
-      "title": "ميناء \"الناظور غرب المتوسط\" مشروع ضخم يعزز تموقع المغرب كقطب بحري (الرئيس المدير العام لمجموعة MSC) - | MapNews",
-      "summary": "The CEO of MSC highlighted the Nador West Med port project as a major development reinforcing Morocco's position as a maritime hub.",
-      "category": "Economy",
-      "city": "Nador West Med, Nador",
-      "lat": 35.2528849,
-      "lng": -3.1559052,
-      "date": "2026-12-30",
-      "published_at": "2026-12-30T07:20:51Z",
-      "source_name": "| MapNews",
-      "url": "https://www.mapnews.ma/ar/actualites/%D8%A5%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D9%85%D9%8A%D9%86%D8%A7%D8%A1-%D8%A7%D9%84%D9%86%D8%A7%D8%B8%D9%88%D8%B1-%D8%BA%D8%B1%D8%A8-%D8%A7%D9%84%D9%85%D8%AA%D9%88%D8%B3%D8%B7-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D8%B6%D8%AE%D9%85-%D9%8A%D8%B9%D8%B2%D8%B2-%D8%AA%D9%85%D9%88%D9%82%D8%B9-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D9%83%D9%82%D8%B7%D8%A8-%D8%A8%D8%AD%D8%B1%D9%8A-%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D8%B1?page=2604"
-    },
-    {
       "id": "auto-4e33e614411403ad",
       "title": "Dakhla Atlantique se erige como bisagra con Tánger y pone en jaque a Las Palmas",
-      "summary": "The Speaker of the House of Councillors presented the Dakhla Atlantique port project as a strategic logistical hub during the Parlatino assembly in Panama.",
+      "summary": "The President of the House of Councillors of Morocco, Mohamed Ould Errachid, presented the Dakhla Atlantique port project as a strategic logistics hub linking Tangier to Latin America during the Parlatino assembly in Panama.",
       "category": "Economy",
-      "city": "Puerto Dakhla Atlantique, Dakhla",
+      "city": "Puerto de Dakhla Atlantique, Dakhla",
       "lat": 23.4798999,
       "lng": -15.95184,
       "date": "2026-12-30",
@@ -598,6 +754,45 @@
       "published_at": "2026-12-30T05:20:52Z",
       "source_name": "懂球帝",
       "url": "https://m.dongqiudi.com/ar/preview/54583117"
+    },
+    {
+      "id": "auto-7fde6a7247031ccd",
+      "title": "بني ملال : تعزيز العرض الصحي بإنجاز مستشفى ميداني لمرضى كوفيد 19 | Page 2820 | MAP - | MapNews",
+      "summary": "A field hospital was established in Beni Mellal to enhance healthcare capacity for COVID-19 patients.",
+      "category": "Society",
+      "city": "Beni Mellal",
+      "lat": 32.33725,
+      "lng": -6.34983,
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T05:19:22Z",
+      "source_name": "| MapNews",
+      "url": "https://www.mapnews.ma/ar/actualites/%D8%AC%D9%87%D8%A7%D8%AA/%D8%A8%D9%86%D9%8A-%D9%85%D9%84%D8%A7%D9%84-%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A7%D9%84%D8%B9%D8%B1%D8%B6-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A-%D8%A8%D8%A5%D9%86%D8%AC%D8%A7%D8%B2-%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89-%D9%85%D9%8A%D8%AF%D8%A7%D9%86%D9%8A-%D9%84%D9%85%D8%B1%D8%B6%D9%89-%D9%83%D9%88%D9%81%D9%8A%D8%AF-19?page=2819"
+    },
+    {
+      "id": "auto-3e26012d0429b404",
+      "title": "المديرون الإقليميون للتربية والتكوين بجهة بني ملال خنيفرة يساهمون بنصف راتب شهر في صندوق كورونا | Page 2909 | MAP - | MapNews",
+      "summary": "Regional directors of education and training in the Beni Mellal-Khenifra region contributed half a month's salary to the national COVID fund.",
+      "category": "Society",
+      "city": "Beni Mellal",
+      "lat": 32.33725,
+      "lng": -6.34983,
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T05:14:27Z",
+      "source_name": "| MapNews",
+      "url": "https://mapnews.ma/ar/actualites/%D8%AC%D9%87%D8%A7%D8%AA/%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D8%B1%D9%88%D9%86-%D8%A7%D9%84%D8%A5%D9%82%D9%84%D9%8A%D9%85%D9%8A%D9%88%D9%86-%D9%84%D9%84%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%AA%D9%83%D9%88%D9%8A%D9%86-%D8%A8%D8%AC%D9%87%D8%A9-%D8%A8%D9%86%D9%8A-%D9%85%D9%84%D8%A7%D9%84-%D8%AE%D9%86%D9%8A%D9%81%D8%B1%D8%A9-%D9%8A%D8%B3%D8%A7%D9%87%D9%85%D9%88%D9%86-%D8%A8%D9%86%D8%B5%D9%81-%D8%B1%D8%A7%D8%AA%D8%A8-%D8%B4%D9%87%D8%B1-%D9%81%D9%8A?page=2908"
+    },
+    {
+      "id": "auto-d522432786330ab7",
+      "title": "زاكورة.. ارتفاع المساحة المتلفة من زراعات الدلاح المخالفة بتاكونيت إلى 17 هكتارا",
+      "summary": "Authorities in Zagora have increased the destroyed illegal watermelon farming area to 17 hectares in Tafraout, Tagounite commune.",
+      "category": "Society",
+      "city": "تافراوت (Tafraout), Zagora",
+      "lat": 29.978887,
+      "lng": -5.5832329,
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T02:00:42Z",
+      "source_name": "العمق المغربي",
+      "url": "https://al3omk.com/1223433.html"
     },
     {
       "id": "auto-7b694d5c2fab62e6",
@@ -624,6 +819,19 @@
       "published_at": "2026-12-29T22:50:40Z",
       "source_name": "DNE Africa",
       "url": "https://africa.dailynewsegypt.com/hassania-agadir-president-ethics/"
+    },
+    {
+      "id": "auto-7dbed3c63a1032e1",
+      "title": "أخبار المغرب العاجلة",
+      "summary": "Sorting irregularities in votes have reportedly triggered a crisis within the Casablanca Bar Association.",
+      "category": "Society",
+      "city": "Casablanca",
+      "lat": 33.57311,
+      "lng": -7.58984,
+      "date": "2026-12-29",
+      "published_at": "2026-12-29T22:48:51Z",
+      "source_name": "Google News",
+      "url": "https://inews.ma/news/8897184"
     },
     {
       "id": "auto-034e7ead0a281eee",
@@ -667,11 +875,11 @@
     {
       "id": "auto-52cf4e1188c36a10",
       "title": "أخبار المغرب العاجلة",
-      "summary": "إعلان الإغلاق النهائي لمحطة النسيم بالدار البيضاء ابتداء من 2 يناير المقبل.",
-      "category": "Economy",
-      "city": "محطة النسيم, الدار البيضاء",
-      "lat": 33.5379708,
-      "lng": -7.6531473,
+      "summary": "Al-Nassim station in Casablanca is scheduled for permanent closure starting January 2.",
+      "category": "Sports",
+      "city": "محطة النسيم, Casablanca",
+      "lat": 33.2678502,
+      "lng": -7.5794128,
       "date": "2026-12-29",
       "published_at": "2026-12-29T22:15:15Z",
       "source_name": "inews.ma",
@@ -691,17 +899,17 @@
       "url": "https://combatpress.com/2026/12/world-fighting-league-announces-february-event-in-morocco/"
     },
     {
-      "id": "auto-678d025bfd149026",
-      "title": "Three Students from Fez and Taza Win National Mathematics Tournament in Ifrane - Fes News Media",
-      "summary": "A team of students from Fez and Taza won the national mathematics tournament held at Al Akhawayn University in Ifrane.",
+      "id": "auto-dfb801a2c38006c5",
+      "title": "أخبار المغرب العاجلة",
+      "summary": "هزات أرضية متتالية سجلت قبالة سواحل العرائش وأصيلة خلال ثلاثة أيام.",
       "category": "Society",
-      "city": "Al Akhawayn University, Ifrane",
-      "lat": 33.5391007,
-      "lng": -5.106785,
+      "city": "العرائش",
+      "lat": 35.1952327,
+      "lng": -6.152913,
       "date": "2026-12-29",
-      "published_at": "2026-12-29T21:14:15Z",
-      "source_name": "Fes News Media",
-      "url": "https://fesnews.media/324559/math-power-girls-fez-taza-mtym-ifrane-2026/"
+      "published_at": "2026-12-29T21:48:58Z",
+      "source_name": "Google News",
+      "url": "https://inews.ma/news/8897053"
     },
     {
       "id": "auto-71a9ce88024e0d52",
@@ -769,32 +977,6 @@
       "url": "https://en.hespress.com/151969-new-priority-arrivals-area-unveiled-in-casablanca-mohammed-v-airport.html"
     },
     {
-      "id": "auto-0f9affa56898f053",
-      "title": "أخبار المغرب العاجلة",
-      "summary": "Demolition of the old courthouse in Larache sparks debate and criticism from a local association describing the city as urbanely stricken.",
-      "category": "Society",
-      "city": "المحكمة القديمة, العرائش",
-      "lat": 35.1952327,
-      "lng": -6.152913,
-      "date": "2026-12-29",
-      "published_at": "2026-12-29T19:58:21Z",
-      "source_name": "Google News",
-      "url": "https://inews.ma/news/8896845"
-    },
-    {
-      "id": "auto-de4c29fcc0eae16c",
-      "title": "أخبار المغرب العاجلة",
-      "summary": "A complaint was filed against rapper ElGrandeToto in Casablanca over controversial onstage footage, while the Culture Ministry denied any involvement.",
-      "category": "Society",
-      "city": "Casablanca",
-      "lat": 33.57311,
-      "lng": -7.58984,
-      "date": "2026-12-29",
-      "published_at": "2026-12-29T19:27:52Z",
-      "source_name": "Google News",
-      "url": "https://inews.ma/news/8896791"
-    },
-    {
       "id": "auto-9203346fd7647e57",
       "title": "مطار محمد الخامس بالدار البيضاء.. تقديم فضاء وصول جديد مخصص لمسار العبور ذي الأولوية - MAP Express",
       "summary": "A new arrival area dedicated to priority transit lanes was presented at Mohammed V Airport in Casablanca.",
@@ -808,19 +990,6 @@
       "url": "https://www.mapexpress.ma/ar/actualite/%D9%85%D8%B7%D8%A7%D8%B1-%D9%85%D8%AD%D9%85%D8%AF-%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3-%D8%A8%D8%A7%D9%84%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D8%A8%D9%8A%D8%B6%D8%A7%D8%A1-%D8%AA%D9%82%D8%AF%D9%8A%D9%85/%D9%85%D8%AC%D8%AA%D9%85%D8%B9-%D9%88%D8%AC%D9%87%D8%A7%D8%AA/"
     },
     {
-      "id": "auto-ecf042f4097750c6",
-      "title": "أخبار المغرب العاجلة",
-      "summary": "A complaint was filed in Casablanca against ElGrandeToto regarding controversial onstage footage.",
-      "category": "Society",
-      "city": "Casablanca",
-      "lat": 33.57311,
-      "lng": -7.58984,
-      "date": "2026-12-29",
-      "published_at": "2026-12-29T18:37:29Z",
-      "source_name": "Google News",
-      "url": "https://inews.ma/news/8896687"
-    },
-    {
       "id": "auto-9521d5d60bfbf06f",
       "title": "مرافقو مريضة \"يعتدون\" على أطباء وممرضين بمستشفى كلميم - LeSiteinfo.com",
       "summary": "مرافقو مريضة يعتدون على أطباء وممرضين بمستشفى كلميم.",
@@ -832,6 +1001,19 @@
       "published_at": "2026-12-29T18:31:31Z",
       "source_name": "LeSiteinfo.com",
       "url": "https://ar.lesiteinfo.com/maroc/%D9%85%D8%B1%D8%A7%D9%81%D9%82%D9%88-%D9%85%D8%B1%D9%8A%D8%B6%D8%A9-%D9%8A%D8%B9%D8%AA%D8%AF%D9%88%D9%86-%D8%B9%D9%84%D9%89-%D8%A3%D8%B7%D8%A8%D8%A7%D8%A1-%D9%88%D9%85%D9%85%D8%B1%D8%B6%D9%8A-1041425.html"
+    },
+    {
+      "id": "auto-62b2be413570025d",
+      "title": "أخبار المغرب العاجلة",
+      "summary": "Authorities in Zagora destroyed 12 hectares of illegal watermelon crops and established a green hotline to report violations.",
+      "category": "Society",
+      "city": "Zagora",
+      "lat": 30.33025,
+      "lng": -5.83856,
+      "date": "2026-12-29",
+      "published_at": "2026-12-29T18:03:03Z",
+      "source_name": "Google News",
+      "url": "https://inews.ma/news/8896615"
     },
     {
       "id": "auto-31de0f1a63eaa998",
@@ -860,17 +1042,17 @@
       "url": "https://ahdatdakhla.com/%d9%86%d9%82%d9%84-%d8%b4%d8%a7%d8%a8-%d9%81%d9%8a-%d8%ad%d8%a7%d9%84%d8%a9-%d8%ad%d8%b1%d8%ac%d8%a9-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d9%85%d8%b3%d8%aa%d8%b4%d9%81%d9%89-%d8%a8%d8%b9%d8%af-%d8%a5%d8%b6/"
     },
     {
-      "id": "auto-50450692e8f5bc9d",
-      "title": "Marruecos evalúa una sinagoga en el aeropuerto de Marrakech",
-      "summary": "Moroccan authorities are evaluating a proposal to build a Jewish prayer space or synagogue at Marrakech-Menara Airport following the resumption of direct flights from Israel.",
+      "id": "auto-9f77bef352874812",
+      "title": "Le Maroc envisage la construction d'une synagogue à l'aéroport de Marrakech.",
+      "summary": "Moroccan authorities are considering building a synagogue at Marrakech-Menara Airport following the resumption of direct flights from Israel.",
       "category": "Economy",
-      "city": "مطار مراكش المنارة, مراكش",
-      "lat": 31.6007864,
-      "lng": -8.0259235,
+      "city": "Aéroport de Marrakech-Menara, Marrakech",
+      "lat": 31.6058729,
+      "lng": -8.0324568,
       "date": "2026-12-29",
       "published_at": "2026-12-29T17:24:04Z",
       "source_name": "Aurora Israel",
-      "url": "https://www.aurora-israel.co.il/fr/marruecos-sinagoga-aeropuerto-marrakech-vuelos-israel/"
+      "url": "https://www.aurora-israel.co.il/fr/Maroc-synagogue-a%C3%A9roport-de-Marrakech-vols-Isra%C3%ABl/"
     },
     {
       "id": "auto-71e47178ac0fed5e",
@@ -888,7 +1070,7 @@
     {
       "id": "auto-0a70d4ff147aa72a",
       "title": "أخبار المغرب العاجلة",
-      "summary": "وصول دفعة من القطارات إلى ميناء الدار البيضاء في إطار توريد 40 قطاراً للمغرب.",
+      "summary": "China completed the delivery of 40 trains to Morocco with a final batch of 8 units arriving at the Port of Casablanca.",
       "category": "Sports",
       "city": "ميناء الدار البيضاء, الدار البيضاء",
       "lat": 33.5989919,
@@ -897,6 +1079,32 @@
       "published_at": "2026-12-29T16:27:30Z",
       "source_name": "Google News",
       "url": "https://inews.ma/news/8896417"
+    },
+    {
+      "id": "auto-ca839a8645eb72d2",
+      "title": "أخبار المغرب العاجلة",
+      "summary": "An official protest statement was filed involving the president of Hassania Agadir before the ethics committee.",
+      "category": "Sports",
+      "city": "Agadir",
+      "lat": 30.42018,
+      "lng": -9.59815,
+      "date": "2026-12-29",
+      "published_at": "2026-12-29T15:22:20Z",
+      "source_name": "inews.ma",
+      "url": "https://inews.ma/article/8896224-%D8%A8%D9%84%D8%A7%D8%BA%20%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D9%8A%20%D9%8A%D8%AC%D8%B1%20%D8%B1%D8%A6%D9%8A%D8%B3%20%D8%AD%D8%B3%D9%86%D9%8A%D8%A9%20%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D8%B1%20%D9%84%D9%84%D8%A3%D8%AE%D9%84%D8%A7%D9%82%D9%8A%D8%A7%D8%AA-%D9%85%D8%AF%D8%A7%D8%B121"
+    },
+    {
+      "id": "auto-d2963215b9df0f67",
+      "title": "أخبار المغرب العاجلة",
+      "summary": "A campaign was launched to clear public property and remove iron fences on Al Wad Al Kabir street in the M'hamid/Azli district of Marrakesh.",
+      "category": "Economy",
+      "city": "شارع الواد الكبير بأزلي, Marrakesh",
+      "lat": 31.62947,
+      "lng": -7.98108,
+      "date": "2026-12-29",
+      "published_at": "2026-12-29T15:21:55Z",
+      "source_name": "inews.ma",
+      "url": "https://inews.ma/article/8896250-%D8%AD%D9%85%D9%84%D8%A9%20%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1%20%D8%A7%D9%84%D9%85%D9%84%D9%83%20%D8%A7%D9%84%D8%B9%D9%85%D9%88%D9%85%D9%8A%20%D8%A8%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A7%D9%84%D9%88%D8%A7%D8%AF%20%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1%20%D8%A8%D8%A3%D8%B2%D9%84%D9%8A%20%D8%A8%D9%85%D8%B1%D8%A7%D9%83%D8%B4%20%D8%AA%D8%B3%D8%AA%D9%87%D8%AF%D9%81%20%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AC%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AF%D9%8A%D8%A9%20+%20%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D9%83%D8%B424"
     },
     {
       "id": "auto-50dc313f4dc1bf9f",
@@ -977,11 +1185,24 @@
       "url": "https://kech24.com/%d8%a8%d8%b9%d8%af-%d8%aa%d9%88%d9%82%d9%8a%d9%81-%d9%85%d8%a7%d9%8a%d8%b3-%d8%a8%d9%85%d8%b1%d8%a7%d9%83%d8%b4-%d9%88%d8%b2%d9%8a%d8%b1-%d8%a7%d9%84%d8%b9%d8%af%d9%84-%d8%a7%d9%84%d9%81%d8%b1%d9%86%d8%b3%d9%8a-%d9%8a%d8%b4%d9%8a%d8%af-%d8%a8%d8%a7%d9%84%d8%aa%d8%b9%d8%a7%d9%88%d9%86-%d8%a7%d9%84%d9%82%d8%b6%d8%a7%d8%a6%d9%8a-%d9%85%d8%b9-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8.html"
     },
     {
+      "id": "auto-d8d28697a53c0a13",
+      "title": "القنوات الناقلة لمباراة نهضة بركان والفتح الرباطي.. وطريقة المشاهدة عبر الإنترنت | مصر Goal.com",
+      "summary": "يستضيف الملعب البلدي لبركان مباراة تجمع بين نهضة بركان والفتح الرباطي ضمن الدوري المغربي.",
+      "category": "Sports",
+      "city": "الملعب البلدي لبركان, بركان",
+      "lat": 34.9272637,
+      "lng": -2.3261015,
+      "date": "2026-12-29",
+      "published_at": "2026-12-29T12:15:24.369000Z",
+      "source_name": "Goal.com",
+      "url": "https://www.goal.com/ar-eg/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D9%86%D9%87%D8%B6%D8%A9-%D8%A8%D8%B1%D9%83%D8%A7%D9%86-%D9%88%D8%A7%D9%84%D9%81%D8%AA%D8%AD-%D8%A7%D9%84%D8%B1%D8%A8%D8%A7%D8%B7%D9%8A-%D9%88%D8%B7%D8%B1%D9%8A%D9%82%D8%A9-%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9-%D8%B9%D8%A8%D8%B1-%D8%A7%D9%84%D8%A7%D9%95%D9%86%D8%AA%D8%B1%D9%86%D8%AA/bltb2ee8f1f10a13208"
+    },
+    {
       "id": "auto-8b3182bd7b69893a",
       "title": "ما القنوات الناقلة لمباراة نهضة بركان والفتح الرباطي في الدوري المغربي 2026-2027؟ وكيف تشاهدها عبر الإنترنت؟ | كووورة",
-      "summary": "Renaissance Berkane is set to host Fath Union Sport at the Berkane Municipal Stadium in a postponed match of the Moroccan League.",
+      "summary": "يستضيف الملعب البلدي لبركان مباراة تجمع بين نهضة بركان والفتح الرباطي ضمن منافسات الدوري المغربي.",
       "category": "Sports",
-      "city": "الملعب البلدي لبركان, Berkane",
+      "city": "الملعب البلدي لبركان, بركان",
       "lat": 34.9272637,
       "lng": -2.3261015,
       "date": "2026-12-29",
@@ -1003,19 +1224,6 @@
       "url": "https://inews.ma/news/8895851"
     },
     {
-      "id": "auto-1b0e305e11efe7d8",
-      "title": "أخبار المغرب العاجلة",
-      "summary": "العصبة الاحترافية تحيل ملف رئيس حسنية أكادير على لجنة الأخلاقيات.",
-      "category": "Sports",
-      "city": "أكادير",
-      "lat": 30.4220362,
-      "lng": -9.5595089,
-      "date": "2026-12-29",
-      "published_at": "2026-12-29T12:12:07Z",
-      "source_name": "Google News",
-      "url": "https://inews.ma/news/8895868"
-    },
-    {
       "id": "auto-c3e8c7d604596d2a",
       "title": "Fès: Un nouvel investissement chinois de 250 MDH dans le textile à Aïn Cheggag - Maroc.ma",
       "summary": "A new Chinese textile investment of 250 million MAD is reported for Aïn Cheggag near Fes.",
@@ -1027,6 +1235,19 @@
       "published_at": "2026-12-29T12:00:00Z",
       "source_name": "Maroc.ma",
       "url": "https://maroc.ma/fr/actualites/fes-un-nouvel-investissement-chinois-de-250-mdh-dans-le-textile-ain-cheggag"
+    },
+    {
+      "id": "auto-034cfb04dc0ef6ef",
+      "title": "الرباط.. افتتاح الدورة الأولى للمهرجان الدولي للسينما الجامعية والابتكار الرقمي - Maroc.ma",
+      "summary": "The first edition of the International Festival for University Cinema and Digital Innovation was inaugurated in Rabat.",
+      "category": "Society",
+      "city": "الرباط",
+      "lat": 34.02111111111111,
+      "lng": -6.841388888888889,
+      "date": "2026-12-29",
+      "published_at": "2026-12-29T12:00:00Z",
+      "source_name": "Maroc.ma",
+      "url": "https://maroc.ma/ar/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D8%B1%D8%A8%D8%A7%D8%B7-%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89-%D9%84%D9%84%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-%D9%84%D9%84%D8%B3%D9%8A%D9%86%D9%85%D8%A7-%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D9%83%D8%A7%D8%B1-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A"
     },
     {
       "id": "auto-71e3a26eea89326a",
@@ -1172,19 +1393,6 @@
       "url": "https://www.attasiaa.com/%d8%b1%d8%a6%d9%8a%d8%b3-%d8%ad%d8%b3%d9%86%d9%8a%d8%a9-%d8%a3%d9%83%d8%a7%d8%af%d9%8a%d8%b1/"
     },
     {
-      "id": "auto-7a80c1d7dc9a4609",
-      "title": "La línea entre Canarias y Tarfaya ‘engordará’ en 140 millones al año el comercio con Marruecos - La Nueva España",
-      "summary": "مقال إسباني يتناول تأثير الخط البحري بين جزر الكناري وطرفاية على التجارة مع المغرب.",
-      "category": "Economy",
-      "city": "طرفاية",
-      "lat": 27.9297389,
-      "lng": -12.2487654,
-      "date": "2026-12-29",
-      "published_at": "2026-12-29T08:39:17Z",
-      "source_name": "La Nueva España",
-      "url": "https://www.lne.es/temas/tarfaya-1938442/"
-    },
-    {
       "id": "auto-fcda5f14e1ab73d7",
       "title": "استدعاء مغني الراب \"طوطو\" بعد شكاية حقوقية بشأن حفل أكادير",
       "summary": "The King's Prosecutor at the Agadir Court of First Instance summoned rapper ElGrandeToto following a complaint regarding his concert.",
@@ -1209,58 +1417,6 @@
       "published_at": "2026-12-29T08:30:44Z",
       "source_name": "CairoScene",
       "url": "https://cairoscene.com/Home/Sophia-Kacimi-s-Zoubida-Connects-Doha-and-F-s-With-Twin-Salons"
-    },
-    {
-      "id": "auto-7e1a70ce872c2f74",
-      "title": "Could Morocco become the first Arab country with an airport synagogue?",
-      "summary": "Marrakech Menara Airport is considering establishing a dedicated Jewish prayer space following renewed discussions.",
-      "category": "Economy",
-      "city": "Marrakech Menara Airport, Marrakech",
-      "lat": 31.6058729,
-      "lng": -8.0324568,
-      "date": "2026-12-29",
-      "published_at": "2026-12-29T05:45:08.621293Z",
-      "source_name": "Ynetnews",
-      "url": "https://www.ynetnews.com/jewish-world/article/rk1ldpegql"
-    },
-    {
-      "id": "auto-7f7e8a1a9d8e01e2",
-      "title": "Light mag. 3.5 earthquake - Draa-Tafilalet, 31 km south of Khenifra, Beni Mellal-Khenifra, Morocco, on Tuesday, Dec 29, 2026, at 03:00 am (Universal Time) - Volcano Discovery",
-      "summary": "A light magnitude 3.5 earthquake occurred 31 km south of Khénifra on December 29, 2026.",
-      "category": "Society",
-      "city": "Khénifra",
-      "lat": 32.93405,
-      "lng": -5.66861,
-      "date": "2026-12-29",
-      "published_at": "2026-12-29T03:00:28Z",
-      "source_name": "Volcano Discovery",
-      "url": "https://www.volcanodiscovery.com/earthquakes/quake-info/23896103/mag3quake-Dec-29-2026-Morocco.html"
-    },
-    {
-      "id": "auto-7a3e1320b6f4248d",
-      "title": "أخبار المغرب العاجلة",
-      "summary": "One person was killed in a fire at the 'Souk Barra' flea market in Beni Mellal.",
-      "category": "Society",
-      "city": "جوطية سوق برا, Beni Mellal",
-      "lat": 32.294753,
-      "lng": -6.700659,
-      "date": "2026-12-29",
-      "published_at": "2026-12-29T01:05:10Z",
-      "source_name": "Google News",
-      "url": "https://inews.ma/news/8894933"
-    },
-    {
-      "id": "auto-4ccb20145f4e14dc",
-      "title": "Le parquet d'Agadir ouvre une enquête judiciaire concernant des plaintes contre « El Grande Toto - هبة بريس",
-      "summary": "Le parquet d'Agadir a ouvert une enquête judiciaire suite à des plaintes déposées contre l'artiste El Grande Toto.",
-      "category": "Politics",
-      "city": "Agadir",
-      "lat": 30.42018,
-      "lng": -9.59815,
-      "date": "2026-12-29",
-      "published_at": "2026-12-29T00:29:57Z",
-      "source_name": "هبة بريس",
-      "url": "https://fr.hibapress.ma/news-294540.html"
     }
   ]
 }
