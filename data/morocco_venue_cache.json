@@ -3617,7 +3617,7 @@
     "approved": false
   },
   "feffabcf9d25a052d1dc043c1f92ea7a0dd89929ab703f618571a9eaf6d8ed47": {
-    "cached_at": "2027-01-01T15:27:22.123825+00:00",
+    "cached_at": "2027-01-02T00:10:49.801724+00:00",
     "venue": "",
     "locality": "بركان",
     "queries": [
@@ -3654,7 +3654,26 @@
           ]
         }
       ],
-      "errors": [],
+      "errors": [
+        {
+          "provider": "Wikidata",
+          "query": "الملعب البلدي بركان",
+          "language": "fr",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "الملعب البلدي بركان",
+          "language": "ar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "الملعب البلدي بركان",
+          "language": "en",
+          "error": "HTTP Error 429: Too Many Requests"
+        }
+      ],
       "verification_required": true
     },
     "approved": false
@@ -3864,7 +3883,7 @@
     "approved": false
   },
   "6e46b7342a1e387c43e18bc2e7d9361e03a0b7d594d2bcbaf4d0badb32fabe24": {
-    "cached_at": "2027-01-01T15:37:23.388572+00:00",
+    "cached_at": "2027-01-01T23:55:24.878608+00:00",
     "venue": "مطار مراكش المنارة",
     "locality": "مراكش",
     "queries": [
@@ -3940,20 +3959,7 @@
           ]
         }
       ],
-      "errors": [
-        {
-          "provider": "Wikidata",
-          "query": "مطار مراكش المنارة مراكش",
-          "language": "ar",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "مطار مراكش المنارة مراكش",
-          "language": "en",
-          "error": "HTTP Error 429: Too Many Requests"
-        }
-      ],
+      "errors": [],
       "verification_required": true
     },
     "approved": false
@@ -4123,7 +4129,7 @@
     "approved": false
   },
   "153a8f96b6bfa75e710bc89d7755dd3d4494ce8711189649e409a547c388e4cf": {
-    "cached_at": "2027-01-01T15:20:55.637388+00:00",
+    "cached_at": "2027-01-02T00:04:11.112314+00:00",
     "venue": "الملعب البلدي ببركان",
     "locality": "بركان",
     "queries": [
@@ -4226,28 +4232,25 @@
           "supporting_sources": [
             "Photon"
           ]
-        }
-      ],
-      "errors": [
+        },
         {
+          "lat": 34.9274,
+          "lng": -2.32611,
+          "display_name": "stade municipal de Berkane",
           "provider": "Wikidata",
-          "query": "الملعب البلدي ببركان",
+          "entity_id": "Q3496154",
+          "entity_description": "bâtiment au Maroc",
+          "matched_query": "الملعب البلدي ببركان",
           "language": "fr",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "الملعب البلدي ببركان",
-          "language": "ar",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "الملعب البلدي ببركان",
-          "language": "en",
-          "error": "HTTP Error 429: Too Many Requests"
+          "supporting_sources": [
+            "Wikidata"
+          ],
+          "provider_details": [
+            "Wikidata"
+          ]
         }
       ],
+      "errors": [],
       "verification_required": true
     },
     "approved": false
@@ -5010,7 +5013,7 @@
     "approved": false
   },
   "44763c248093806bd578d94682548defe00ca5b67ea96501cb522eceb42a4e06": {
-    "cached_at": "2027-01-01T15:19:33.953944+00:00",
+    "cached_at": "2027-01-01T23:59:55.344051+00:00",
     "venue": "",
     "locality": "الرباط",
     "queries": [
@@ -6671,7 +6674,7 @@
     "approved": false
   },
   "545920fcc9d72ede7f8f2a253b01b19371fc196112499f051dafed941cb79444": {
-    "cached_at": "2027-01-01T15:18:43.365738+00:00",
+    "cached_at": "2027-01-02T00:02:29.641581+00:00",
     "venue": "",
     "locality": "مراكش",
     "queries": [
@@ -6781,15 +6784,35 @@
           "supporting_sources": [
             "Nominatim"
           ]
+        },
+        {
+          "lat": 31.62947,
+          "lng": -7.98108,
+          "display_name": "Marrakech",
+          "provider": "Wikidata",
+          "entity_id": "Q101625",
+          "entity_description": "ville de la région Marrakech-Safi, Maroc",
+          "matched_query": "Marrakech",
+          "language": "fr",
+          "supporting_sources": [
+            "Wikidata"
+          ]
+        },
+        {
+          "lat": 31.6353,
+          "lng": -8.00028,
+          "display_name": "Marrakech",
+          "provider": "Wikidata",
+          "entity_id": "Q1673256",
+          "entity_description": "préfecture de Marrakesh-Safi, Maroc",
+          "matched_query": "Marrakech",
+          "language": "fr",
+          "supporting_sources": [
+            "Wikidata"
+          ]
         }
       ],
       "errors": [
-        {
-          "provider": "Wikidata",
-          "query": "Marrakech",
-          "language": "fr",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
         {
           "provider": "Wikidata",
           "query": "Marrakech",
@@ -10224,7 +10247,7 @@
     "approved": false
   },
   "ff92a5747a0dd700037d6e51dbd8c4e4e83ff2e2de2ca026fa1d319294b6223b": {
-    "cached_at": "2026-12-27T13:41:34.942711+00:00",
+    "cached_at": "2027-01-01T23:40:38.792183+00:00",
     "venue": "الملعب الشرفي بمكناس",
     "locality": "مكناس",
     "queries": [
@@ -10330,46 +10353,25 @@
           "supporting_sources": [
             "Nominatim"
           ]
+        },
+        {
+          "lat": 33.8915,
+          "lng": -5.53957,
+          "display_name": "stade d'honneur de Meknès",
+          "provider": "Wikidata",
+          "entity_id": "Q3495960",
+          "entity_description": "le terrain historique du CODM Meknès.",
+          "matched_query": "الملعب الشرفي بمكناس",
+          "language": "fr",
+          "supporting_sources": [
+            "Wikidata"
+          ],
+          "provider_details": [
+            "Wikidata"
+          ]
         }
       ],
-      "errors": [
-        {
-          "provider": "Wikidata",
-          "query": "الملعب الشرفي بمكناس",
-          "language": "fr",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "الملعب الشرفي بمكناس",
-          "language": "ar",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "الملعب الشرفي بمكناس",
-          "language": "en",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "الملعب الشرفي مكناس",
-          "language": "fr",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "الملعب الشرفي مكناس",
-          "language": "ar",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "الملعب الشرفي مكناس",
-          "language": "en",
-          "error": "HTTP Error 429: Too Many Requests"
-        }
-      ],
+      "errors": [],
       "verification_required": true
     },
     "approved": false
@@ -12583,7 +12585,7 @@
     "approved": false
   },
   "be337b0029808d535e61ee8fc456a49bf802b58e33160d731cd200b7f1c498ad": {
-    "cached_at": "2027-01-01T15:10:58.461148+00:00",
+    "cached_at": "2027-01-01T23:54:59.179781+00:00",
     "venue": "Bourse de Casablanca",
     "locality": "Casablanca",
     "queries": [
@@ -14214,7 +14216,7 @@
     "approved": false
   },
   "84af5f4d9aacde94ce3683230ec46fd4ca4a36c0044c525b7f7736addfe98299": {
-    "cached_at": "2027-01-01T15:22:40.033364+00:00",
+    "cached_at": "2027-01-02T00:05:57.442532+00:00",
     "venue": "المركب الرياضي محمد الخامس",
     "locality": "Casablanca",
     "queries": [
@@ -14254,22 +14256,15 @@
             "Photon",
             "Nominatim"
           ]
-        },
-        {
-          "lat": 33.582867,
-          "lng": -7.646817,
-          "display_name": "stade Mohammed-V",
-          "provider": "Wikidata",
-          "entity_id": "Q1783824",
-          "entity_description": "stade de football à Casablanca",
-          "matched_query": "المركب الرياضي محمد الخامس",
-          "language": "fr",
-          "supporting_sources": [
-            "Wikidata"
-          ]
         }
       ],
       "errors": [
+        {
+          "provider": "Wikidata",
+          "query": "المركب الرياضي محمد الخامس",
+          "language": "fr",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
         {
           "provider": "Wikidata",
           "query": "المركب الرياضي محمد الخامس",
@@ -15531,7 +15526,7 @@
     "approved": false
   },
   "3af077f3f47d316a9e0049717d38acbe2229c803c68714109efb8dbccbc582fa": {
-    "cached_at": "2027-01-01T15:14:10.890360+00:00",
+    "cached_at": "2027-01-01T23:58:12.860486+00:00",
     "venue": "جماعة أكادير",
     "locality": "أكادير",
     "queries": [
@@ -16038,7 +16033,7 @@
     "approved": false
   },
   "0c86ba6041d90b3763a57748dc049fe55cff7926d391ec11973eb5583ba48a0a": {
-    "cached_at": "2026-12-14T04:11:08.611657+00:00",
+    "cached_at": "2027-01-01T23:56:16.531017+00:00",
     "venue": "Stade de Marrakech",
     "locality": "Marrakech",
     "queries": [
@@ -21703,7 +21698,7 @@
     "approved": false
   },
   "cd50578752e13df5e2f507639bca4354fb987469650e884308d3f8017112c3a4": {
-    "cached_at": "2026-12-31T06:08:43.001655+00:00",
+    "cached_at": "2027-01-02T00:06:49.553480+00:00",
     "venue": "الملعب البلدي لبركان",
     "locality": "بركان",
     "queries": [
@@ -23111,7 +23106,7 @@
     "approved": false
   },
   "2c607650c1014f67b45a036322e240692174a46043086ac4159ac8600f4c0295": {
-    "cached_at": "2027-01-01T06:36:10.365104+00:00",
+    "cached_at": "2027-01-02T00:13:10.668940+00:00",
     "venue": "فندق المامونية",
     "locality": "مراكش",
     "queries": [
@@ -26716,7 +26711,7 @@
     "approved": false
   },
   "5fa203ec6dd37d5ccf3178e5fd927bc5a3ce61156b7d3b0509864f6038e689bc": {
-    "cached_at": "2027-01-01T15:16:07.273032+00:00",
+    "cached_at": "2027-01-01T23:59:32.940673+00:00",
     "venue": "",
     "locality": "Agadir",
     "queries": [
@@ -26763,9 +26758,6 @@
           "language": "fr",
           "supporting_sources": [
             "Wikidata"
-          ],
-          "provider_details": [
-            "Wikidata"
           ]
         },
         {
@@ -26778,9 +26770,6 @@
           "matched_query": "جماعة أكادير",
           "language": "fr",
           "supporting_sources": [
-            "Wikidata"
-          ],
-          "provider_details": [
             "Wikidata"
           ]
         },
@@ -26795,13 +26784,23 @@
           "language": "fr",
           "supporting_sources": [
             "Wikidata"
-          ],
-          "provider_details": [
-            "Wikidata"
           ]
         }
       ],
-      "errors": [],
+      "errors": [
+        {
+          "provider": "Wikidata",
+          "query": "جماعة أكادير",
+          "language": "ar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "جماعة أكادير",
+          "language": "en",
+          "error": "HTTP Error 429: Too Many Requests"
+        }
+      ],
       "verification_required": true
     },
     "approved": false
@@ -32526,7 +32525,7 @@
     "approved": false
   },
   "be515770042a0219d462b519639cc617825fb0252ae9e3f43959d6b90f842316": {
-    "cached_at": "2027-01-01T15:29:32.459001+00:00",
+    "cached_at": "2027-01-02T00:12:33.994865+00:00",
     "venue": "الملعب الأولمبي بمدينة الرباط",
     "locality": "الرباط",
     "queries": [
@@ -39837,7 +39836,7 @@
     "approved": false
   },
   "e2a1207cfdd8953cc4855c719c838cd836ce4722984786fdc86e419f0f631570": {
-    "cached_at": "2027-01-01T15:07:33.751240+00:00",
+    "cached_at": "2027-01-01T23:51:41.632529+00:00",
     "venue": "ميناء طنجة المتوسط",
     "locality": "طنجة",
     "queries": [
@@ -39945,13 +39944,13 @@
           ]
         },
         {
-          "lat": 35.4716784,
-          "lng": -6.0004577,
+          "lat": 35.4716233,
+          "lng": -6.0003942,
           "display_name": "Autoroute Port Tanger Med - Rabat طرق السيارات ميناء طنجة المتوسط - الرباط, Hafa, Dghaliène الدغاليين, Assilah أصيلة, Pachalik d'Assilah باشوية أصيلة, Préfecture de Tanger-Assilah عمالة طنجة-أصيلة, Tanger-Tétouan-Al-Hoceïma ⵟⴰⵏⵊ-ⵟⵉⵜⴰⵡⵉⵏ-ⵍⵃⵓⵙⵉⵎⴰ طنجة تطوان الحسيمة, 90055, Maroc ⵍⵎⵖⵔⵉⴱ المغرب",
           "provider": "Nominatim",
           "matched_query": "ميناء طنجة المتوسط, طنجة, Morocco",
           "osm_type": "way",
-          "osm_id": 175814932,
+          "osm_id": 141192894,
           "category": "highway",
           "type": "motorway",
           "importance": 0.05338817654688331,
@@ -39960,13 +39959,13 @@
           ]
         },
         {
-          "lat": 35.4546893,
-          "lng": -6.0195804,
+          "lat": 35.4547742,
+          "lng": -6.0197742,
           "display_name": "Autoroute Port Tanger Med - Rabat طرق السيارات ميناء طنجة المتوسط - الرباط, Dghaliène الدغاليين, Assilah أصيلة, Pachalik d'Assilah باشوية أصيلة, Préfecture de Tanger-Assilah عمالة طنجة-أصيلة, Tanger-Tétouan-Al-Hoceïma ⵟⴰⵏⵊ-ⵟⵉⵜⴰⵡⵉⵏ-ⵍⵃⵓⵙⵉⵎⴰ طنجة تطوان الحسيمة, 90055, Maroc ⵍⵎⵖⵔⵉⴱ المغرب",
           "provider": "Nominatim",
           "matched_query": "ميناء طنجة المتوسط, طنجة, Morocco",
           "osm_type": "way",
-          "osm_id": 148219840,
+          "osm_id": 141192886,
           "category": "highway",
           "type": "motorway",
           "importance": 0.05338817654688331,
@@ -40056,16 +40055,19 @@
           "importance": 0.053390093080033535,
           "supporting_sources": [
             "Nominatim"
+          ],
+          "provider_details": [
+            "Nominatim"
           ]
         },
         {
-          "lat": 34.2299737,
-          "lng": -6.5800139,
-          "display_name": "Autoroute Port Tanger Med - Rabat طرق السيارات ميناء طنجة المتوسط - الرباط, Kénitra القنيطرة, Pachalik de Kenitra باشوية القنيطرة, Province de Kenitra إقليم القنيطرة, Rabat-Salé-Kénitra ⵔⴱⴰⵟ-ⵙⵍⴰ-ⵇⵏⵉⵟⵔⴰ الرباط-سلا-القنيطرة, 14000, Maroc ⵍⵎⵖⵔⵉⴱ المغرب",
+          "lat": 34.2254611,
+          "lng": -6.5497123,
+          "display_name": "Autoroute Port Tanger Med - Rabat طرق السيارات ميناء طنجة المتوسط - الرباط, hay El Wafaa, Ain Sebaa, Kénitra القنيطرة, Pachalik de Kenitra باشوية القنيطرة, Province de Kenitra إقليم القنيطرة, Rabat-Salé-Kénitra ⵔⴱⴰⵟ-ⵙⵍⴰ-ⵇⵏⵉⵟⵔⴰ الرباط-سلا-القنيطرة, 14050, Maroc ⵍⵎⵖⵔⵉⴱ المغرب",
           "provider": "Nominatim",
           "matched_query": "ميناء طنجة المتوسط, Morocco",
           "osm_type": "way",
-          "osm_id": 609042148,
+          "osm_id": 1535304944,
           "category": "highway",
           "type": "motorway",
           "importance": 0.053390093080033535,
@@ -44733,7 +44735,7 @@
     "approved": false
   },
   "b5b23528925ee8359dda918464a90e448d9d0ecce80a54a23057501fc60e78ea": {
-    "cached_at": "2026-12-30T14:41:51.550736+00:00",
+    "cached_at": "2027-01-01T23:41:06.336207+00:00",
     "venue": "محكمة الاستئناف بفاس",
     "locality": "فاس",
     "queries": [
@@ -44773,26 +44775,7 @@
           ]
         }
       ],
-      "errors": [
-        {
-          "provider": "Wikidata",
-          "query": "محكمة الاستئناف بفاس",
-          "language": "fr",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "محكمة الاستئناف بفاس",
-          "language": "ar",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "محكمة الاستئناف بفاس",
-          "language": "en",
-          "error": "HTTP Error 429: Too Many Requests"
-        }
-      ],
+      "errors": [],
       "verification_required": true
     },
     "approved": false
@@ -47928,7 +47911,7 @@
     "approved": false
   },
   "38f1ed4c17ed1dcb896bdb7b0702a96d07ff359340055ad28c6713ab895e51c2": {
-    "cached_at": "2027-01-01T15:19:47.808694+00:00",
+    "cached_at": "2027-01-02T00:03:11.681920+00:00",
     "venue": "ساحة جامع الفنا",
     "locality": "مراكش",
     "queries": [
@@ -47987,46 +47970,25 @@
             "Photon",
             "Nominatim"
           ]
+        },
+        {
+          "lat": 31.625971,
+          "lng": -7.989098,
+          "display_name": "Jemaa el-Fna",
+          "provider": "Wikidata",
+          "entity_id": "Q258348",
+          "entity_description": "place et marché à Marrakech, site du patrimoine culturel marocain",
+          "matched_query": "ساحة جامع الفنا",
+          "language": "fr",
+          "supporting_sources": [
+            "Wikidata"
+          ],
+          "provider_details": [
+            "Wikidata"
+          ]
         }
       ],
-      "errors": [
-        {
-          "provider": "Wikidata",
-          "query": "ساحة جامع الفنا",
-          "language": "fr",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "ساحة جامع الفنا",
-          "language": "ar",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "ساحة جامع الفنا",
-          "language": "en",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "ساحة جامع الفنا مراكش",
-          "language": "fr",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "ساحة جامع الفنا مراكش",
-          "language": "ar",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "ساحة جامع الفنا مراكش",
-          "language": "en",
-          "error": "HTTP Error 429: Too Many Requests"
-        }
-      ],
+      "errors": [],
       "verification_required": true
     },
     "approved": false
@@ -51998,7 +51960,7 @@
     "approved": false
   },
   "bd2a367aac005bf6c2e6dfead4fccd8e0adca256e77134c870c03f35deaa168e": {
-    "cached_at": "2027-01-01T15:09:17.632762+00:00",
+    "cached_at": "2027-01-01T23:53:07.878313+00:00",
     "venue": "مطار مراكش المنارة",
     "locality": "مراكش",
     "queries": [
@@ -55770,7 +55732,7 @@
     "approved": false
   },
   "8575d78463fce5fc88930609eaf3b955e996d0bd9014fc61ecd0a407f6b53993": {
-    "cached_at": "2027-01-01T15:33:42.172508+00:00",
+    "cached_at": "2027-01-02T00:15:40.689074+00:00",
     "venue": "Nador West Med",
     "locality": "Nador",
     "queries": [
@@ -59480,7 +59442,7 @@
     "approved": false
   },
   "acbcb829f9b4b6c390331f898d3b9270dd8332bf5eb1ca82e899a9b150fecc9a": {
-    "cached_at": "2027-01-01T15:21:48.059866+00:00",
+    "cached_at": "2027-01-02T00:05:18.706994+00:00",
     "venue": "المحكمة الابتدائية بمراكش",
     "locality": "مراكش",
     "queries": [
@@ -59585,26 +59547,7 @@
           ]
         }
       ],
-      "errors": [
-        {
-          "provider": "Wikidata",
-          "query": "المحكمة الابتدائية بمراكش",
-          "language": "fr",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "المحكمة الابتدائية بمراكش",
-          "language": "ar",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "المحكمة الابتدائية بمراكش",
-          "language": "en",
-          "error": "HTTP Error 429: Too Many Requests"
-        }
-      ],
+      "errors": [],
       "verification_required": true
     },
     "approved": false
@@ -62664,7 +62607,7 @@
     "approved": false
   },
   "53b65aee981a04f6190bef539dbddb2c8998c0020472db71a5100f01a1c4c106": {
-    "cached_at": "2027-01-01T15:17:57.299885+00:00",
+    "cached_at": "2027-01-02T00:01:32.901458+00:00",
     "venue": "",
     "locality": "خنيفرة",
     "queries": [
@@ -66127,7 +66070,7 @@
     "approved": false
   },
   "5f097c36b3cba3b7ff8fcbd82f30c5c4c586de31bb10677ac7457c7bab694c4c": {
-    "cached_at": "2027-01-01T15:23:31.848616+00:00",
+    "cached_at": "2027-01-02T00:07:16.849531+00:00",
     "venue": "ميناء الناظور غرب المتوسط",
     "locality": "الناظور",
     "queries": [
@@ -66166,20 +66109,7 @@
           ]
         }
       ],
-      "errors": [
-        {
-          "provider": "Wikidata",
-          "query": "ميناء الناظور غرب المتوسط الناظور",
-          "language": "ar",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "ميناء الناظور غرب المتوسط الناظور",
-          "language": "en",
-          "error": "HTTP Error 429: Too Many Requests"
-        }
-      ],
+      "errors": [],
       "verification_required": true
     },
     "approved": false
@@ -73327,7 +73257,7 @@
     "approved": false
   },
   "918e57fdb9cd14106c16d36a33532ba7bc591ba582c76418ee2d3d0b122b72b7": {
-    "cached_at": "2027-01-01T15:08:48.253543+00:00",
+    "cached_at": "2027-01-01T23:52:46.169858+00:00",
     "venue": "محكمة الاستئناف بمراكش",
     "locality": "مراكش",
     "queries": [
@@ -84514,7 +84444,7 @@
     "approved": false
   },
   "dc8ad67aad1875e43fcd5f701b9b6befc615d140cc8e6ec5a9db60431fb3d808": {
-    "cached_at": "2027-01-01T15:22:59.461010+00:00",
+    "cached_at": "2027-01-02T00:06:29.439923+00:00",
     "venue": "",
     "locality": "خريبكة",
     "queries": [
@@ -84601,15 +84531,22 @@
           "supporting_sources": [
             "Photon"
           ]
+        },
+        {
+          "lat": 32.883333333333,
+          "lng": -6.9,
+          "display_name": "Province de Khouribga",
+          "provider": "Wikidata",
+          "entity_id": "Q1740686",
+          "entity_description": "province de Béni Mellal-Khénifra, Maroc",
+          "matched_query": "عمالة إقليم خريبكة",
+          "language": "fr",
+          "supporting_sources": [
+            "Wikidata"
+          ]
         }
       ],
       "errors": [
-        {
-          "provider": "Wikidata",
-          "query": "عمالة إقليم خريبكة",
-          "language": "fr",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
         {
           "provider": "Wikidata",
           "query": "عمالة إقليم خريبكة",
@@ -84884,7 +84821,7 @@
     "approved": false
   },
   "f606bb32fb61293e95152d89c1eee99d9cb0aa19fa988d30496df758e03418c2": {
-    "cached_at": "2027-01-01T15:18:28.760671+00:00",
+    "cached_at": "2027-01-02T00:01:56.846251+00:00",
     "venue": "",
     "locality": "Guercif",
     "queries": [
@@ -84974,6 +84911,12 @@
         }
       ],
       "errors": [
+        {
+          "provider": "Wikidata",
+          "query": "عمالة جرسيف",
+          "language": "fr",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
         {
           "provider": "Wikidata",
           "query": "عمالة جرسيف",
@@ -95057,7 +95000,7 @@
     "approved": false
   },
   "db0a7d90978b0c351ff54bc5279dc4e16cc7ef151e7df0f99e4ee976290397d1": {
-    "cached_at": "2027-01-01T15:27:28.372582+00:00",
+    "cached_at": "2027-01-02T00:10:54.511377+00:00",
     "venue": "",
     "locality": "كلميم واد نون",
     "queries": [
@@ -95091,6 +95034,12 @@
         }
       ],
       "errors": [
+        {
+          "provider": "Wikidata",
+          "query": "مجلس جهة كلميم واد نون",
+          "language": "fr",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
         {
           "provider": "Wikidata",
           "query": "مجلس جهة كلميم واد نون",
@@ -99558,7 +99507,7 @@
     "approved": false
   },
   "571028a96e27230e1f4b1caa300b52f836d0d696f34524756ef648e0cfa8da63": {
-    "cached_at": "2027-01-01T15:30:52.375184+00:00",
+    "cached_at": "2027-01-02T00:13:50.658862+00:00",
     "venue": "مطار طنجة ابن بطوطة",
     "locality": "طنجة",
     "queries": [
@@ -106813,7 +106762,7 @@
     "approved": false
   },
   "a7ef19fd2595f1a2bd1bb5cd35fbb173ceebf19c8aacd6fddd0f04e92c56678c": {
-    "cached_at": "2027-01-01T14:59:57.334056+00:00",
+    "cached_at": "2027-01-01T23:45:21.311904+00:00",
     "venue": "كلية الطب والصيدلة بالعيون",
     "locality": "العيون",
     "queries": [
@@ -108083,7 +108032,7 @@
     "approved": false
   },
   "d6112e4b2772ba5c2e36af48a623c0da4d7c2dc6ab8ff8367eabb58a229ef490": {
-    "cached_at": "2027-01-01T15:35:52.691232+00:00",
+    "cached_at": "2027-01-01T23:53:24.368448+00:00",
     "venue": "Marrakech Menara Airport",
     "locality": "Marrakech",
     "queries": [
@@ -108193,44 +108142,7 @@
           ]
         }
       ],
-      "errors": [
-        {
-          "provider": "Wikidata",
-          "query": "Marrakech Menara Airport",
-          "language": "fr",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "Marrakech Menara Airport",
-          "language": "ar",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "Marrakech Menara Airport",
-          "language": "en",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "Marrakech Menara Airport Marrakech",
-          "language": "fr",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "Marrakech Menara Airport Marrakech",
-          "language": "ar",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "Marrakech Menara Airport Marrakech",
-          "language": "en",
-          "error": "HTTP Error 429: Too Many Requests"
-        }
-      ],
+      "errors": [],
       "verification_required": true
     },
     "approved": false
@@ -137047,7 +136959,7 @@
     "approved": false
   },
   "9a311752deab59c19db35f86a67dfff3a12a16163f76c0f1fadb5582adcd40bf": {
-    "cached_at": "2027-01-01T15:20:28.920512+00:00",
+    "cached_at": "2027-01-02T00:03:45.380492+00:00",
     "venue": "Mohammed V Stadium",
     "locality": "Casablanca",
     "queries": [
@@ -137087,25 +136999,33 @@
             "Photon",
             "Nominatim"
           ]
-        },
-        {
-          "lat": 33.582867,
-          "lng": -7.646817,
-          "display_name": "stade Mohammed-V",
-          "provider": "Wikidata",
-          "entity_id": "Q1783824",
-          "entity_description": "stade de football à Casablanca",
-          "matched_query": "Mohammed V Stadium",
-          "language": "fr",
-          "supporting_sources": [
-            "Wikidata"
-          ],
-          "provider_details": [
-            "Wikidata"
-          ]
         }
       ],
       "errors": [
+        {
+          "provider": "Wikidata",
+          "query": "Mohammed V Stadium",
+          "language": "fr",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "Mohammed V Stadium",
+          "language": "ar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "Mohammed V Stadium",
+          "language": "en",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "Mohammed V Stadium Casablanca",
+          "language": "fr",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
         {
           "provider": "Wikidata",
           "query": "Mohammed V Stadium Casablanca",
@@ -137577,7 +137497,7 @@
     "approved": false
   },
   "46a1ae27f03f9edb4bcb9fc0c161e285d668473315bf13d6080a7683cc6d91f3": {
-    "cached_at": "2027-01-01T15:22:49.420676+00:00",
+    "cached_at": "2027-01-02T00:06:14.248223+00:00",
     "venue": "Mohammed V Stadium",
     "locality": "الدار البيضاء",
     "queries": [
@@ -137617,46 +137537,25 @@
             "Photon",
             "Nominatim"
           ]
+        },
+        {
+          "lat": 33.582867,
+          "lng": -7.646817,
+          "display_name": "stade Mohammed-V",
+          "provider": "Wikidata",
+          "entity_id": "Q1783824",
+          "entity_description": "stade de football à Casablanca",
+          "matched_query": "Mohammed V Stadium",
+          "language": "fr",
+          "supporting_sources": [
+            "Wikidata"
+          ],
+          "provider_details": [
+            "Wikidata"
+          ]
         }
       ],
-      "errors": [
-        {
-          "provider": "Wikidata",
-          "query": "Mohammed V Stadium",
-          "language": "fr",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "Mohammed V Stadium",
-          "language": "ar",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "Mohammed V Stadium",
-          "language": "en",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "Mohammed V Stadium Casablanca",
-          "language": "fr",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "Mohammed V Stadium Casablanca",
-          "language": "ar",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "Mohammed V Stadium Casablanca",
-          "language": "en",
-          "error": "HTTP Error 429: Too Many Requests"
-        }
-      ],
+      "errors": [],
       "verification_required": true
     },
     "approved": false
@@ -157186,7 +157085,7 @@
     "approved": false
   },
   "ef713083086501b661a9054de5496308b7613436f24f6175d72f5b85d8aafd76": {
-    "cached_at": "2027-01-01T15:05:38.815191+00:00",
+    "cached_at": "2027-01-01T23:49:58.792183+00:00",
     "venue": "الملعب البلدي ببركان",
     "locality": "Berkane",
     "queries": [
@@ -157996,7 +157895,7 @@
     "approved": false
   },
   "b5eaec3101d2c843b3f4d1f192bde4ab300b0f03fa3c5619fe5dd9a496532360": {
-    "cached_at": "2027-01-01T15:29:22.169445+00:00",
+    "cached_at": "2027-01-02T00:12:23.501232+00:00",
     "venue": "",
     "locality": "سيدي قاسم",
     "queries": [
@@ -176341,7 +176240,7 @@
     "approved": false
   },
   "703fb37371abe67693848fb9a103de5c27a8fab575bc8c641d9fe99354e03d0f": {
-    "cached_at": "2027-01-01T15:07:49.232296+00:00",
+    "cached_at": "2027-01-01T23:51:55.175701+00:00",
     "venue": "",
     "locality": "Essaouira",
     "queries": [
@@ -196298,7 +196197,7 @@
     "approved": false
   },
   "6f559ecd04606f8aa94dd0dbd28c651ef049c31bd4e2bddebd252daf22c94220": {
-    "cached_at": "2027-01-01T15:26:25.908870+00:00",
+    "cached_at": "2027-01-02T00:09:59.873114+00:00",
     "venue": "المستشفى الإقليمي لجرسيف",
     "locality": "جرسيف",
     "queries": [
@@ -196378,7 +196277,26 @@
           ]
         }
       ],
-      "errors": [],
+      "errors": [
+        {
+          "provider": "Wikidata",
+          "query": "المستشفى الإقليمي لجرسيف",
+          "language": "fr",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "المستشفى الإقليمي لجرسيف",
+          "language": "ar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "المستشفى الإقليمي لجرسيف",
+          "language": "en",
+          "error": "HTTP Error 429: Too Many Requests"
+        }
+      ],
       "verification_required": true
     },
     "approved": false
@@ -203880,7 +203798,7 @@
     "approved": false
   },
   "39d7b0296439e036644b2297f0fde6ae8cf57cbde39d0204180fa741936766de": {
-    "cached_at": "2027-01-01T15:23:59.870911+00:00",
+    "cached_at": "2027-01-02T00:07:54.991187+00:00",
     "venue": "",
     "locality": "Temara",
     "queries": [
@@ -209629,7 +209547,7 @@
     "approved": false
   },
   "9507becc0e48788ba927d86cc4747683543dd6b80ee4fc9bfa0043b3d57f51ab": {
-    "cached_at": "2027-01-01T15:34:42.385320+00:00",
+    "cached_at": "2027-01-01T23:54:24.880936+00:00",
     "venue": "Mohammed V Sports Complex",
     "locality": "Casablanca",
     "queries": [
@@ -209670,30 +209588,6 @@
         }
       ],
       "errors": [
-        {
-          "provider": "Wikidata",
-          "query": "Mohammed V Sports Complex",
-          "language": "fr",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "Mohammed V Sports Complex",
-          "language": "ar",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "Mohammed V Sports Complex",
-          "language": "en",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "Mohammed V Sports Complex Casablanca",
-          "language": "fr",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
         {
           "provider": "Wikidata",
           "query": "Mohammed V Sports Complex Casablanca",
@@ -211258,7 +211152,7 @@
     "approved": false
   },
   "12ffd382256c06c78ff257e290dcc9d34a93763d9cf58885791f49194091b24a": {
-    "cached_at": "2027-01-01T15:36:30.568780+00:00",
+    "cached_at": "2027-01-02T00:04:40.690211+00:00",
     "venue": "ملعب العبدي",
     "locality": "الجديدة",
     "queries": [
@@ -211301,6 +211195,24 @@
         }
       ],
       "errors": [
+        {
+          "provider": "Wikidata",
+          "query": "ملعب العبدي",
+          "language": "ar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "ملعب العبدي",
+          "language": "en",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "ملعب العبدي الجديدة",
+          "language": "fr",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
         {
           "provider": "Wikidata",
           "query": "ملعب العبدي الجديدة",
@@ -215094,7 +215006,7 @@
     "approved": false
   },
   "32ebcbf13571e292d9c63e1cd1e8066fe27900e57f21adaf23e6f8752a813c24": {
-    "cached_at": "2027-01-01T15:30:42.340578+00:00",
+    "cached_at": "2027-01-02T00:13:40.930726+00:00",
     "venue": "Archdiocese of Rabat",
     "locality": "Rabat",
     "queries": [
@@ -215206,6 +215118,18 @@
         {
           "provider": "Wikidata",
           "query": "Archdiocese of Rabat",
+          "language": "fr",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "Archdiocese of Rabat",
+          "language": "ar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "Archdiocese of Rabat",
           "language": "en",
           "error": "HTTP Error 429: Too Many Requests"
         },
@@ -215233,7 +215157,7 @@
     "approved": false
   },
   "3b593ffaaa2000e81a28e40aefeb0326ec500810f3925fcbc68290ab82c8d2c7": {
-    "cached_at": "2027-01-01T15:31:10.755711+00:00",
+    "cached_at": "2027-01-02T00:14:08.460705+00:00",
     "venue": "Arquidiócesis de Rabat",
     "locality": "Rabat",
     "queries": [
@@ -220121,7 +220045,7 @@
     "approved": false
   },
   "d9c1e050ef8a13e6c79a8805c3b0b700628de61723d5f876fa7d19aca3cf25b9": {
-    "cached_at": "2027-01-01T15:20:48.003437+00:00",
+    "cached_at": "2027-01-02T00:03:59.133957+00:00",
     "venue": "ملعب العبدي",
     "locality": "El Jadida",
     "queries": [
@@ -220321,7 +220245,7 @@
     "approved": false
   },
   "c8d6deac865dea4d213d9e7e66f2dfa2e147fe905ec23b6f25e7c24b32d82651": {
-    "cached_at": "2027-01-01T15:22:04.648672+00:00",
+    "cached_at": "2027-01-02T00:05:31.145917+00:00",
     "venue": "",
     "locality": "تاونات",
     "queries": [
@@ -220425,13 +220349,32 @@
           ]
         }
       ],
-      "errors": [],
+      "errors": [
+        {
+          "provider": "Wikidata",
+          "query": "عمالة إقليم تاونات",
+          "language": "fr",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "عمالة إقليم تاونات",
+          "language": "ar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "عمالة إقليم تاونات",
+          "language": "en",
+          "error": "HTTP Error 429: Too Many Requests"
+        }
+      ],
       "verification_required": true
     },
     "approved": false
   },
   "c3955afcd27975dedb45ce4928111a2db544ecb470c9f2f0fdaf75c80c567614": {
-    "cached_at": "2027-01-01T15:22:28.674458+00:00",
+    "cached_at": "2027-01-02T00:05:47.430286+00:00",
     "venue": "الملعب الأولمبي بالرباط",
     "locality": "الرباط",
     "queries": [
@@ -220469,25 +220412,28 @@
             "Photon",
             "Nominatim"
           ]
-        },
-        {
-          "lat": 33.95722222222222,
-          "lng": -6.891388888888889,
-          "display_name": "stade olympique de Rabat",
-          "provider": "Wikidata",
-          "entity_id": "Q133893184",
-          "entity_description": "football stadium in Rabat, Morocco",
-          "matched_query": "الملعب الأولمبي بالرباط",
-          "language": "fr",
-          "supporting_sources": [
-            "Wikidata"
-          ],
-          "provider_details": [
-            "Wikidata"
-          ]
         }
       ],
-      "errors": [],
+      "errors": [
+        {
+          "provider": "Wikidata",
+          "query": "الملعب الأولمبي بالرباط",
+          "language": "fr",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "الملعب الأولمبي بالرباط",
+          "language": "ar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "الملعب الأولمبي بالرباط",
+          "language": "en",
+          "error": "HTTP Error 429: Too Many Requests"
+        }
+      ],
       "verification_required": true
     },
     "approved": false
@@ -220707,7 +220653,7 @@
     "approved": false
   },
   "67a93647e4633981abe565707c88c1e6ff2e6847f12917e996887d56c456b5ca": {
-    "cached_at": "2027-01-01T15:23:40.038832+00:00",
+    "cached_at": "2027-01-02T00:07:28.658793+00:00",
     "venue": "عمالة إقليم زاكورة",
     "locality": "زاكورة",
     "queries": [
@@ -220813,26 +220759,7 @@
           ]
         }
       ],
-      "errors": [
-        {
-          "provider": "Wikidata",
-          "query": "عمالة إقليم زاكورة",
-          "language": "fr",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "عمالة إقليم زاكورة",
-          "language": "ar",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "عمالة إقليم زاكورة",
-          "language": "en",
-          "error": "HTTP Error 429: Too Many Requests"
-        }
-      ],
+      "errors": [],
       "verification_required": true
     },
     "approved": false
@@ -220952,7 +220879,7 @@
     "approved": false
   },
   "070f1afbbae8676c131db4f01fd110841bc052be31efee9fdee2ea201f116d89": {
-    "cached_at": "2027-01-01T15:24:24.456469+00:00",
+    "cached_at": "2027-01-02T00:08:16.376352+00:00",
     "venue": "أبرشية الرباط",
     "locality": "الرباط",
     "queries": [
@@ -221164,7 +221091,7 @@
     "approved": false
   },
   "2ef178e43f13b6fbeb23df70d005cb083dcb60002868f708b43750a853f55739": {
-    "cached_at": "2027-01-01T15:24:43.229793+00:00",
+    "cached_at": "2027-01-02T00:08:38.279225+00:00",
     "venue": "ميناء أكادير",
     "locality": "أكادير",
     "queries": [
@@ -221345,7 +221272,7 @@
     "approved": false
   },
   "e56dc1ddfbf923fb9257ab694cbd2d3d1839d4b1e0fc57172e38dc5a95706b64": {
-    "cached_at": "2027-01-01T15:25:15.425273+00:00",
+    "cached_at": "2027-01-02T00:09:11.100300+00:00",
     "venue": "نهضة بركان",
     "locality": "بركان",
     "queries": [
@@ -222004,7 +221931,7 @@
     "approved": false
   },
   "09aca68b91c836532120131bbaef75feea708c59c10877c56bb02e086a9014bd": {
-    "cached_at": "2027-01-01T15:28:10.651126+00:00",
+    "cached_at": "2027-01-02T00:11:11.788268+00:00",
     "venue": "الملعب الأولمبي بالرباط",
     "locality": "Rabat",
     "queries": [
@@ -222068,7 +221995,7 @@
     "approved": false
   },
   "3af0142729eaa4ad4d3b9a2c063e6b54eede8f1a26d413b51d0c9878cc0214aa": {
-    "cached_at": "2027-01-01T15:28:44.436475+00:00",
+    "cached_at": "2027-01-02T00:11:36.943114+00:00",
     "venue": "الملعب الأولمبي بمدينة الرباط",
     "locality": "Rabat",
     "queries": [
@@ -222153,7 +222080,7 @@
     "approved": false
   },
   "88ffca549796ad4deece8eb89c81c54011df78b87380301c83dd26475a51190c": {
-    "cached_at": "2027-01-01T15:28:54.004915+00:00",
+    "cached_at": "2027-01-02T00:11:46.853515+00:00",
     "venue": "الملعب الأولمبي",
     "locality": "الرباط",
     "queries": [
@@ -222238,7 +222165,7 @@
     "approved": false
   },
   "0325a846b7c1d3650fb6bb084b5fa776544b9f290175473de8393a788d7fb2dc": {
-    "cached_at": "2027-01-01T15:29:13.449653+00:00",
+    "cached_at": "2027-01-02T00:12:14.614164+00:00",
     "venue": "مجلس النواب",
     "locality": "القنيطرة",
     "queries": [
@@ -222631,7 +222558,7 @@
     "approved": false
   },
   "230db11302e5fa431a69ad3de7ddb8328d1c9662b72173535ef65d7f6ae193d8": {
-    "cached_at": "2027-01-01T15:30:29.494905+00:00",
+    "cached_at": "2027-01-02T00:13:31.576652+00:00",
     "venue": "Archidiócesis de Rabat",
     "locality": "Rabat",
     "queries": [
@@ -222737,7 +222664,20 @@
           ]
         }
       ],
-      "errors": [],
+      "errors": [
+        {
+          "provider": "Wikidata",
+          "query": "Archidiócesis de Rabat",
+          "language": "ar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "Archidiócesis de Rabat",
+          "language": "en",
+          "error": "HTTP Error 429: Too Many Requests"
+        }
+      ],
       "verification_required": true
     },
     "approved": false
@@ -222855,7 +222795,7 @@
     "approved": false
   },
   "f307d32990706ecb75ac523eee9d64d291fb8f078e1e54d3ef8993c5567823c2": {
-    "cached_at": "2027-01-01T15:30:15.004628+00:00",
+    "cached_at": "2027-01-02T00:13:22.448577+00:00",
     "venue": "Port d’Agadir",
     "locality": "Agadir",
     "queries": [
@@ -222965,21 +222905,6 @@
           ]
         },
         {
-          "lat": 30.4266842,
-          "lng": -9.6191123,
-          "display_name": "Port De Peche, Avenue Mohammed V شارع محمد الخامس, Marina d'Agadir ⵎⴰⵔⵉⵏⴰ ⴰⴳⴰⴷⵉⵔ مارينا أگادير, Agadir ⴰⴳⴰⴷⵉⵔ أكادير, Pachalik d'Agadir ⵍⴱⴰⵛⴰⵡⵉⵢⴰ ⵏ ⴰⴳⴰⴷⵉⵔ باشوية أكادير, Préfecture d'Agadir Ida-Outanane ⵍⵄⴰⵎⴰⵍⴰ ⵏ ⴰⴳⴰⴷⵉⵔ ⵉⴷⴰ ⵡⵜⴰⵏⴰⵏ عمالة أكادير إدا وتنان, Souss-Massa ⵙⵓⵙⵙ-ⵎⴰⵙⵙⴰ سوس-ماسة, 80024, Maroc ⵍⵎⵖⵔⵉⴱ المغرب",
-          "provider": "Nominatim",
-          "matched_query": "Port d’Agadir, Agadir, Morocco",
-          "osm_type": "node",
-          "osm_id": 6254844187,
-          "category": "highway",
-          "type": "bus_stop",
-          "importance": 6.326009002818368e-05,
-          "supporting_sources": [
-            "Nominatim"
-          ]
-        },
-        {
           "lat": 30.4281592,
           "lng": -9.635337,
           "display_name": "Port de Commerce, شارع الملاحة, Anza ⴰⵏⵣⴰ أنزا, Agadir ⴰⴳⴰⴷⵉⵔ أكادير, Pachalik d'Agadir ⵍⴱⴰⵛⴰⵡⵉⵢⴰ ⵏ ⴰⴳⴰⴷⵉⵔ باشوية أكادير, Préfecture d'Agadir Ida-Outanane ⵍⵄⴰⵎⴰⵍⴰ ⵏ ⴰⴳⴰⴷⵉⵔ ⵉⴷⴰ ⵡⵜⴰⵏⴰⵏ عمالة أكادير إدا وتنان, Souss-Massa ⵙⵓⵙⵙ-ⵎⴰⵙⵙⴰ سوس-ماسة, 80024, Maroc ⵍⵎⵖⵔⵉⴱ المغرب",
@@ -222995,13 +222920,13 @@
           ]
         },
         {
-          "lat": 30.4250149,
-          "lng": -9.6443781,
-          "display_name": "port de Commerce, شارع الملاحة, Anza ⴰⵏⵣⴰ أنزا, Agadir ⴰⴳⴰⴷⵉⵔ أكادير, Pachalik d'Agadir ⵍⴱⴰⵛⴰⵡⵉⵢⴰ ⵏ ⴰⴳⴰⴷⵉⵔ باشوية أكادير, Préfecture d'Agadir Ida-Outanane ⵍⵄⴰⵎⴰⵍⴰ ⵏ ⴰⴳⴰⴷⵉⵔ ⵉⴷⴰ ⵡⵜⴰⵏⴰⵏ عمالة أكادير إدا وتنان, Souss-Massa ⵙⵓⵙⵙ-ⵎⴰⵙⵙⴰ سوس-ماسة, 80024, Maroc ⵍⵎⵖⵔⵉⴱ المغرب",
+          "lat": 30.4214993,
+          "lng": -9.626697,
+          "display_name": "Port de pêche, Avenue Mohammed V شارع محمد الخامس, Marina d'Agadir ⵎⴰⵔⵉⵏⴰ ⴰⴳⴰⴷⵉⵔ مارينا أگادير, Agadir ⴰⴳⴰⴷⵉⵔ أكادير, Pachalik d'Agadir ⵍⴱⴰⵛⴰⵡⵉⵢⴰ ⵏ ⴰⴳⴰⴷⵉⵔ باشوية أكادير, Préfecture d'Agadir Ida-Outanane ⵍⵄⴰⵎⴰⵍⴰ ⵏ ⴰⴳⴰⴷⵉⵔ ⵉⴷⴰ ⵡⵜⴰⵏⴰⵏ عمالة أكادير إدا وتنان, Souss-Massa ⵙⵓⵙⵙ-ⵎⴰⵙⵙⴰ سوس-ماسة, 80024, Maroc ⵍⵎⵖⵔⵉⴱ المغرب",
           "provider": "Nominatim",
           "matched_query": "Port d’Agadir, Agadir, Morocco",
           "osm_type": "node",
-          "osm_id": 4213669221,
+          "osm_id": 4213669223,
           "category": "leisure",
           "type": "marina",
           "importance": 6.326009002818368e-05,
@@ -223010,13 +222935,28 @@
           ]
         },
         {
-          "lat": 30.4214993,
-          "lng": -9.626697,
-          "display_name": "Port de pêche, Avenue Mohammed V شارع محمد الخامس, Marina d'Agadir ⵎⴰⵔⵉⵏⴰ ⴰⴳⴰⴷⵉⵔ مارينا أگادير, Agadir ⴰⴳⴰⴷⵉⵔ أكادير, Pachalik d'Agadir ⵍⴱⴰⵛⴰⵡⵉⵢⴰ ⵏ ⴰⴳⴰⴷⵉⵔ باشوية أكادير, Préfecture d'Agadir Ida-Outanane ⵍⵄⴰⵎⴰⵍⴰ ⵏ ⴰⴳⴰⴷⵉⵔ ⵉⴷⴰ ⵡⵜⴰⵏⴰⵏ عمالة أكادير إدا وتنان, Souss-Massa ⵙⵓⵙⵙ-ⵎⴰⵙⵙⴰ سوس-ماسة, 80024, Maroc ⵍⵎⵖⵔⵉⴱ المغرب",
+          "lat": 30.4266842,
+          "lng": -9.6191123,
+          "display_name": "Port De Peche, Avenue Mohammed V شارع محمد الخامس, Marina d'Agadir ⵎⴰⵔⵉⵏⴰ ⴰⴳⴰⴷⵉⵔ مارينا أگادير, Agadir ⴰⴳⴰⴷⵉⵔ أكادير, Pachalik d'Agadir ⵍⴱⴰⵛⴰⵡⵉⵢⴰ ⵏ ⴰⴳⴰⴷⵉⵔ باشوية أكادير, Préfecture d'Agadir Ida-Outanane ⵍⵄⴰⵎⴰⵍⴰ ⵏ ⴰⴳⴰⴷⵉⵔ ⵉⴷⴰ ⵡⵜⴰⵏⴰⵏ عمالة أكادير إدا وتنان, Souss-Massa ⵙⵓⵙⵙ-ⵎⴰⵙⵙⴰ سوس-ماسة, 80024, Maroc ⵍⵎⵖⵔⵉⴱ المغرب",
           "provider": "Nominatim",
           "matched_query": "Port d’Agadir, Agadir, Morocco",
           "osm_type": "node",
-          "osm_id": 4213669223,
+          "osm_id": 6254844187,
+          "category": "highway",
+          "type": "bus_stop",
+          "importance": 6.326009002818368e-05,
+          "supporting_sources": [
+            "Nominatim"
+          ]
+        },
+        {
+          "lat": 30.4250149,
+          "lng": -9.6443781,
+          "display_name": "port de Commerce, شارع الملاحة, Anza ⴰⵏⵣⴰ أنزا, Agadir ⴰⴳⴰⴷⵉⵔ أكادير, Pachalik d'Agadir ⵍⴱⴰⵛⴰⵡⵉⵢⴰ ⵏ ⴰⴳⴰⴷⵉⵔ باشوية أكادير, Préfecture d'Agadir Ida-Outanane ⵍⵄⴰⵎⴰⵍⴰ ⵏ ⴰⴳⴰⴷⵉⵔ ⵉⴷⴰ ⵡⵜⴰⵏⴰⵏ عمالة أكادير إدا وتنان, Souss-Massa ⵙⵓⵙⵙ-ⵎⴰⵙⵙⴰ سوس-ماسة, 80024, Maroc ⵍⵎⵖⵔⵉⴱ المغرب",
+          "provider": "Nominatim",
+          "matched_query": "Port d’Agadir, Agadir, Morocco",
+          "osm_type": "node",
+          "osm_id": 4213669221,
           "category": "leisure",
           "type": "marina",
           "importance": 6.326009002818368e-05,
@@ -223092,7 +223032,7 @@
     "approved": false
   },
   "f737fbf3f8261541ffac8df20fba87f3570e21128e0c1bc9e27e3b4c210f7331": {
-    "cached_at": "2027-01-01T15:33:21.665327+00:00",
+    "cached_at": "2027-01-02T00:14:48.985102+00:00",
     "venue": "",
     "locality": "Rabat",
     "queries": [
@@ -223181,7 +223121,26 @@
           ]
         }
       ],
-      "errors": [],
+      "errors": [
+        {
+          "provider": "Wikidata",
+          "query": "Digischool Rabat",
+          "language": "fr",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "Digischool Rabat",
+          "language": "ar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "Digischool Rabat",
+          "language": "en",
+          "error": "HTTP Error 429: Too Many Requests"
+        }
+      ],
       "verification_required": true
     },
     "approved": false
@@ -223528,7 +223487,7 @@
     "approved": false
   },
   "1a66c8fe842313a6172aaa466118032d603ded02065c7efc8eb451caf1a97907": {
-    "cached_at": "2027-01-01T15:25:23.635045+00:00",
+    "cached_at": "2027-01-02T00:09:19.271920+00:00",
     "venue": "",
     "locality": "تمارة",
     "queries": [
@@ -223623,7 +223582,7 @@
     "approved": false
   },
   "d997c2cc052d8e041705cfc54e3b15474c034b8b0f37d72a478c3d88f1aac811": {
-    "cached_at": "2027-01-01T15:33:31.896139+00:00",
+    "cached_at": "2027-01-02T00:15:30.579765+00:00",
     "venue": "الملعب الأولمبي بالرباط",
     "locality": "الرباط",
     "queries": [
@@ -223675,28 +223634,13 @@
           "language": "fr",
           "supporting_sources": [
             "Wikidata"
+          ],
+          "provider_details": [
+            "Wikidata"
           ]
         }
       ],
       "errors": [
-        {
-          "provider": "Wikidata",
-          "query": "الملعب الأولمبي بالرباط",
-          "language": "ar",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "الملعب الأولمبي بالرباط",
-          "language": "en",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "الملعب الأولمبي الرباط",
-          "language": "fr",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
         {
           "provider": "Wikidata",
           "query": "الملعب الأولمبي الرباط",
@@ -224995,7 +224939,7 @@
     "approved": false
   },
   "51989349ad216888f47335aa361616a293ca0f8038c3dba3c2f0bc266c94fe4e": {
-    "cached_at": "2027-01-01T15:18:53.026168+00:00",
+    "cached_at": "2027-01-02T00:02:39.024737+00:00",
     "venue": "محكمة الاستئناف بسطات",
     "locality": "سطات",
     "queries": [
@@ -225131,7 +225075,7 @@
     "approved": false
   },
   "e67b77d0d1e975009b1e8b2518ef9dcaf4b8db42334e2ca099b29dd6cdf76b1d": {
-    "cached_at": "2027-01-01T15:19:10.003240+00:00",
+    "cached_at": "2027-01-02T00:02:49.850661+00:00",
     "venue": "شارع عبد الكريم الخطابي",
     "locality": "العروي",
     "queries": [
@@ -225284,13 +225228,13 @@
           ]
         },
         {
-          "lat": 33.587978,
-          "lng": -7.6444343,
-          "display_name": "Boulevard Abdelkrim El Khattabi شارع عبد الكريم الخطابي, Racine راسين, Arrondissement d'Anfa ⴰⴱⵏⵏⵣ ⴰⵏⴼⴰ مقاطعة أنفا, Préfecture d'arrondissements de Casablanca-Anfa عمالة مقاطعات الدار البيضاء أنفا, Casablanca ⵜⴰⴷⴷⴰⵔⵜ ⵜⵓⵎⵍⵉⵍⵜ الدار البيضاء, Pachalik de Casablanca باشوية الدار البيضاء, Préfecture de Casablanca عمالة الدار البيضاء, Casablanca-Settat ⵜⴰⴷⴷⴰⵔⵜ ⵜⵓⵎⵍⵉⵍⵜ-ⵙⵟⵟⴰⵜ الدار البيضاء-سطات, 20050, Maroc ⵍⵎⵖⵔⵉⴱ المغرب",
+          "lat": 33.5878842,
+          "lng": -7.6444089,
+          "display_name": "Boulevard Abdelkrim El Khattabi شارع عبد الكريم الخطابي, Maârif Extension المعاريف امتداد, Arrondissement du Maârif ⵜⴰⴳⵣⵣⵓⵎⵜ ⵏ ⵍⵎⵄⴰⵔⵉⴼ مقاطعة المعاريف, Préfecture d'arrondissements de Casablanca-Anfa عمالة مقاطعات الدار البيضاء أنفا, Casablanca ⵜⴰⴷⴷⴰⵔⵜ ⵜⵓⵎⵍⵉⵍⵜ الدار البيضاء, Pachalik de Casablanca باشوية الدار البيضاء, Préfecture de Casablanca عمالة الدار البيضاء, Casablanca-Settat ⵜⴰⴷⴷⴰⵔⵜ ⵜⵓⵎⵍⵉⵍⵜ-ⵙⵟⵟⴰⵜ الدار البيضاء-سطات, 20050, Maroc ⵍⵎⵖⵔⵉⴱ المغرب",
           "provider": "Nominatim",
           "matched_query": "شارع عبد الكريم الخطابي, Morocco",
           "osm_type": "way",
-          "osm_id": 1328516453,
+          "osm_id": 1328516452,
           "category": "highway",
           "type": "primary",
           "importance": 0.053405066758220765,
@@ -225299,7 +225243,44 @@
           ]
         }
       ],
-      "errors": [],
+      "errors": [
+        {
+          "provider": "Wikidata",
+          "query": "شارع عبد الكريم الخطابي",
+          "language": "fr",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "شارع عبد الكريم الخطابي",
+          "language": "ar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "شارع عبد الكريم الخطابي",
+          "language": "en",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "شارع عبد الكريم الخطابي العروي",
+          "language": "fr",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "شارع عبد الكريم الخطابي العروي",
+          "language": "ar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "شارع عبد الكريم الخطابي العروي",
+          "language": "en",
+          "error": "HTTP Error 429: Too Many Requests"
+        }
+      ],
       "verification_required": true
     },
     "approved": false
@@ -225963,7 +225944,7 @@
     "approved": false
   },
   "b228e7a3124e8c09e52d572eeba29ccbb2c0c86e1b0d1cedf38507e65a538d0d": {
-    "cached_at": "2027-01-01T15:21:40.410930+00:00",
+    "cached_at": "2027-01-02T00:05:06.886136+00:00",
     "venue": "عمالة زاكورة",
     "locality": "زاكورة",
     "queries": [
@@ -226001,32 +225982,13 @@
           ]
         }
       ],
-      "errors": [
-        {
-          "provider": "Wikidata",
-          "query": "عمالة زاكورة",
-          "language": "fr",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "عمالة زاكورة",
-          "language": "ar",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "عمالة زاكورة",
-          "language": "en",
-          "error": "HTTP Error 429: Too Many Requests"
-        }
-      ],
+      "errors": [],
       "verification_required": true
     },
     "approved": false
   },
   "44bd722397c5680912e6ad992179662570116ab0b3f595992d6c29507875a72b": {
-    "cached_at": "2027-01-01T15:21:56.398729+00:00",
+    "cached_at": "2027-01-02T00:05:26.539225+00:00",
     "venue": "ميناء الجزيرة الخضراء",
     "locality": "طنجة",
     "queries": [
@@ -229525,7 +229487,7 @@
     "approved": false
   },
   "3671b62dd690af0aaea640fb4ebd53a44a03bc36dfaa6ed6604a95cd58a9ab3e": {
-    "cached_at": "2027-01-01T15:04:57.124428+00:00",
+    "cached_at": "2027-01-01T23:49:29.023604+00:00",
     "venue": "Jemaa el-Fna square",
     "locality": "Marrakech",
     "queries": [
@@ -229636,30 +229598,6 @@
       "errors": [
         {
           "provider": "Wikidata",
-          "query": "Jemaa el-Fna square",
-          "language": "fr",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "Jemaa el-Fna square",
-          "language": "ar",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "Jemaa el-Fna square",
-          "language": "en",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "Jemaa el-Fna square Marrakech",
-          "language": "fr",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
           "query": "Jemaa el-Fna square Marrakech",
           "language": "ar",
           "error": "HTTP Error 429: Too Many Requests"
@@ -229676,7 +229614,7 @@
     "approved": false
   },
   "e2990fa2dee3fc165576a1e89fe053a7498fb2a553ebb826b0fa7f90d4359b39": {
-    "cached_at": "2027-01-01T15:05:13.810216+00:00",
+    "cached_at": "2027-01-01T23:49:39.145009+00:00",
     "venue": "حي دوار الكدية بمنطقة جيليز",
     "locality": "Marrakech",
     "queries": [
@@ -229727,13 +229665,50 @@
           ]
         }
       ],
-      "errors": [],
+      "errors": [
+        {
+          "provider": "Wikidata",
+          "query": "حي دوار الكدية بمنطقة جيليز",
+          "language": "fr",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "حي دوار الكدية بمنطقة جيليز",
+          "language": "ar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "حي دوار الكدية بمنطقة جيليز",
+          "language": "en",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "حي دوار الكدية مراكش",
+          "language": "fr",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "حي دوار الكدية مراكش",
+          "language": "ar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "حي دوار الكدية مراكش",
+          "language": "en",
+          "error": "HTTP Error 429: Too Many Requests"
+        }
+      ],
       "verification_required": true
     },
     "approved": false
   },
   "11a8bd9b9b53dba77fe65cd9b3553577ce10a39b0ef0116b36bc0824d2905496": {
-    "cached_at": "2027-01-01T15:05:28.482661+00:00",
+    "cached_at": "2027-01-01T23:49:48.683103+00:00",
     "venue": "مطار مراكش المنارة",
     "locality": "Marrakech",
     "queries": [
@@ -229847,25 +229822,33 @@
           "provider_details": [
             "Nominatim"
           ]
-        },
-        {
-          "lat": 31.608611111111,
-          "lng": -8.0408333333333,
-          "display_name": "aéroport de Marrakech-Ménara",
-          "provider": "Wikidata",
-          "entity_id": "Q429304",
-          "entity_description": "aéroport marocain",
-          "matched_query": "مطار مراكش المنارة",
-          "language": "fr",
-          "supporting_sources": [
-            "Wikidata"
-          ],
-          "provider_details": [
-            "Wikidata"
-          ]
         }
       ],
       "errors": [
+        {
+          "provider": "Wikidata",
+          "query": "مطار مراكش المنارة",
+          "language": "fr",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "مطار مراكش المنارة",
+          "language": "ar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "مطار مراكش المنارة",
+          "language": "en",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "Marrakech Menara Airport",
+          "language": "fr",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
         {
           "provider": "Wikidata",
           "query": "Marrakech Menara Airport",
@@ -229986,7 +229969,7 @@
     "approved": false
   },
   "fb51bbba3d2d0d834ed4e1445ce2ff6126b70af199acb0cc66a2e73d619069aa": {
-    "cached_at": "2027-01-01T15:16:42.474643+00:00",
+    "cached_at": "2027-01-02T00:00:07.057534+00:00",
     "venue": "مطار مراكش المنارة",
     "locality": "Marrakech",
     "queries": [
@@ -230042,28 +230025,25 @@
           "provider_details": [
             "Nominatim"
           ]
-        }
-      ],
-      "errors": [
+        },
         {
+          "lat": 31.608611111111,
+          "lng": -8.0408333333333,
+          "display_name": "aéroport de Marrakech-Ménara",
           "provider": "Wikidata",
-          "query": "مطار مراكش المنارة",
+          "entity_id": "Q429304",
+          "entity_description": "aéroport marocain",
+          "matched_query": "مطار مراكش المنارة",
           "language": "fr",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "مطار مراكش المنارة",
-          "language": "ar",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "مطار مراكش المنارة",
-          "language": "en",
-          "error": "HTTP Error 429: Too Many Requests"
+          "supporting_sources": [
+            "Wikidata"
+          ],
+          "provider_details": [
+            "Wikidata"
+          ]
         }
       ],
+      "errors": [],
       "verification_required": true
     },
     "approved": false
@@ -230259,7 +230239,7 @@
     "approved": false
   },
   "eb7f5f238ccfb6447a36b2707ebe823f33c300da0d289437d16aa06ed719c36f": {
-    "cached_at": "2027-01-01T15:07:10.341761+00:00",
+    "cached_at": "2027-01-01T23:51:32.081237+00:00",
     "venue": "مطار مراكش المنارة",
     "locality": "مراكش",
     "queries": [
@@ -230385,13 +230365,41 @@
           "language": "fr",
           "supporting_sources": [
             "Wikidata"
-          ],
-          "provider_details": [
-            "Wikidata"
           ]
         }
       ],
-      "errors": [],
+      "errors": [
+        {
+          "provider": "Wikidata",
+          "query": "مطار مراكش المنارة",
+          "language": "ar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "مطار مراكش المنارة",
+          "language": "en",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "Marrakech Menara Airport Marrakech",
+          "language": "fr",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "Marrakech Menara Airport Marrakech",
+          "language": "ar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "Marrakech Menara Airport Marrakech",
+          "language": "en",
+          "error": "HTTP Error 429: Too Many Requests"
+        }
+      ],
       "verification_required": true
     },
     "approved": false
@@ -230524,7 +230532,7 @@
     "approved": false
   },
   "3e24a0a1200470355f90523de5beb5b2388512dbbcbb463a0556224a2534f56b": {
-    "cached_at": "2027-01-01T15:07:44.293539+00:00",
+    "cached_at": "2027-01-01T23:51:50.593402+00:00",
     "venue": "ملعب مولاي رشيد",
     "locality": "Casablanca",
     "queries": [
@@ -230698,7 +230706,7 @@
     "approved": false
   },
   "93bd317d4a7cc0fb08ae6ae1c14e74ba7a886c7b34768555ce03eb882762a73f": {
-    "cached_at": "2027-01-01T15:08:10.065220+00:00",
+    "cached_at": "2027-01-01T23:52:23.958160+00:00",
     "venue": "ولاية أمن مراكش",
     "locality": "مراكش",
     "queries": [
@@ -230943,7 +230951,7 @@
     "approved": false
   },
   "efd861a004624c9a7237417c582b77c57efa89880a54c289b651d66fb0ac5d0f": {
-    "cached_at": "2027-01-01T15:09:51.264350+00:00",
+    "cached_at": "2027-01-01T23:53:34.845737+00:00",
     "venue": "ملعب مولاي رشيد",
     "locality": "الدار البيضاء",
     "queries": [
@@ -231047,15 +231055,35 @@
           "supporting_sources": [
             "Nominatim"
           ]
+        },
+        {
+          "lat": 27.1463,
+          "lng": -13.1924,
+          "display_name": "stade Moulay-Rachid",
+          "provider": "Wikidata",
+          "entity_id": "Q3495777",
+          "entity_description": "bâtiment au Maroc",
+          "matched_query": "ملعب مولاي رشيد",
+          "language": "fr",
+          "supporting_sources": [
+            "Wikidata"
+          ]
+        },
+        {
+          "lat": 27.1462,
+          "lng": -13.1917,
+          "display_name": "stade Moulay-Rachid",
+          "provider": "Wikidata",
+          "entity_id": "Q3495777",
+          "entity_description": "bâtiment au Maroc",
+          "matched_query": "ملعب مولاي رشيد",
+          "language": "fr",
+          "supporting_sources": [
+            "Wikidata"
+          ]
         }
       ],
       "errors": [
-        {
-          "provider": "Wikidata",
-          "query": "ملعب مولاي رشيد",
-          "language": "fr",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
         {
           "provider": "Wikidata",
           "query": "ملعب مولاي رشيد",
@@ -231338,7 +231366,7 @@
     "approved": false
   },
   "f903b2ffdfc08e9d357bc930eda021bd44ecc27df5ed9e0798b826c313bd0900": {
-    "cached_at": "2027-01-01T06:14:23.191084+00:00",
+    "cached_at": "2027-01-01T23:54:34.688841+00:00",
     "venue": "M Avenue",
     "locality": "Marrakech",
     "queries": [
@@ -231449,6 +231477,30 @@
         }
       ],
       "errors": [
+        {
+          "provider": "Wikidata",
+          "query": "M Avenue",
+          "language": "fr",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "M Avenue",
+          "language": "ar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "M Avenue",
+          "language": "en",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "M Avenue Marrakech",
+          "language": "fr",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
         {
           "provider": "Wikidata",
           "query": "M Avenue Marrakech",
@@ -231618,7 +231670,7 @@
     "approved": false
   },
   "a92bd169a63ccd6b4635734b42ebcdf0151a6dd27b56bff42c387cea90cb026c": {
-    "cached_at": "2027-01-01T15:11:49.913692+00:00",
+    "cached_at": "2027-01-01T23:55:40.849741+00:00",
     "venue": "",
     "locality": "مغراوة",
     "queries": [
@@ -231740,7 +231792,7 @@
     "approved": false
   },
   "e5eb36b71fc057ee0ee2c9be98ab45288d8741c546fa3983c889f48eacb97aea": {
-    "cached_at": "2027-01-01T15:12:02.596200+00:00",
+    "cached_at": "2027-01-01T23:55:50.933924+00:00",
     "venue": "المستشفى الجامعي محمد السادس",
     "locality": "مراكش",
     "queries": [
@@ -231803,6 +231855,18 @@
           "provider": "Wikidata",
           "query": "المستشفى الجامعي محمد السادس مراكش",
           "language": "fr",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "المستشفى الجامعي محمد السادس مراكش",
+          "language": "ar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "المستشفى الجامعي محمد السادس مراكش",
+          "language": "en",
           "error": "HTTP Error 429: Too Many Requests"
         }
       ],
@@ -232041,7 +232105,7 @@
     "approved": false
   },
   "6fb1bb940302f19816c47493081c295975bef9bc0d4a0cd9cb8714cb48d914ab": {
-    "cached_at": "2027-01-01T15:13:25.037199+00:00",
+    "cached_at": "2027-01-01T23:57:26.907935+00:00",
     "venue": "Safran's Nouaceur Plant",
     "locality": "Nouaceur",
     "queries": [
@@ -232210,7 +232274,7 @@
     "approved": false
   },
   "e3f2f3986f7e06c13b2bbbfb746f6aceee35c87f7a4a113fd2548c50c414b3ff": {
-    "cached_at": "2027-01-01T15:13:34.789881+00:00",
+    "cached_at": "2027-01-01T23:57:36.297318+00:00",
     "venue": "",
     "locality": "Rabat",
     "queries": [
@@ -232324,7 +232388,7 @@
     "approved": false
   },
   "e544f6426d711fab19c0529a8af2d59018b082ffeb975473be2f1092af79235a": {
-    "cached_at": "2027-01-01T15:13:43.052263+00:00",
+    "cached_at": "2027-01-01T23:57:44.692445+00:00",
     "venue": "Puerto de Agadir",
     "locality": "Agadir",
     "queries": [
@@ -232654,7 +232718,7 @@
     "approved": false
   },
   "168853c61ecd4764ad7eaaf6298a11f3d891fa8adcf187562fb0cf067ab5115c": {
-    "cached_at": "2027-01-01T15:13:57.777319+00:00",
+    "cached_at": "2027-01-01T23:57:59.865115+00:00",
     "venue": "سينما ميغاراما",
     "locality": "الدار البيضاء",
     "queries": [
@@ -232805,7 +232869,7 @@
     "approved": false
   },
   "8c2e6d3f535c79cc96e673cda249c6cb94cad64b768adbeab16d45d7b94dfe50": {
-    "cached_at": "2027-01-01T15:14:38.063926+00:00",
+    "cached_at": "2027-01-01T23:58:24.482398+00:00",
     "venue": "وادي شراط",
     "locality": "شراط",
     "queries": [
@@ -232927,26 +232991,13 @@
           ]
         }
       ],
-      "errors": [
-        {
-          "provider": "Wikidata",
-          "query": "وادي شراط",
-          "language": "ar",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "وادي شراط",
-          "language": "en",
-          "error": "HTTP Error 429: Too Many Requests"
-        }
-      ],
+      "errors": [],
       "verification_required": true
     },
     "approved": false
   },
   "33c241bd9934d5e82c145a46800f87a74ac64aa30cf194ab4360d83ff84c9b6d": {
-    "cached_at": "2027-01-01T15:14:48.465843+00:00",
+    "cached_at": "2027-01-01T23:58:39.556378+00:00",
     "venue": "مقر عمالة إقليم تاونات",
     "locality": "تاونات",
     "queries": [
@@ -233127,30 +233178,6 @@
       "errors": [
         {
           "provider": "Wikidata",
-          "query": "مقر عمالة إقليم تاونات",
-          "language": "fr",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "مقر عمالة إقليم تاونات",
-          "language": "ar",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "مقر عمالة إقليم تاونات",
-          "language": "en",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "عمالة إقليم تاونات",
-          "language": "fr",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
           "query": "عمالة إقليم تاونات",
           "language": "ar",
           "error": "HTTP Error 429: Too Many Requests"
@@ -233229,7 +233256,7 @@
     "approved": false
   },
   "172cac4de3b3b5ac3d40bb34d7e8026c9f8269fe8ecf1ca373efac164393b9e5": {
-    "cached_at": "2027-01-01T15:15:45.039246+00:00",
+    "cached_at": "2027-01-01T23:58:58.390591+00:00",
     "venue": "قصر بلدية مراكش",
     "locality": "مراكش",
     "queries": [
@@ -233608,7 +233635,7 @@
     "approved": false
   },
   "df9df6ab1f2cd135d974fed53f8e1744256aaf1ed5e4d5bad294105db882c03d": {
-    "cached_at": "2027-01-01T15:16:57.954075+00:00",
+    "cached_at": "2027-01-02T00:00:31.793180+00:00",
     "venue": "إعدادية سيدي عبد الجبار",
     "locality": "Figuig",
     "queries": [
@@ -233688,30 +233715,6 @@
         }
       ],
       "errors": [
-        {
-          "provider": "Wikidata",
-          "query": "إعدادية سيدي عبد الجبار",
-          "language": "fr",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "إعدادية سيدي عبد الجبار",
-          "language": "ar",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "إعدادية سيدي عبد الجبار",
-          "language": "en",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "إعدادية سيدي عبد الجبار فجيج",
-          "language": "fr",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
         {
           "provider": "Wikidata",
           "query": "إعدادية سيدي عبد الجبار فجيج",
@@ -234378,7 +234381,7 @@
     "approved": false
   },
   "dd7a8a1975cfc5f7fd11f391365db9cfaf5bfee8949349496f7f2eb5a180ed10": {
-    "cached_at": "2027-01-01T15:18:38.336431+00:00",
+    "cached_at": "2027-01-02T00:02:22.596099+00:00",
     "venue": "محطة تاهضارت",
     "locality": "طنجة",
     "queries": [
@@ -234486,44 +234489,7 @@
           ]
         }
       ],
-      "errors": [
-        {
-          "provider": "Wikidata",
-          "query": "محطة تاهضارت",
-          "language": "fr",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "محطة تاهضارت",
-          "language": "ar",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "محطة تاهضارت",
-          "language": "en",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "محطة تاهضارت طنجة",
-          "language": "fr",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "محطة تاهضارت طنجة",
-          "language": "ar",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "محطة تاهضارت طنجة",
-          "language": "en",
-          "error": "HTTP Error 429: Too Many Requests"
-        }
-      ],
+      "errors": [],
       "verification_required": true
     },
     "approved": false
@@ -234651,7 +234617,7 @@
     "approved": false
   },
   "e4e2cb4f09fb614d878d24283301b17a94eecdb89f6f3c4ffab439891710fc4f": {
-    "cached_at": "2027-01-01T15:20:33.978031+00:00",
+    "cached_at": "2027-01-02T00:03:50.092585+00:00",
     "venue": "",
     "locality": "أفورار",
     "queries": [
@@ -234851,7 +234817,7 @@
     "approved": false
   },
   "562ae7893c90f974c636a817d1164e7d6588e1f10d6800d63fe7a98fd5203327": {
-    "cached_at": "2027-01-01T15:22:54.308840+00:00",
+    "cached_at": "2027-01-02T00:06:22.570634+00:00",
     "venue": "",
     "locality": "الرباط",
     "queries": [
@@ -234940,32 +234906,13 @@
           ]
         }
       ],
-      "errors": [
-        {
-          "provider": "Wikidata",
-          "query": "أبرشية الرباط",
-          "language": "fr",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "أبرشية الرباط",
-          "language": "ar",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "أبرشية الرباط",
-          "language": "en",
-          "error": "HTTP Error 429: Too Many Requests"
-        }
-      ],
+      "errors": [],
       "verification_required": true
     },
     "approved": false
   },
   "732b6e43eb544816061795c34fb47bc2bd8e4facff6885c63972d6ca206f8e1a": {
-    "cached_at": "2027-01-01T15:23:16.763631+00:00",
+    "cached_at": "2027-01-02T00:06:40.118407+00:00",
     "venue": "Agadir municipal council",
     "locality": "أكادير",
     "queries": [
@@ -235073,7 +235020,44 @@
           ]
         }
       ],
-      "errors": [],
+      "errors": [
+        {
+          "provider": "Wikidata",
+          "query": "Agadir municipal council",
+          "language": "fr",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "Agadir municipal council",
+          "language": "ar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "Agadir municipal council",
+          "language": "en",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "Agadir municipal council Agadir",
+          "language": "fr",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "Agadir municipal council Agadir",
+          "language": "ar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "Agadir municipal council Agadir",
+          "language": "en",
+          "error": "HTTP Error 429: Too Many Requests"
+        }
+      ],
       "verification_required": true
     },
     "approved": false
@@ -235138,7 +235122,7 @@
     "approved": false
   },
   "d83d13f18d6cf3ac697f77f287f940aefa0ff984097f3f27703667c1f76a14e8": {
-    "cached_at": "2027-01-01T15:25:36.360485+00:00",
+    "cached_at": "2027-01-02T00:09:31.490140+00:00",
     "venue": "Royal Theater",
     "locality": "Rabat",
     "queries": [
@@ -235287,7 +235271,7 @@
     "approved": false
   },
   "580707fce727c4d094f99d0166eaebff67922d695a8ffb2e8b9c8b6d458688b6": {
-    "cached_at": "2027-01-01T15:26:14.538742+00:00",
+    "cached_at": "2027-01-02T00:09:51.289735+00:00",
     "venue": "ميناء الحسيمة",
     "locality": "Al Hoceima",
     "queries": [
@@ -235402,13 +235386,13 @@
           ]
         },
         {
-          "lat": 35.4716233,
-          "lng": -6.0003942,
+          "lat": 35.4716784,
+          "lng": -6.0004577,
           "display_name": "Autoroute Port Tanger Med - Rabat طرق السيارات ميناء طنجة المتوسط - الرباط, Hafa, Dghaliène الدغاليين, Assilah أصيلة, Pachalik d'Assilah باشوية أصيلة, Préfecture de Tanger-Assilah عمالة طنجة-أصيلة, Tanger-Tétouan-Al-Hoceïma ⵟⴰⵏⵊ-ⵟⵉⵜⴰⵡⵉⵏ-ⵍⵃⵓⵙⵉⵎⴰ طنجة تطوان الحسيمة, 90055, Maroc ⵍⵎⵖⵔⵉⴱ المغرب",
           "provider": "Nominatim",
           "matched_query": "ميناء الحسيمة, Al Hoceima, Morocco",
           "osm_type": "way",
-          "osm_id": 141192894,
+          "osm_id": 175814932,
           "category": "highway",
           "type": "motorway",
           "importance": 0.05338817654688331,
@@ -235442,7 +235426,7 @@
           "lng": -6.0228306,
           "display_name": "Autoroute Port Tanger Med - Rabat طرق السيارات ميناء طنجة المتوسط - الرباط, Assilah أصيلة, Pachalik d'Assilah باشوية أصيلة, Préfecture de Tanger-Assilah عمالة طنجة-أصيلة, Tanger-Tétouan-Al-Hoceïma ⵟⴰⵏⵊ-ⵟⵉⵜⴰⵡⵉⵏ-ⵍⵃⵓⵙⵉⵎⴰ طنجة تطوان الحسيمة, 90055, Maroc ⵍⵎⵖⵔⵉⴱ المغرب",
           "provider": "Nominatim",
-          "matched_query": "Port of Al Hoceima, Morocco",
+          "matched_query": "ميناء الحسيمة, Al Hoceima, Morocco",
           "osm_type": "way",
           "osm_id": 148219816,
           "category": "highway",
@@ -235450,16 +235434,19 @@
           "importance": 0.05338817654688331,
           "supporting_sources": [
             "Nominatim"
+          ],
+          "provider_details": [
+            "Nominatim"
           ]
         },
         {
-          "lat": 35.4716784,
-          "lng": -6.0004577,
+          "lat": 35.4716233,
+          "lng": -6.0003942,
           "display_name": "Autoroute Port Tanger Med - Rabat طرق السيارات ميناء طنجة المتوسط - الرباط, Hafa, Dghaliène الدغاليين, Assilah أصيلة, Pachalik d'Assilah باشوية أصيلة, Préfecture de Tanger-Assilah عمالة طنجة-أصيلة, Tanger-Tétouan-Al-Hoceïma ⵟⴰⵏⵊ-ⵟⵉⵜⴰⵡⵉⵏ-ⵍⵃⵓⵙⵉⵎⴰ طنجة تطوان الحسيمة, 90055, Maroc ⵍⵎⵖⵔⵉⴱ المغرب",
           "provider": "Nominatim",
-          "matched_query": "ميناء الحسيمة, Morocco",
+          "matched_query": "Port of Al Hoceima, Morocco",
           "osm_type": "way",
-          "osm_id": 175814932,
+          "osm_id": 141192894,
           "category": "highway",
           "type": "motorway",
           "importance": 0.05338817654688331,
@@ -235481,25 +235468,46 @@
           "supporting_sources": [
             "Nominatim"
           ]
-        },
-        {
-          "lat": 35.24564,
-          "lng": -3.92347,
-          "display_name": "Al Hoceima Port",
-          "provider": "Wikidata",
-          "entity_id": "Q27539154",
-          "entity_description": "port, Morocco",
-          "matched_query": "ميناء الحسيمة",
-          "language": "fr",
-          "supporting_sources": [
-            "Wikidata"
-          ],
-          "provider_details": [
-            "Wikidata"
-          ]
         }
       ],
-      "errors": [],
+      "errors": [
+        {
+          "provider": "Wikidata",
+          "query": "ميناء الحسيمة",
+          "language": "fr",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "ميناء الحسيمة",
+          "language": "ar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "ميناء الحسيمة",
+          "language": "en",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "Port of Al Hoceima",
+          "language": "fr",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "Port of Al Hoceima",
+          "language": "ar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "Port of Al Hoceima",
+          "language": "en",
+          "error": "HTTP Error 429: Too Many Requests"
+        }
+      ],
       "verification_required": true
     },
     "approved": false
@@ -235606,7 +235614,7 @@
     "approved": false
   },
   "65b84023b1ab5efd23914fbe66fe4e4ae9e7ee2942283186a9e4012b2dc2bece": {
-    "cached_at": "2027-01-01T15:29:42.209803+00:00",
+    "cached_at": "2027-01-02T00:12:44.138254+00:00",
     "venue": "Maroc Telecom headquarters",
     "locality": "Rabat",
     "queries": [
@@ -235886,7 +235894,7 @@
     "approved": false
   },
   "78db0a52406c620d666e492133f96df3807b024a6b1bfc48edc9f3ba8fcaa7bc": {
-    "cached_at": "2027-01-01T15:31:53.930201+00:00",
+    "cached_at": "2027-01-02T00:14:44.009414+00:00",
     "venue": "American Legation in Tangier",
     "locality": "Tangier",
     "queries": [
@@ -236541,7 +236549,7 @@
     "approved": false
   },
   "375377fdf3bdb01dcf13fcc274253da62cd04158e723ef9be16867ce13a3dd2f": {
-    "cached_at": "2027-01-01T15:04:11.576417+00:00",
+    "cached_at": "2027-01-01T23:48:37.241963+00:00",
     "venue": "Complexe OCP",
     "locality": "Khouribga",
     "queries": [
@@ -236602,6 +236610,24 @@
           ]
         },
         {
+          "lat": 32.875304,
+          "lng": -6.9056534,
+          "display_name": "Complexe Sportif OCP, Boulevard 2 Mars, Village OCP, Khouribga ⵅⵯⵔⵉⴱⴳⴰ خريبكة, Pachalik de Khouribga, Province de Khouribga إقليم خريبكة, Béni Mellal-Khénifra ⴰⵢⵜ ⵎⵍⵍⴰⵍ-ⵅⵏⵉⴼⵕⴰ بني ملال-خنيفرة, 25014, Maroc ⵍⵎⵖⵔⵉⴱ المغرب",
+          "provider": "Nominatim",
+          "matched_query": "Complexe OCP, Khouribga, Morocco",
+          "osm_type": "node",
+          "osm_id": 4033991273,
+          "category": "highway",
+          "type": "bus_stop",
+          "importance": 5.352635996028103e-05,
+          "supporting_sources": [
+            "Nominatim"
+          ],
+          "provider_details": [
+            "Nominatim"
+          ]
+        },
+        {
           "lat": 32.3320904,
           "lng": -9.2761233,
           "display_name": "Complexe Sportif OCP, RR301, Douar Shaif ⵉⵖⵕⵎ ⵏ ⵚⵃⴰⵢⴼ دوار الشايف, Hrara ⵃⴷⴷ ⵃⵕⴰⵕⴰ حد حرارة, caïdat de Had Hrara, cercle de Hrara, Province de Safi إقليم أسفي, Marrakech-Safi ⵎⵕⵕⴰⴽⵛ-ⴰⵙⴼⵉ مراكش-أسفي, 46030, Maroc ⵍⵎⵖⵔⵉⴱ المغرب",
@@ -236615,31 +236641,52 @@
           "supporting_sources": [
             "Nominatim"
           ]
-        },
-        {
-          "lat": 32.878191,
-          "lng": -6.90738,
-          "display_name": "complexe sportif du Phosphate",
-          "provider": "Wikidata",
-          "entity_id": "Q2990534",
-          "entity_description": "bâtiment au Maroc",
-          "matched_query": "Complexe OCP",
-          "language": "fr",
-          "supporting_sources": [
-            "Wikidata"
-          ],
-          "provider_details": [
-            "Wikidata"
-          ]
         }
       ],
-      "errors": [],
+      "errors": [
+        {
+          "provider": "Wikidata",
+          "query": "Complexe OCP",
+          "language": "fr",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "Complexe OCP",
+          "language": "ar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "Complexe OCP",
+          "language": "en",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "Complexe OCP Khouribga",
+          "language": "fr",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "Complexe OCP Khouribga",
+          "language": "ar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "Complexe OCP Khouribga",
+          "language": "en",
+          "error": "HTTP Error 429: Too Many Requests"
+        }
+      ],
       "verification_required": true
     },
     "approved": false
   },
   "0339cc71fa9b743075e9345d0da2bda8cf34684aee6e69cb8896cb2875b2f30c": {
-    "cached_at": "2027-01-01T15:04:27.270981+00:00",
+    "cached_at": "2027-01-01T23:48:46.762315+00:00",
     "venue": "place Jemaa el-Fna",
     "locality": "Marrakech",
     "queries": [
@@ -236696,25 +236743,33 @@
           "provider_details": [
             "Photon"
           ]
-        },
-        {
-          "lat": 31.625971,
-          "lng": -7.989098,
-          "display_name": "Jemaa el-Fna",
-          "provider": "Wikidata",
-          "entity_id": "Q258348",
-          "entity_description": "place et marché à Marrakech, site du patrimoine culturel marocain",
-          "matched_query": "place Jemaa el-Fna",
-          "language": "fr",
-          "supporting_sources": [
-            "Wikidata"
-          ],
-          "provider_details": [
-            "Wikidata"
-          ]
         }
       ],
       "errors": [
+        {
+          "provider": "Wikidata",
+          "query": "place Jemaa el-Fna",
+          "language": "fr",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "place Jemaa el-Fna",
+          "language": "ar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "place Jemaa el-Fna",
+          "language": "en",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "place Jemaa el-Fna Marrakech",
+          "language": "fr",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
         {
           "provider": "Wikidata",
           "query": "place Jemaa el-Fna Marrakech",
@@ -236733,7 +236788,7 @@
     "approved": false
   },
   "ad3d212d8099bba578de10733583d71225b6ba6d492c07c02795ac6fa254cb1a": {
-    "cached_at": "2027-01-01T06:08:20.212071+00:00",
+    "cached_at": "2027-01-01T23:48:55.647754+00:00",
     "venue": "المستشفى الإقليمي بميدلت",
     "locality": "Midelt",
     "queries": [
@@ -236810,13 +236865,32 @@
           ]
         }
       ],
-      "errors": [],
+      "errors": [
+        {
+          "provider": "Wikidata",
+          "query": "المستشفى الإقليمي بميدلت",
+          "language": "fr",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "المستشفى الإقليمي بميدلت",
+          "language": "ar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "المستشفى الإقليمي بميدلت",
+          "language": "en",
+          "error": "HTTP Error 429: Too Many Requests"
+        }
+      ],
       "verification_required": true
     },
     "approved": false
   },
   "b4d155ad7706d339d3fff76202b939b1fcae9d5cfd88770a447a27ed588f5fad": {
-    "cached_at": "2027-01-01T15:04:47.440688+00:00",
+    "cached_at": "2027-01-01T23:49:14.291470+00:00",
     "venue": "حي الملاح",
     "locality": "Marrakech",
     "queries": [
@@ -236968,50 +237042,13 @@
           ]
         }
       ],
-      "errors": [
-        {
-          "provider": "Wikidata",
-          "query": "حي الملاح",
-          "language": "fr",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "حي الملاح",
-          "language": "ar",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "حي الملاح",
-          "language": "en",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "حي الملاح مراكش",
-          "language": "fr",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "حي الملاح مراكش",
-          "language": "ar",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "حي الملاح مراكش",
-          "language": "en",
-          "error": "HTTP Error 429: Too Many Requests"
-        }
-      ],
+      "errors": [],
       "verification_required": true
     },
     "approved": false
   },
   "d1d5b0365c83dd2b0f6ea5d896830d04694d4b3ce305725ec1a7bad3f22b8925": {
-    "cached_at": "2027-01-01T15:05:57.044428+00:00",
+    "cached_at": "2027-01-01T23:50:30.875898+00:00",
     "venue": "مطار مراكش المنارة",
     "locality": "مراكش",
     "queries": [
@@ -237125,33 +237162,25 @@
           "provider_details": [
             "Nominatim"
           ]
+        },
+        {
+          "lat": 31.608611111111,
+          "lng": -8.0408333333333,
+          "display_name": "aéroport de Marrakech-Ménara",
+          "provider": "Wikidata",
+          "entity_id": "Q429304",
+          "entity_description": "aéroport marocain",
+          "matched_query": "مطار مراكش المنارة",
+          "language": "fr",
+          "supporting_sources": [
+            "Wikidata"
+          ],
+          "provider_details": [
+            "Wikidata"
+          ]
         }
       ],
       "errors": [
-        {
-          "provider": "Wikidata",
-          "query": "مطار مراكش المنارة",
-          "language": "fr",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "مطار مراكش المنارة",
-          "language": "ar",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "مطار مراكش المنارة",
-          "language": "en",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "Marrakech Menara International Airport Marrakech",
-          "language": "fr",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
         {
           "provider": "Wikidata",
           "query": "Marrakech Menara International Airport Marrakech",
@@ -237581,7 +237610,7 @@
     "approved": false
   },
   "9a81894ec58d50c1e0e662fba3e5a14a1de62c676f731115ef0e3d7351627549": {
-    "cached_at": "2027-01-01T15:11:44.954734+00:00",
+    "cached_at": "2027-01-01T23:56:39.644519+00:00",
     "venue": "حي البدر، عين السبع",
     "locality": "الدار البيضاء",
     "queries": [
@@ -237693,12 +237722,6 @@
         {
           "provider": "Wikidata",
           "query": "حي البدر، عين السبع",
-          "language": "fr",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "حي البدر، عين السبع",
           "language": "ar",
           "error": "HTTP Error 429: Too Many Requests"
         },
@@ -237732,7 +237755,7 @@
     "approved": false
   },
   "ab60cc77fb38f39005a4173cec96e8ff49b001b25b915b5a6d22c778e700cda0": {
-    "cached_at": "2027-01-01T15:12:25.847099+00:00",
+    "cached_at": "2027-01-01T23:56:28.466461+00:00",
     "venue": "عمالة طانطان",
     "locality": "طانطان",
     "queries": [
@@ -237942,7 +237965,7 @@
     "approved": false
   },
   "5e2fe19903ed0c036f7a7b9602a54b5bc91cbb45890b5e078cb3c338fa40d661": {
-    "cached_at": "2027-01-01T15:13:30.041484+00:00",
+    "cached_at": "2027-01-01T23:57:31.577675+00:00",
     "venue": "",
     "locality": "الرباط",
     "queries": [
@@ -238004,7 +238027,7 @@
     "approved": false
   },
   "58349dbd1c06b945b6c428ad1cd45bc5161455a7c06dd47b2150d9bd4491f9c9": {
-    "cached_at": "2027-01-01T15:13:47.746165+00:00",
+    "cached_at": "2027-01-01T23:57:49.723143+00:00",
     "venue": "",
     "locality": "الدار البيضاء",
     "queries": [
@@ -238280,7 +238303,7 @@
     "approved": false
   },
   "55b5eaadc3c1c6d4426644132ca39bfbba347d5c90e7aabfc2f49e8f003b8475": {
-    "cached_at": "2027-01-01T15:15:36.294921+00:00",
+    "cached_at": "2027-01-01T23:58:50.133521+00:00",
     "venue": "Jemaa El Fna Square",
     "locality": "Marrakech",
     "queries": [
@@ -238431,7 +238454,7 @@
     "approved": false
   },
   "e8bda337f4fb1269c9ba20521cd7ee00a03c08878260a60b000f4b95423b623a": {
-    "cached_at": "2027-01-01T15:17:27.112159+00:00",
+    "cached_at": "2027-01-02T00:00:50.585893+00:00",
     "venue": "أكاديمية أكادير",
     "locality": "أكادير",
     "queries": [
@@ -238570,7 +238593,26 @@
           ]
         }
       ],
-      "errors": [],
+      "errors": [
+        {
+          "provider": "Wikidata",
+          "query": "أكاديمية أكادير",
+          "language": "fr",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "أكاديمية أكادير",
+          "language": "ar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "أكاديمية أكادير",
+          "language": "en",
+          "error": "HTTP Error 429: Too Many Requests"
+        }
+      ],
       "verification_required": true
     },
     "approved": false
@@ -238912,7 +238954,7 @@
     "approved": false
   },
   "71504cd5b2c76f4fb1ddde2d4640ace5b24ee6e24080eabd437c5bb6109643be": {
-    "cached_at": "2027-01-01T15:18:14.450866+00:00",
+    "cached_at": "2027-01-02T00:01:42.564803+00:00",
     "venue": "",
     "locality": "جرسيف",
     "queries": [
@@ -238949,13 +238991,32 @@
           ]
         }
       ],
-      "errors": [],
+      "errors": [
+        {
+          "provider": "Wikidata",
+          "query": "المستشفى الإقليمي جرسيف",
+          "language": "fr",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "المستشفى الإقليمي جرسيف",
+          "language": "ar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "المستشفى الإقليمي جرسيف",
+          "language": "en",
+          "error": "HTTP Error 429: Too Many Requests"
+        }
+      ],
       "verification_required": true
     },
     "approved": false
   },
   "de1eeaab1127bdc4e3213c649a3a35f3f78c6bfebdde1e56ca3402ab23cbef84": {
-    "cached_at": "2027-01-01T15:18:22.741034+00:00",
+    "cached_at": "2027-01-02T00:01:47.227954+00:00",
     "venue": "",
     "locality": "سيدي قاسم",
     "queries": [
@@ -239030,7 +239091,26 @@
           ]
         }
       ],
-      "errors": [],
+      "errors": [
+        {
+          "provider": "Wikidata",
+          "query": "الدار البلديس سيدي قاسم",
+          "language": "fr",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "الدار البلديس سيدي قاسم",
+          "language": "ar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "الدار البلديس سيدي قاسم",
+          "language": "en",
+          "error": "HTTP Error 429: Too Many Requests"
+        }
+      ],
       "verification_required": true
     },
     "approved": false
@@ -239131,7 +239211,7 @@
     "approved": false
   },
   "59f83209ba6c2286fcdbc37213f2cbb82904d61f38f86d22ac561db49b0f6216": {
-    "cached_at": "2027-01-01T15:22:16.520616+00:00",
+    "cached_at": "2027-01-02T00:05:39.255849+00:00",
     "venue": "محاكم تازة",
     "locality": "تازة",
     "queries": [
@@ -239237,7 +239317,26 @@
           ]
         }
       ],
-      "errors": [],
+      "errors": [
+        {
+          "provider": "Wikidata",
+          "query": "محاكم تازة",
+          "language": "fr",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "محاكم تازة",
+          "language": "ar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "محاكم تازة",
+          "language": "en",
+          "error": "HTTP Error 429: Too Many Requests"
+        }
+      ],
       "verification_required": true
     },
     "approved": false
@@ -239483,7 +239582,7 @@
     "approved": false
   },
   "5b78af233da73f3e5f52676a665cc4f1e3e9bf41dfb997ef2733320b583cdd8d": {
-    "cached_at": "2027-01-01T15:27:13.973655+00:00",
+    "cached_at": "2027-01-02T00:10:45.260316+00:00",
     "venue": "Port of Agadir",
     "locality": "أكادير",
     "queries": [
@@ -239633,25 +239732,46 @@
           "supporting_sources": [
             "Photon"
           ]
-        },
-        {
-          "lat": 30.42211,
-          "lng": -9.63595,
-          "display_name": "Port de Agadir",
-          "provider": "Wikidata",
-          "entity_id": "Q20423424",
-          "entity_description": null,
-          "matched_query": "Port of Agadir",
-          "language": "fr",
-          "supporting_sources": [
-            "Wikidata"
-          ],
-          "provider_details": [
-            "Wikidata"
-          ]
         }
       ],
-      "errors": [],
+      "errors": [
+        {
+          "provider": "Wikidata",
+          "query": "Port of Agadir",
+          "language": "fr",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "Port of Agadir",
+          "language": "ar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "Port of Agadir",
+          "language": "en",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "Port of Agadir Agadir",
+          "language": "fr",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "Port of Agadir Agadir",
+          "language": "ar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "Port of Agadir Agadir",
+          "language": "en",
+          "error": "HTTP Error 429: Too Many Requests"
+        }
+      ],
       "verification_required": true
     },
     "approved": false
@@ -239713,7 +239833,7 @@
     "approved": false
   },
   "8ec0beba7cd1df385b3a2984919980321872ff2da8210f24a4574a33baea55bd": {
-    "cached_at": "2027-01-01T06:34:40.445061+00:00",
+    "cached_at": "2027-01-02T00:11:54.629848+00:00",
     "venue": "مطار الحسيمة",
     "locality": "الحسيمة",
     "queries": [
@@ -239829,7 +239949,7 @@
     "approved": false
   },
   "2b37946d67f5d210b3145ed069dbc410ece89998d2bb1b9283f49bbc04293e2e": {
-    "cached_at": "2027-01-01T15:31:33.992566+00:00",
+    "cached_at": "2027-01-02T00:14:23.029921+00:00",
     "venue": "Ain Cheggag industrial zone",
     "locality": "Fez",
     "queries": [
@@ -239872,24 +239992,6 @@
       "errors": [
         {
           "provider": "Wikidata",
-          "query": "Ain Cheggag industrial zone",
-          "language": "ar",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "Ain Cheggag industrial zone",
-          "language": "en",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "Ain Cheggag industrial zone Fez",
-          "language": "fr",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
           "query": "Ain Cheggag industrial zone Fez",
           "language": "ar",
           "error": "HTTP Error 429: Too Many Requests"
@@ -239906,7 +240008,7 @@
     "approved": false
   },
   "0ec0c2d0ecb4295ceea4fb70df7d2b57b5da9e6b34aa56573b53bb0722bc5213": {
-    "cached_at": "2027-01-01T15:31:44.196428+00:00",
+    "cached_at": "2027-01-02T00:14:33.975498+00:00",
     "venue": "Regional Center for Education and Training Professions (CRMEF)",
     "locality": "Casablanca",
     "queries": [
@@ -240057,7 +240159,7 @@
     "approved": false
   },
   "be90a66cc2fb2822caf3a0c95bd80a782ebeb5b0c9efbf9f7970d2d5ea86d41b": {
-    "cached_at": "2027-01-01T15:34:04.467327+00:00",
+    "cached_at": "2027-01-02T00:15:54.499125+00:00",
     "venue": "Stade Municipal de Témara",
     "locality": "Témara",
     "queries": [
@@ -240191,25 +240293,28 @@
           "supporting_sources": [
             "Photon"
           ]
-        },
-        {
-          "lat": 33.935556,
-          "lng": -6.931389,
-          "display_name": "Stade municipal de Témara",
-          "provider": "Wikidata",
-          "entity_id": "Q109313435",
-          "entity_description": "stade au Maroc",
-          "matched_query": "Stade Municipal de Témara",
-          "language": "fr",
-          "supporting_sources": [
-            "Wikidata"
-          ],
-          "provider_details": [
-            "Wikidata"
-          ]
         }
       ],
-      "errors": [],
+      "errors": [
+        {
+          "provider": "Wikidata",
+          "query": "Stade Municipal de Témara",
+          "language": "fr",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "Stade Municipal de Témara",
+          "language": "ar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "Stade Municipal de Témara",
+          "language": "en",
+          "error": "HTTP Error 429: Too Many Requests"
+        }
+      ],
       "verification_required": true
     },
     "approved": false
@@ -240439,7 +240544,7 @@
     "approved": false
   },
   "cffebecbbe238ef38dcca399c54ec56d108d0d66214a311094b5e2e8afc463d0": {
-    "cached_at": "2027-01-01T15:00:15.911052+00:00",
+    "cached_at": "2027-01-01T23:45:32.375027+00:00",
     "venue": "Barrage El Wahda",
     "locality": "Taounate",
     "queries": [
@@ -240540,13 +240645,41 @@
           "language": "fr",
           "supporting_sources": [
             "Wikidata"
-          ],
-          "provider_details": [
-            "Wikidata"
           ]
         }
       ],
-      "errors": [],
+      "errors": [
+        {
+          "provider": "Wikidata",
+          "query": "Barrage El Wahda",
+          "language": "ar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "Barrage El Wahda",
+          "language": "en",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "Barrage El Wahda Taounate Morocco",
+          "language": "fr",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "Barrage El Wahda Taounate Morocco",
+          "language": "ar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "Barrage El Wahda Taounate Morocco",
+          "language": "en",
+          "error": "HTTP Error 429: Too Many Requests"
+        }
+      ],
       "verification_required": true
     },
     "approved": false
@@ -240716,7 +240849,7 @@
     "approved": false
   },
   "0de583d760822c605d2d5d00759c62a0686c2eb367dc933eb603b3b261e7126c": {
-    "cached_at": "2027-01-01T15:00:50.821560+00:00",
+    "cached_at": "2027-01-01T23:45:51.991368+00:00",
     "venue": "Fez Medina",
     "locality": "Fez",
     "queries": [
@@ -240749,12 +240882,10 @@
           "category": "yes",
           "country": "Morocco",
           "supporting_sources": [
-            "Photon",
-            "Nominatim"
+            "Photon"
           ],
           "provider_details": [
-            "Photon",
-            "Nominatim"
+            "Photon"
           ]
         },
         {
@@ -240835,7 +240966,11 @@
           "category": "variety_store",
           "country": "Morocco",
           "supporting_sources": [
-            "Photon"
+            "Photon",
+            "Nominatim"
+          ],
+          "provider_details": [
+            "Nominatim"
           ]
         },
         {
@@ -240857,13 +240992,13 @@
           ]
         },
         {
-          "lat": 34.0671982,
-          "lng": -4.972707,
-          "display_name": "apartamento fez, 19, Derb Hassan, R'mila, Fès-Médina ⴼⴰⵙ-ⵎⴷⵉⵏⴰ فاس-المدينة, Arrondissement de Fès-Médina مقاطعة فاس المدينة, Fès ⴼⴰⵙ فاس, Pachalik du Fes باشوية فاس, Préfecture de Fès عمالة فاس, Fès-Meknès ⴼⴰⵙ-ⵎⴽⵏⴰⵙ فاس-مكناس, 30120, Maroc ⵍⵎⵖⵔⵉⴱ المغرب",
+          "lat": 34.0637615,
+          "lng": -4.9781705,
+          "display_name": "Diamant Fez, Derb Zqaq Rouah زقاق الرواح, Sidi Ahmed Chaoui, Fès-Médina ⴼⴰⵙ-ⵎⴷⵉⵏⴰ فاس-المدينة, Arrondissement de Fès-Médina مقاطعة فاس المدينة, Fès ⴼⴰⵙ فاس, Pachalik du Fes باشوية فاس, Préfecture de Fès عمالة فاس, Fès-Meknès ⴼⴰⵙ-ⵎⴽⵏⴰⵙ فاس-مكناس, 30110, Maroc ⵍⵎⵖⵔⵉⴱ المغرب",
           "provider": "Nominatim",
           "matched_query": "Fez Medina Fez Morocco",
           "osm_type": "node",
-          "osm_id": 6485488685,
+          "osm_id": 14019918002,
           "category": "tourism",
           "type": "hotel",
           "importance": 6.616083009074567e-05,
@@ -240887,15 +241022,15 @@
           ]
         },
         {
-          "lat": 34.0633525,
-          "lng": -4.9816734,
-          "display_name": "Fez fresh, Rue Talaâ Kbira الطالعة الكبيرة, Sidi Ahmed Chaoui, Fès-Médina ⴼⴰⵙ-ⵎⴷⵉⵏⴰ فاس-المدينة, Arrondissement de Fès-Médina مقاطعة فاس المدينة, Fès ⴼⴰⵙ فاس, Pachalik du Fes باشوية فاس, Préfecture de Fès عمالة فاس, Fès-Meknès ⴼⴰⵙ-ⵎⴽⵏⴰⵙ فاس-مكناس, 30110, Maroc ⵍⵎⵖⵔⵉⴱ المغرب",
+          "lat": 34.0669322,
+          "lng": -4.9678619,
+          "display_name": "RIAD RAZANE FEZ, 8, Derb Sidi Boujida, Sidi Boujida, Fès-Médina ⴼⴰⵙ-ⵎⴷⵉⵏⴰ فاس-المدينة, Arrondissement de Fès-Médina مقاطعة فاس المدينة, Fès ⴼⴰⵙ فاس, Pachalik du Fes باشوية فاس, Préfecture de Fès عمالة فاس, Fès-Meknès ⴼⴰⵙ-ⵎⴽⵏⴰⵙ فاس-مكناس, 30120, Maroc ⵍⵎⵖⵔⵉⴱ المغرب",
           "provider": "Nominatim",
           "matched_query": "Fez Medina Fez Morocco",
           "osm_type": "node",
-          "osm_id": 11304120190,
-          "category": "shop",
-          "type": "beverages",
+          "osm_id": 12550888301,
+          "category": "tourism",
+          "type": "guest_house",
           "importance": 6.616083009074567e-05,
           "supporting_sources": [
             "Nominatim"
@@ -240945,7 +241080,7 @@
     "approved": false
   },
   "03b4308f7e2ff3ac18111b051c92d447a8c3e10c69fa09a35a9b77512b02a007": {
-    "cached_at": "2027-01-01T15:01:34.454635+00:00",
+    "cached_at": "2027-01-01T23:46:43.538666+00:00",
     "venue": "JW3",
     "locality": "مراكش",
     "queries": [
@@ -241193,7 +241328,7 @@
     "approved": false
   },
   "7e154218190ba4a2e70903b5f8e43b15097671743aaebb327ef1e4c63b984dbd": {
-    "cached_at": "2027-01-01T15:01:44.518816+00:00",
+    "cached_at": "2027-01-01T23:47:09.931995+00:00",
     "venue": "بورصة الدار البيضاء",
     "locality": "الدار البيضاء",
     "queries": [
@@ -241356,50 +241491,13 @@
           ]
         }
       ],
-      "errors": [
-        {
-          "provider": "Wikidata",
-          "query": "بورصة الدار البيضاء",
-          "language": "fr",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "بورصة الدار البيضاء",
-          "language": "ar",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "بورصة الدار البيضاء",
-          "language": "en",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "Casablanca Stock Exchange",
-          "language": "fr",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "Casablanca Stock Exchange",
-          "language": "ar",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "Casablanca Stock Exchange",
-          "language": "en",
-          "error": "HTTP Error 429: Too Many Requests"
-        }
-      ],
+      "errors": [],
       "verification_required": true
     },
     "approved": false
   },
   "c6fccd55ec21739932a38dc1fc3b6f16f8b23f6d461f54c6b91dc356b753c339": {
-    "cached_at": "2027-01-01T15:02:27.377260+00:00",
+    "cached_at": "2027-01-01T23:47:33.700957+00:00",
     "venue": "المسرح الملكي بالرباط",
     "locality": "Rabat",
     "queries": [
@@ -241537,6 +241635,30 @@
       "errors": [
         {
           "provider": "Wikidata",
+          "query": "المسرح الملكي بالرباط",
+          "language": "fr",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "المسرح الملكي بالرباط",
+          "language": "ar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "المسرح الملكي بالرباط",
+          "language": "en",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "المسرح الملكي الرباط",
+          "language": "fr",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
           "query": "المسرح الملكي الرباط",
           "language": "ar",
           "error": "HTTP Error 429: Too Many Requests"
@@ -241553,7 +241675,7 @@
     "approved": false
   },
   "0028fbd975c0fd4dd58e0b07557e42ae44a91be3a08c04c1ee6cf226c941022b": {
-    "cached_at": "2027-01-01T15:02:46.783884+00:00",
+    "cached_at": "2027-01-01T23:47:43.110892+00:00",
     "venue": "مطار مراكش المنارة",
     "locality": "مراكش",
     "queries": [
@@ -241698,7 +241820,7 @@
     "approved": false
   },
   "6a3706b2c39d39cd30c2d098314641dc4005b8856caaace38b0d382cb512a1f9": {
-    "cached_at": "2027-01-01T15:03:12.872771+00:00",
+    "cached_at": "2027-01-01T23:48:09.272965+00:00",
     "venue": "Marrakech-Menara Airport",
     "locality": "مراكش",
     "queries": [
@@ -241814,7 +241936,7 @@
     "approved": false
   },
   "7e6cd5625ddb7f32a651c4c39d79a808773d0c189892d8e100c8d7bf770bfbcf": {
-    "cached_at": "2027-01-01T15:03:37.022243+00:00",
+    "cached_at": "2027-01-01T23:48:23.358613+00:00",
     "venue": "",
     "locality": "فاس",
     "queries": [
@@ -241897,12 +242019,6 @@
         {
           "provider": "Wikidata",
           "query": "ولاية أمن فاس",
-          "language": "fr",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "ولاية أمن فاس",
           "language": "ar",
           "error": "HTTP Error 429: Too Many Requests"
         },
@@ -241918,7 +242034,7 @@
     "approved": false
   },
   "4c353fff04b67d276d350598838ba99fe2ab4fff384bfbdd078e7cd5f843246f": {
-    "cached_at": "2027-01-01T15:06:39.740832+00:00",
+    "cached_at": "2027-01-01T23:51:21.285818+00:00",
     "venue": "مقر مجلس تمارة",
     "locality": "تمارة",
     "queries": [
@@ -242053,50 +242169,13 @@
           ]
         }
       ],
-      "errors": [
-        {
-          "provider": "Wikidata",
-          "query": "مقر مجلس تمارة",
-          "language": "fr",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "مقر مجلس تمارة",
-          "language": "ar",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "مقر مجلس تمارة",
-          "language": "en",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "مقر جماعة تمارة",
-          "language": "fr",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "مقر جماعة تمارة",
-          "language": "ar",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "مقر جماعة تمارة",
-          "language": "en",
-          "error": "HTTP Error 429: Too Many Requests"
-        }
-      ],
+      "errors": [],
       "verification_required": true
     },
     "approved": false
   },
   "b4c6bd447ad44c96c242f55e4291f296a011fb4a59cf7736ea5e3a1757bee773": {
-    "cached_at": "2027-01-01T15:11:34.697643+00:00",
+    "cached_at": "2027-01-01T23:55:35.923861+00:00",
     "venue": "محكمة الاستئناف بسطات",
     "locality": "اتحاد ابن أحمد",
     "queries": [
@@ -242226,7 +242305,7 @@
     "approved": false
   },
   "ce6d588bb68b889980963d1f63476de8e3a51fd0a3f92b6aa871b258e37d489b": {
-    "cached_at": "2027-01-01T15:12:48.268928+00:00",
+    "cached_at": "2027-01-01T23:56:49.823023+00:00",
     "venue": "المحكمة الابتدائية بمراكش",
     "locality": "مراكش",
     "queries": [
@@ -242432,7 +242511,7 @@
     "approved": false
   },
   "81ff0ce7203402e4ffd0920bc039f4eb62a46e42bcc2b23a151f5789a736e1e4": {
-    "cached_at": "2027-01-01T15:17:42.744674+00:00",
+    "cached_at": "2027-01-02T00:01:07.911261+00:00",
     "venue": "القاصدية الرسولية بالرباط",
     "locality": "الرباط",
     "queries": [
@@ -242525,44 +242604,7 @@
           ]
         }
       ],
-      "errors": [
-        {
-          "provider": "Wikidata",
-          "query": "القاصدية الرسولية بالرباط",
-          "language": "fr",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "القاصدية الرسولية بالرباط",
-          "language": "ar",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "القاصدية الرسولية بالرباط",
-          "language": "en",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "السفارة البابوية الرباط",
-          "language": "fr",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "السفارة البابوية الرباط",
-          "language": "ar",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "السفارة البابوية الرباط",
-          "language": "en",
-          "error": "HTTP Error 429: Too Many Requests"
-        }
-      ],
+      "errors": [],
       "verification_required": true
     },
     "approved": false
@@ -242713,7 +242755,7 @@
     "approved": false
   },
   "473b6e6912312ca45f48a5d960dee6b472138e2ee2fd6eab2eef2c86528f9ee1": {
-    "cached_at": "2027-01-01T15:23:55.152867+00:00",
+    "cached_at": "2027-01-02T00:07:50.271144+00:00",
     "venue": "المديرية الإقليمية",
     "locality": "تازة",
     "queries": [
@@ -242913,7 +242955,7 @@
     "approved": false
   },
   "610cbb5843dd830dc3d271dea052049124a4a8c6c7393241a84f876c7fe1bc1c": {
-    "cached_at": "2027-01-01T15:25:46.395379+00:00",
+    "cached_at": "2027-01-02T00:09:41.502029+00:00",
     "venue": "المستشفى الإقليمي بجرسيف",
     "locality": "جرسيف",
     "queries": [
@@ -242998,7 +243040,7 @@
     "approved": false
   },
   "1aa2276794b53a66114d8f5de27defab8980f1334961f4a2441c9747761189c1": {
-    "cached_at": "2027-01-01T15:26:35.100954+00:00",
+    "cached_at": "2027-01-02T00:10:12.054951+00:00",
     "venue": "مقر جماعة مراكش",
     "locality": "مراكش",
     "queries": [
@@ -243163,20 +243205,7 @@
           ]
         }
       ],
-      "errors": [
-        {
-          "provider": "Wikidata",
-          "query": "مقر جماعة مراكش",
-          "language": "ar",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "provider": "Wikidata",
-          "query": "مقر جماعة مراكش",
-          "language": "en",
-          "error": "HTTP Error 429: Too Many Requests"
-        }
-      ],
+      "errors": [],
       "verification_required": true
     },
     "approved": false
@@ -243262,6 +243291,1847 @@
           "error": "HTTP Error 429: Too Many Requests"
         }
       ],
+      "verification_required": true
+    },
+    "approved": false
+  },
+  "1e45c004ad3802014e2a69b6d5a3e793f4bcfac413dd4b06a3c0cf04b6ef82cd": {
+    "cached_at": "2027-01-01T23:40:55.173529+00:00",
+    "venue": "الملعب الكبير لفاس",
+    "locality": "فاس",
+    "queries": [
+      "الملعب الكبير لفاس, فاس, Morocco",
+      "Grand Stade de Fez, Morocco",
+      "الملعب الكبير لفاس, Morocco"
+    ],
+    "geolocation": {
+      "status": "matches_found",
+      "query": "الملعب الكبير لفاس, فاس, Morocco",
+      "queries_attempted": [
+        "الملعب الكبير لفاس, فاس, Morocco",
+        "Grand Stade de Fez, Morocco",
+        "الملعب الكبير لفاس, Morocco"
+      ],
+      "providers_attempted": [
+        "Photon",
+        "Nominatim",
+        "Wikidata"
+      ],
+      "candidates": [
+        {
+          "lat": 35.7411431,
+          "lng": -5.858542,
+          "display_name": "Grand Stade de Tanger, Avenue des Forces Armées Royales شارع الجيش الملكي, Tangier, Tanger-Tétouan-Al Hoceïma, Morocco",
+          "provider": "Photon",
+          "matched_query": "Grand Stade de Fez, Morocco",
+          "osm_type": "W",
+          "osm_id": 611766030,
+          "category": "stadium",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon"
+          ]
+        },
+        {
+          "lat": 33.8911836,
+          "lng": -5.5394126,
+          "display_name": "Avenue Nehrou شارع نهرو, Meknes, Fez-Meknès, Morocco",
+          "provider": "Photon",
+          "matched_query": "Grand Stade de Fez, Morocco",
+          "osm_type": "W",
+          "osm_id": 146370943,
+          "category": "stadium",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon"
+          ]
+        },
+        {
+          "lat": 34.0026379,
+          "lng": -4.9701134,
+          "display_name": "Stade du Complexe Sportif de Fès, Route du Parc Fes-Shore, Fez, Fez-Meknès, Morocco",
+          "provider": "Photon",
+          "matched_query": "Grand Stade de Fez, Morocco",
+          "osm_type": "W",
+          "osm_id": 1497653777,
+          "category": "stadium",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon"
+          ]
+        },
+        {
+          "lat": 34.0479788,
+          "lng": -4.9995535,
+          "display_name": "Hassan II Stadium, Avenue des Sports شارع الرياضات, Fez, Fez-Meknès, Morocco",
+          "provider": "Photon",
+          "matched_query": "Grand Stade de Fez, Morocco",
+          "osm_type": "W",
+          "osm_id": 534527516,
+          "category": "stadium",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon"
+          ]
+        },
+        {
+          "lat": 34.0202899,
+          "lng": -5.0357219,
+          "display_name": "Stade de Zouagha استاد زواغة, زنقة 1, Fez, Fez-Meknès, Morocco",
+          "provider": "Photon",
+          "matched_query": "Grand Stade de Fez, Morocco",
+          "osm_type": "W",
+          "osm_id": 533054840,
+          "category": "stadium",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon"
+          ]
+        }
+      ],
+      "errors": [
+        {
+          "provider": "Wikidata",
+          "query": "Grand Stade de Fez",
+          "language": "ar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "Grand Stade de Fez",
+          "language": "en",
+          "error": "HTTP Error 429: Too Many Requests"
+        }
+      ],
+      "verification_required": true
+    },
+    "approved": false
+  },
+  "985c358022c9e0c55f8b231d68186b90e581023729b64dc0d375453f2b6a5ce0": {
+    "cached_at": "2027-01-01T23:41:33.351389+00:00",
+    "venue": "الضحى أبواب مراكش",
+    "locality": "مراكش",
+    "queries": [
+      "الضحى أبواب مراكش, مراكش, Morocco",
+      "أبواب مراكش الضحى, Morocco",
+      "الضحى أبواب مراكش, Morocco"
+    ],
+    "geolocation": {
+      "status": "matches_found",
+      "query": "الضحى أبواب مراكش, مراكش, Morocco",
+      "queries_attempted": [
+        "الضحى أبواب مراكش, مراكش, Morocco",
+        "أبواب مراكش الضحى, Morocco",
+        "الضحى أبواب مراكش, Morocco"
+      ],
+      "providers_attempted": [
+        "Photon",
+        "Nominatim",
+        "Wikidata"
+      ],
+      "candidates": [
+        {
+          "lat": 31.6363622,
+          "lng": -8.0723482,
+          "display_name": "Pharmacie Abwab Addoha صيدلية أبواب الضحى, Rue Jamarat Al Aqaba, Marrakesh, Marrakesh-Safi, Morocco",
+          "provider": "Photon",
+          "matched_query": "الضحى أبواب مراكش, مراكش, Morocco",
+          "osm_type": "N",
+          "osm_id": 8486355777,
+          "category": "pharmacy",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon",
+            "Nominatim"
+          ],
+          "provider_details": [
+            "Photon",
+            "Nominatim"
+          ]
+        }
+      ],
+      "errors": [
+        {
+          "provider": "Wikidata",
+          "query": "أبواب مراكش الضحى",
+          "language": "ar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "أبواب مراكش الضحى",
+          "language": "en",
+          "error": "HTTP Error 429: Too Many Requests"
+        }
+      ],
+      "verification_required": true
+    },
+    "approved": false
+  },
+  "2deed925e6382422e6cd1c4090dcaad2cd7cf6e1e2ea586b4b6b6c3f37b835c6": {
+    "cached_at": "2027-01-01T23:41:41.803597+00:00",
+    "venue": "المعبر الحدودي الكركرات",
+    "locality": "الكركرات",
+    "queries": [
+      "المعبر الحدودي الكركرات, الكركرات, Morocco",
+      "المعبر الحدودي الكركرات, Morocco"
+    ],
+    "geolocation": {
+      "status": "matches_found",
+      "query": "المعبر الحدودي الكركرات, الكركرات, Morocco",
+      "queries_attempted": [
+        "المعبر الحدودي الكركرات, الكركرات, Morocco",
+        "المعبر الحدودي الكركرات, Morocco"
+      ],
+      "providers_attempted": [
+        "Photon",
+        "Nominatim",
+        "Wikidata"
+      ],
+      "candidates": [
+        {
+          "lat": 21.3626568,
+          "lng": -16.9608374,
+          "display_name": "Poste Frontière El Guerguarat, Bir Gandus, Dakhla-Oued Ed-Dahab, Morocco",
+          "provider": "Photon",
+          "matched_query": "المعبر الحدودي الكركرات, الكركرات, Morocco",
+          "osm_type": "N",
+          "osm_id": 4359918855,
+          "category": "locality",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon"
+          ],
+          "provider_details": [
+            "Photon"
+          ]
+        },
+        {
+          "lat": 21.3632865,
+          "lng": -16.9609587,
+          "display_name": "شرطة الحدود, الطريق الوطني رقم 1, Bir Gandus, Dakhla-Oued Ed-Dahab, Morocco",
+          "provider": "Photon",
+          "matched_query": "المعبر الحدودي الكركرات, الكركرات, Morocco",
+          "osm_type": "W",
+          "osm_id": 203765109,
+          "category": "police",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon"
+          ],
+          "provider_details": [
+            "Photon"
+          ]
+        },
+        {
+          "lat": 21.3650516,
+          "lng": -16.9600971,
+          "display_name": "بقالة الحدود, الطريق الوطنية رقم 1, Bir Gandus, Dakhla-Oued Ed-Dahab, Morocco",
+          "provider": "Photon",
+          "matched_query": "المعبر الحدودي الكركرات, الكركرات, Morocco",
+          "osm_type": "N",
+          "osm_id": 5338027518,
+          "category": "convenience",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon"
+          ],
+          "provider_details": [
+            "Photon"
+          ]
+        },
+        {
+          "lat": 33.5805074,
+          "lng": -7.6363909,
+          "display_name": "Rue Mohamed Al Hodaiki زنقة محمد الحديقي, Casablanca, Casablanca-Settat, Morocco",
+          "provider": "Photon",
+          "matched_query": "المعبر الحدودي الكركرات, Morocco",
+          "osm_type": "W",
+          "osm_id": 203937556,
+          "category": "residential",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon"
+          ]
+        }
+      ],
+      "errors": [
+        {
+          "provider": "Wikidata",
+          "query": "المعبر الحدودي الكركرات",
+          "language": "fr",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "المعبر الحدودي الكركرات",
+          "language": "ar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "المعبر الحدودي الكركرات",
+          "language": "en",
+          "error": "HTTP Error 429: Too Many Requests"
+        }
+      ],
+      "verification_required": true
+    },
+    "approved": false
+  },
+  "e89e61a0d14527ea1946276c10df7097c23157e29c35a8921569c0172ca9c05b": {
+    "cached_at": "2027-01-01T23:42:08.972530+00:00",
+    "venue": "الملعب الكبير بطنجة",
+    "locality": "طنجة",
+    "queries": [
+      "الملعب الكبير بطنجة, طنجة, Morocco",
+      "Grand Stade de Tanger, Morocco",
+      "الملعب الكبير بطنجة, Morocco"
+    ],
+    "geolocation": {
+      "status": "matches_found",
+      "query": "الملعب الكبير بطنجة, طنجة, Morocco",
+      "queries_attempted": [
+        "الملعب الكبير بطنجة, طنجة, Morocco",
+        "Grand Stade de Tanger, Morocco",
+        "الملعب الكبير بطنجة, Morocco"
+      ],
+      "providers_attempted": [
+        "Photon",
+        "Nominatim",
+        "Wikidata"
+      ],
+      "candidates": [
+        {
+          "lat": 35.7382582,
+          "lng": -5.847701,
+          "display_name": "Pharmacie du Grand Stade صيدلية الملعب الكبير, Tangier, Tanger-Tétouan-Al Hoceïma, Morocco",
+          "provider": "Photon",
+          "matched_query": "الملعب الكبير بطنجة, طنجة, Morocco",
+          "osm_type": "N",
+          "osm_id": 8779052697,
+          "category": "pharmacy",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon"
+          ],
+          "provider_details": [
+            "Photon"
+          ]
+        },
+        {
+          "lat": 35.7411431,
+          "lng": -5.858542,
+          "display_name": "Grand Stade de Tanger, Avenue des Forces Armées Royales شارع الجيش الملكي, Tangier, Tanger-Tétouan-Al Hoceïma, Morocco",
+          "provider": "Photon",
+          "matched_query": "Grand Stade de Tanger, Morocco",
+          "osm_type": "W",
+          "osm_id": 611766030,
+          "category": "stadium",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon",
+            "Nominatim"
+          ],
+          "provider_details": [
+            "Nominatim"
+          ]
+        },
+        {
+          "lat": 35.616474,
+          "lng": -5.319541,
+          "display_name": "Parking du Grand Stade de Martil, Mallalienne ⵎⴰⵍⵍⴰⵍⵢⵢⵏ ملأليين, Tanger-Tétouan-Al Hoceïma, Morocco",
+          "provider": "Photon",
+          "matched_query": "Grand Stade de Tanger, Morocco",
+          "osm_type": "N",
+          "osm_id": 13794543802,
+          "category": "parking",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon"
+          ]
+        },
+        {
+          "lat": 35.741211,
+          "lng": -5.858105,
+          "display_name": "Grand Stade de Tanger",
+          "provider": "Wikidata",
+          "entity_id": "Q3107495",
+          "entity_description": "stade de football au Maroc",
+          "matched_query": "Grand Stade de Tanger",
+          "language": "fr",
+          "supporting_sources": [
+            "Wikidata"
+          ],
+          "provider_details": [
+            "Wikidata"
+          ]
+        }
+      ],
+      "errors": [],
+      "verification_required": true
+    },
+    "approved": false
+  },
+  "789a57dbc6d70d38647b2b42e6a38c38d48a77c6ed8d417e0657aea90145f49a": {
+    "cached_at": "2027-01-01T23:43:27.171472+00:00",
+    "venue": "Stade municipal de Berrechid",
+    "locality": "برشيد",
+    "queries": [
+      "Stade municipal de Berrechid, برشيد, Morocco",
+      "Stade municipal de Berrechid, Morocco"
+    ],
+    "geolocation": {
+      "status": "matches_found",
+      "query": "Stade municipal de Berrechid, برشيد, Morocco",
+      "queries_attempted": [
+        "Stade municipal de Berrechid, برشيد, Morocco",
+        "Stade municipal de Berrechid, Morocco"
+      ],
+      "providers_attempted": [
+        "Photon",
+        "Nominatim",
+        "Wikidata"
+      ],
+      "candidates": [
+        {
+          "lat": 33.2811654,
+          "lng": -7.594199,
+          "display_name": "Stade Municipal Berrechid الملعب البلدي برشيد, Aveneu Al Akaba, Berrechid, Casablanca-Settat, Morocco",
+          "provider": "Photon",
+          "matched_query": "Stade municipal de Berrechid, برشيد, Morocco",
+          "osm_type": "W",
+          "osm_id": 366841101,
+          "category": "stadium",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon",
+            "Nominatim"
+          ],
+          "provider_details": [
+            "Photon",
+            "Nominatim"
+          ]
+        },
+        {
+          "lat": 33.4667,
+          "lng": -7.98333,
+          "display_name": "stade municipal de Berrechid",
+          "provider": "Wikidata",
+          "entity_id": "Q3496156",
+          "entity_description": "bâtiment au Maroc",
+          "matched_query": "Stade municipal de Berrechid",
+          "language": "fr",
+          "supporting_sources": [
+            "Wikidata"
+          ],
+          "provider_details": [
+            "Wikidata"
+          ]
+        }
+      ],
+      "errors": [],
+      "verification_required": true
+    },
+    "approved": false
+  },
+  "4d79caccaca7a94f014d6e2f8d89a8bea2dd8bc2e219993c3e83cd95ff515755": {
+    "cached_at": "2027-01-01T23:43:39.035203+00:00",
+    "venue": "Honneur Stadium",
+    "locality": "وجدة",
+    "queries": [
+      "Honneur Stadium, وجدة, Morocco",
+      "Honneur Stadium Oujda, Morocco",
+      "Honneur Stadium, Morocco"
+    ],
+    "geolocation": {
+      "status": "matches_found",
+      "query": "Honneur Stadium, وجدة, Morocco",
+      "queries_attempted": [
+        "Honneur Stadium, وجدة, Morocco",
+        "Honneur Stadium Oujda, Morocco",
+        "Honneur Stadium, Morocco"
+      ],
+      "providers_attempted": [
+        "Photon",
+        "Nominatim",
+        "Wikidata"
+      ],
+      "candidates": [
+        {
+          "lat": 34.6595911,
+          "lng": -1.934678,
+          "display_name": "Stade d’Honneur الملعب الشرفي, Rue F19, Oujda, Oriental, Morocco",
+          "provider": "Photon",
+          "matched_query": "Honneur Stadium, وجدة, Morocco",
+          "osm_type": "W",
+          "osm_id": 146650873,
+          "category": "stadium",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon",
+            "Nominatim"
+          ],
+          "provider_details": [
+            "Photon",
+            "Nominatim"
+          ]
+        },
+        {
+          "lat": 34.664806,
+          "lng": -1.9328012,
+          "display_name": "Pharmacie Stade d'Honneur صيدلية الملعب الشرفي, Boulevard Armée de la Libération, Oujda, Oriental, Morocco",
+          "provider": "Photon",
+          "matched_query": "Honneur Stadium, وجدة, Morocco",
+          "osm_type": "N",
+          "osm_id": 4501799539,
+          "category": "pharmacy",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon"
+          ],
+          "provider_details": [
+            "Photon"
+          ]
+        },
+        {
+          "lat": 33.8911836,
+          "lng": -5.5394126,
+          "display_name": "الملعب الشرفي, Zenkat Ibn Khaldoun, Meknès ⴰⵎⴽⵏⴰⵙ مكناس, Pachalik de Meknes, Prefecture de Meknès عمالة مكناس, Fès-Meknès ⴼⴰⵙ-ⵎⴽⵏⴰⵙ فاس-مكناس, 50000, Maroc ⵍⵎⵖⵔⵉⴱ المغرب",
+          "provider": "Nominatim",
+          "matched_query": "Honneur Stadium, Morocco",
+          "osm_type": "way",
+          "osm_id": 146370943,
+          "category": "leisure",
+          "type": "stadium",
+          "importance": 0.32771111640952466,
+          "supporting_sources": [
+            "Nominatim"
+          ]
+        }
+      ],
+      "errors": [
+        {
+          "provider": "Wikidata",
+          "query": "Honneur Stadium",
+          "language": "ar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "Honneur Stadium",
+          "language": "en",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "Honneur Stadium Oujda",
+          "language": "fr",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "Honneur Stadium Oujda",
+          "language": "ar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "Honneur Stadium Oujda",
+          "language": "en",
+          "error": "HTTP Error 429: Too Many Requests"
+        }
+      ],
+      "verification_required": true
+    },
+    "approved": false
+  },
+  "81127ea13ebad21b5f61793481c41ecf9668003cb9af8b42de3f30b1e0610627": {
+    "cached_at": "2027-01-01T23:43:48.150345+00:00",
+    "venue": "Stade El Massira",
+    "locality": "آسفي",
+    "queries": [
+      "Stade El Massira, آسفي, Morocco",
+      "Stade El Massira Safi, Morocco",
+      "Stade El Massira, Morocco"
+    ],
+    "geolocation": {
+      "status": "matches_found",
+      "query": "Stade El Massira, آسفي, Morocco",
+      "queries_attempted": [
+        "Stade El Massira, آسفي, Morocco",
+        "Stade El Massira Safi, Morocco",
+        "Stade El Massira, Morocco"
+      ],
+      "providers_attempted": [
+        "Photon",
+        "Nominatim",
+        "Wikidata"
+      ],
+      "candidates": [
+        {
+          "lat": 32.3003091,
+          "lng": -9.2295413,
+          "display_name": "ملعب المسيرة الخضراء, شارع مولاي يوسف, Safi, Marrakesh-Safi, Morocco",
+          "provider": "Photon",
+          "matched_query": "Stade El Massira, آسفي, Morocco",
+          "osm_type": "W",
+          "osm_id": 119921409,
+          "category": "stadium",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon",
+            "Nominatim"
+          ],
+          "provider_details": [
+            "Photon",
+            "Nominatim"
+          ]
+        }
+      ],
+      "errors": [
+        {
+          "provider": "Wikidata",
+          "query": "Stade El Massira",
+          "language": "fr",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "Stade El Massira",
+          "language": "ar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "Stade El Massira",
+          "language": "en",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "Stade El Massira Safi",
+          "language": "fr",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "Stade El Massira Safi",
+          "language": "ar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "Stade El Massira Safi",
+          "language": "en",
+          "error": "HTTP Error 429: Too Many Requests"
+        }
+      ],
+      "verification_required": true
+    },
+    "approved": false
+  },
+  "ebea6e82f0675859edd23b8eb1d835b9eb0ea09f8c6c28f74c126ef4851abdf6": {
+    "cached_at": "2027-01-01T23:43:58.267887+00:00",
+    "venue": "شارع أبي بكر الصديق بحي المسيرة بالعيون",
+    "locality": "العيون",
+    "queries": [
+      "شارع أبي بكر الصديق بحي المسيرة بالعيون, العيون, Morocco",
+      "شارع أبي بكر الصديق العيون, Morocco",
+      "شارع أبي بكر الصديق بحي المسيرة بالعيون, Morocco"
+    ],
+    "geolocation": {
+      "status": "matches_found",
+      "query": "شارع أبي بكر الصديق بحي المسيرة بالعيون, العيون, Morocco",
+      "queries_attempted": [
+        "شارع أبي بكر الصديق بحي المسيرة بالعيون, العيون, Morocco",
+        "شارع أبي بكر الصديق العيون, Morocco",
+        "شارع أبي بكر الصديق بحي المسيرة بالعيون, Morocco"
+      ],
+      "providers_attempted": [
+        "Photon",
+        "Nominatim",
+        "Wikidata"
+      ],
+      "candidates": [
+        {
+          "lat": 33.860565,
+          "lng": -5.5316272,
+          "display_name": "Mosquée Abi Bakr Essddiq مسجد أبي بكر الصديق, Avenue Bir Anzarene شارع بئر أنزران, Meknes, Fez-Meknès, Morocco",
+          "provider": "Photon",
+          "matched_query": "شارع أبي بكر الصديق العيون, Morocco",
+          "osm_type": "N",
+          "osm_id": 3128278891,
+          "category": "place_of_worship",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon"
+          ]
+        },
+        {
+          "lat": 32.1185977,
+          "lng": -1.2228307,
+          "display_name": "Masjid Abou Bakr Assidik مسجد أبو بكر الصديق, Boulevard Sidi Abdelkader Ben Mohamed شارع سيدي عبد القادر بن محمد, Figuig, Oriental, Morocco",
+          "provider": "Photon",
+          "matched_query": "شارع أبي بكر الصديق العيون, Morocco",
+          "osm_type": "W",
+          "osm_id": 440339237,
+          "category": "place_of_worship",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon"
+          ]
+        }
+      ],
+      "errors": [
+        {
+          "provider": "Wikidata",
+          "query": "شارع أبي بكر الصديق بحي المسيرة بالعيون",
+          "language": "fr",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "شارع أبي بكر الصديق بحي المسيرة بالعيون",
+          "language": "ar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "شارع أبي بكر الصديق بحي المسيرة بالعيون",
+          "language": "en",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "شارع أبي بكر الصديق العيون",
+          "language": "fr",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "شارع أبي بكر الصديق العيون",
+          "language": "ar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "شارع أبي بكر الصديق العيون",
+          "language": "en",
+          "error": "HTTP Error 429: Too Many Requests"
+        }
+      ],
+      "verification_required": true
+    },
+    "approved": false
+  },
+  "265ce661d6fd08e5373bd788402fe00ee9e15a39a23e7126b601ae90bfd76263": {
+    "cached_at": "2027-01-01T23:44:10.065307+00:00",
+    "venue": "المستشفى الجهوي بالداخلة",
+    "locality": "الداخلة",
+    "queries": [
+      "المستشفى الجهوي بالداخلة, الداخلة, Morocco",
+      "المستشفى الجهوي بالداخلة, Morocco"
+    ],
+    "geolocation": {
+      "status": "matches_found",
+      "query": "المستشفى الجهوي بالداخلة, الداخلة, Morocco",
+      "queries_attempted": [
+        "المستشفى الجهوي بالداخلة, الداخلة, Morocco",
+        "المستشفى الجهوي بالداخلة, Morocco"
+      ],
+      "providers_attempted": [
+        "Photon",
+        "Nominatim",
+        "Wikidata"
+      ],
+      "candidates": [
+        {
+          "lat": 30.4362549,
+          "lng": -9.5908164,
+          "display_name": "المستشفى الجهوي الحسن الثاني, Agadir, Souss-Massa, Morocco",
+          "provider": "Photon",
+          "matched_query": "المستشفى الجهوي بالداخلة, Morocco",
+          "osm_type": "W",
+          "osm_id": 398750216,
+          "category": "hospital",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon"
+          ]
+        },
+        {
+          "lat": 29.0020162,
+          "lng": -10.0725787,
+          "display_name": "المركز الاستشفائي الجهوي كلميم, Avenue Hassan II شارع الحسن الثاني, Guelmim, Guelmim-Oued Noun, Morocco",
+          "provider": "Photon",
+          "matched_query": "المستشفى الجهوي بالداخلة, Morocco",
+          "osm_type": "W",
+          "osm_id": 1192714105,
+          "category": "hospital",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon"
+          ]
+        },
+        {
+          "lat": 33.2657648,
+          "lng": -7.5899886,
+          "display_name": "المستشفى الأهلي, Rue Dubarie, Berrechid, Casablanca-Settat, Morocco",
+          "provider": "Photon",
+          "matched_query": "المستشفى الجهوي بالداخلة, Morocco",
+          "osm_type": "W",
+          "osm_id": 1301361461,
+          "category": "hospital",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon"
+          ]
+        }
+      ],
+      "errors": [],
+      "verification_required": true
+    },
+    "approved": false
+  },
+  "f787223d534ad926bd088b56875c09210961949dbcff0c47c119ef9b6bf734ad": {
+    "cached_at": "2027-01-01T23:44:18.709915+00:00",
+    "venue": "",
+    "locality": "Temara",
+    "queries": [
+      "ملعب تمara, Morocco"
+    ],
+    "geolocation": {
+      "status": "matches_found",
+      "query": "ملعب تمara, Morocco",
+      "queries_attempted": [
+        "ملعب تمara, Morocco"
+      ],
+      "providers_attempted": [
+        "Photon",
+        "Nominatim",
+        "Wikidata"
+      ],
+      "candidates": [
+        {
+          "lat": 31.5494835,
+          "lng": -4.8538761,
+          "display_name": "ملعب, Melaab, Drâa-Tafilalet, Morocco",
+          "provider": "Photon",
+          "matched_query": "ملعب تمara, Morocco",
+          "osm_type": "W",
+          "osm_id": 625325260,
+          "category": "residential",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon"
+          ]
+        },
+        {
+          "lat": 33.9598204,
+          "lng": -6.889071,
+          "display_name": "Prince Moulay Abdellah Stadium, شارع الحسن الثاني, Rabat, Rabat-Salé-Kénitra, Morocco",
+          "provider": "Photon",
+          "matched_query": "ملعب تمara, Morocco",
+          "osm_type": "W",
+          "osm_id": 1368373354,
+          "category": "stadium",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon"
+          ]
+        },
+        {
+          "lat": 31.6276328,
+          "lng": -8.0093436,
+          "display_name": "ملعب الحارثي, Rue Moulay el-Hassan, Marrakesh, Marrakesh-Safi, Morocco",
+          "provider": "Photon",
+          "matched_query": "ملعب تمara, Morocco",
+          "osm_type": "W",
+          "osm_id": 126302986,
+          "category": "stadium",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon"
+          ]
+        },
+        {
+          "lat": 33.2413736,
+          "lng": -8.4933616,
+          "display_name": "Stade Ben Ahmed El Abdi ملعب العبدي, Avenue Massira Al Khadra, El Jadida, Casablanca-Settat, Morocco",
+          "provider": "Photon",
+          "matched_query": "ملعب تمara, Morocco",
+          "osm_type": "W",
+          "osm_id": 320825194,
+          "category": "sports_centre",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon"
+          ]
+        },
+        {
+          "lat": 33.6781964,
+          "lng": -7.273658,
+          "display_name": "Hassan II Stadium ملعب الحسن الثاني, El Mansouria, Casablanca-Settat, Morocco",
+          "provider": "Photon",
+          "matched_query": "ملعب تمara, Morocco",
+          "osm_type": "W",
+          "osm_id": 1428536143,
+          "category": "construction",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon"
+          ]
+        }
+      ],
+      "errors": [],
+      "verification_required": true
+    },
+    "approved": false
+  },
+  "0f4a672107266804fcf398e54da0698f75ae948a9f3ef90e2c75a7e62ce21f78": {
+    "cached_at": "2027-01-01T23:44:27.219504+00:00",
+    "venue": "",
+    "locality": "Agadir",
+    "queries": [
+      "ملعب أشادير, Morocco"
+    ],
+    "geolocation": {
+      "status": "matches_found",
+      "query": "ملعب أشادير, Morocco",
+      "queries_attempted": [
+        "ملعب أشادير, Morocco"
+      ],
+      "providers_attempted": [
+        "Photon",
+        "Nominatim",
+        "Wikidata"
+      ],
+      "candidates": [
+        {
+          "lat": 31.5494835,
+          "lng": -4.8538761,
+          "display_name": "ملعب, Melaab, Drâa-Tafilalet, Morocco",
+          "provider": "Photon",
+          "matched_query": "ملعب أشادير, Morocco",
+          "osm_type": "W",
+          "osm_id": 625325260,
+          "category": "residential",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon"
+          ]
+        },
+        {
+          "lat": 33.9598204,
+          "lng": -6.889071,
+          "display_name": "Prince Moulay Abdellah Stadium, شارع الحسن الثاني, Rabat, Rabat-Salé-Kénitra, Morocco",
+          "provider": "Photon",
+          "matched_query": "ملعب أشادير, Morocco",
+          "osm_type": "W",
+          "osm_id": 1368373354,
+          "category": "stadium",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon"
+          ]
+        },
+        {
+          "lat": 31.6276328,
+          "lng": -8.0093436,
+          "display_name": "ملعب الحارثي, Rue Moulay el-Hassan, Marrakesh, Marrakesh-Safi, Morocco",
+          "provider": "Photon",
+          "matched_query": "ملعب أشادير, Morocco",
+          "osm_type": "W",
+          "osm_id": 126302986,
+          "category": "stadium",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon"
+          ]
+        },
+        {
+          "lat": 33.2413736,
+          "lng": -8.4933616,
+          "display_name": "Stade Ben Ahmed El Abdi ملعب العبدي, Avenue Massira Al Khadra, El Jadida, Casablanca-Settat, Morocco",
+          "provider": "Photon",
+          "matched_query": "ملعب أشادير, Morocco",
+          "osm_type": "W",
+          "osm_id": 320825194,
+          "category": "sports_centre",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon"
+          ]
+        },
+        {
+          "lat": 33.6781964,
+          "lng": -7.273658,
+          "display_name": "Hassan II Stadium ملعب الحسن الثاني, El Mansouria, Casablanca-Settat, Morocco",
+          "provider": "Photon",
+          "matched_query": "ملعب أشادير, Morocco",
+          "osm_type": "W",
+          "osm_id": 1428536143,
+          "category": "construction",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon"
+          ]
+        }
+      ],
+      "errors": [],
+      "verification_required": true
+    },
+    "approved": false
+  },
+  "f842d53a61d9cd4ee4bc40f8255a1a90ed1085990fd15d39f4e13f3493fd3434": {
+    "cached_at": "2027-01-01T23:44:47.665294+00:00",
+    "venue": "رواق المعهد الفرنسي بالرباط",
+    "locality": "Rabat",
+    "queries": [
+      "رواق المعهد الفرنسي بالرباط, Rabat, Morocco",
+      "المعهد الفرنسي بالرباط, Morocco",
+      "رواق المعهد الفرنسي بالرباط, Morocco"
+    ],
+    "geolocation": {
+      "status": "matches_found",
+      "query": "رواق المعهد الفرنسي بالرباط, Rabat, Morocco",
+      "queries_attempted": [
+        "رواق المعهد الفرنسي بالرباط, Rabat, Morocco",
+        "المعهد الفرنسي بالرباط, Morocco",
+        "رواق المعهد الفرنسي بالرباط, Morocco"
+      ],
+      "providers_attempted": [
+        "Photon",
+        "Nominatim",
+        "Wikidata"
+      ],
+      "candidates": [
+        {
+          "lat": 33.898404,
+          "lng": -5.5545039,
+          "display_name": "Institut Français de Meknès المعهد الفرنسي بمكناس, Zankat Ferhat Hachehad, Meknes, Fez-Meknès, Morocco",
+          "provider": "Photon",
+          "matched_query": "المعهد الفرنسي بالرباط, Morocco",
+          "osm_type": "N",
+          "osm_id": 7727310641,
+          "category": "school",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon"
+          ]
+        },
+        {
+          "lat": 34.0000773,
+          "lng": -6.854825,
+          "display_name": "École Nationale Supérieure des Mines de Rabat ⵜⵉⵏⵎⵍ ⵜⴰⵏⴰⵎⵓⵔⵜ ⵜⴰⵏⴰⴼⵍⴰⵜ ⵏ ⵉⵣⵓⵖⴰⵣ ⵕⵕⴱⴰⵟ المدرسة الوطنية العليا للمعادن بالرباط, Avenue Hadj Ahmed Cherkaoui شارع الحاج أحمد الشرقاوي, Rabat, Rabat-Salé-Kénitra, Morocco",
+          "provider": "Photon",
+          "matched_query": "المعهد الفرنسي بالرباط, Morocco",
+          "osm_type": "W",
+          "osm_id": 198052509,
+          "category": "university",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon"
+          ]
+        }
+      ],
+      "errors": [
+        {
+          "provider": "Wikidata",
+          "query": "رواق المعهد الفرنسي بالرباط",
+          "language": "fr",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "رواق المعهد الفرنسي بالرباط",
+          "language": "ar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "رواق المعهد الفرنسي بالرباط",
+          "language": "en",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "المعهد الفرنسي بالرباط",
+          "language": "fr",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "المعهد الفرنسي بالرباط",
+          "language": "ar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "المعهد الفرنسي بالرباط",
+          "language": "en",
+          "error": "HTTP Error 429: Too Many Requests"
+        }
+      ],
+      "verification_required": true
+    },
+    "approved": false
+  },
+  "83ead88e2ddcb7b1fe73924bd74cd70f3a416c4763b7b373b8e77d71bf563f9b": {
+    "cached_at": "2027-01-01T23:45:09.891421+00:00",
+    "venue": "Tribunal de première instance d'Inezgane",
+    "locality": "Inezgane",
+    "queries": [
+      "Tribunal de première instance d'Inezgane, Inezgane, Morocco",
+      "ابتدائية إنزكان, Morocco",
+      "Tribunal de première instance d'Inezgane, Morocco"
+    ],
+    "geolocation": {
+      "status": "matches_found",
+      "query": "Tribunal de première instance d'Inezgane, Inezgane, Morocco",
+      "queries_attempted": [
+        "Tribunal de première instance d'Inezgane, Inezgane, Morocco",
+        "ابتدائية إنزكان, Morocco",
+        "Tribunal de première instance d'Inezgane, Morocco"
+      ],
+      "providers_attempted": [
+        "Photon",
+        "Nominatim",
+        "Wikidata"
+      ],
+      "candidates": [
+        {
+          "lat": 30.3610237,
+          "lng": -9.5329616,
+          "display_name": "Tribunal de Première Instance d'Inezgane المحكمة الابتدائية إنزكان, Hassan II Boulevard, Inezgane, Souss-Massa, Morocco",
+          "provider": "Photon",
+          "matched_query": "Tribunal de première instance d'Inezgane, Inezgane, Morocco",
+          "osm_type": "W",
+          "osm_id": 403692117,
+          "category": "courthouse",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon",
+            "Nominatim"
+          ],
+          "provider_details": [
+            "Nominatim"
+          ]
+        },
+        {
+          "lat": 30.3469173,
+          "lng": -9.4408492,
+          "display_name": "Inezgane-Ait Melloul Prefecture, Souss-Massa, Morocco",
+          "provider": "Photon",
+          "matched_query": "ابتدائية إنزكان, Morocco",
+          "osm_type": "R",
+          "osm_id": 2529623,
+          "category": "administrative",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon"
+          ]
+        },
+        {
+          "lat": 30.3562929,
+          "lng": -9.5459347,
+          "display_name": "Inezgane, Souss-Massa, Morocco",
+          "provider": "Photon",
+          "matched_query": "ابتدائية إنزكان, Morocco",
+          "osm_type": "R",
+          "osm_id": 2529625,
+          "category": "city",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon"
+          ]
+        },
+        {
+          "lat": 30.357194,
+          "lng": -9.5470647,
+          "display_name": "Pachalik d'Inezgane باشوية إنزكان, Souss-Massa, Morocco",
+          "provider": "Photon",
+          "matched_query": "ابتدائية إنزكان, Morocco",
+          "osm_type": "R",
+          "osm_id": 5163328,
+          "category": "administrative",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon"
+          ]
+        },
+        {
+          "lat": 27.1108972,
+          "lng": -13.1607786,
+          "display_name": "ابتدائية معركة الدشيرة, Boulevard de la Mecque, Laayoune, Morocco",
+          "provider": "Photon",
+          "matched_query": "ابتدائية إنزكان, Morocco",
+          "osm_type": "W",
+          "osm_id": 1592997510,
+          "category": "school",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon"
+          ]
+        },
+        {
+          "lat": 35.0752144,
+          "lng": -2.5361276,
+          "display_name": "Ecole Tmadat Primaire مدرسة اتماضت ابتدائية, Route Vers Plage Sidi El Bachir طريق إلى شاطئ سيدي البشير, اتماضت سيدي البشير, Oriental, Morocco",
+          "provider": "Photon",
+          "matched_query": "ابتدائية إنزكان, Morocco",
+          "osm_type": "N",
+          "osm_id": 4864689891,
+          "category": "school",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon"
+          ]
+        }
+      ],
+      "errors": [],
+      "verification_required": true
+    },
+    "approved": false
+  },
+  "e9276c1c674b0c1c92b99f485719c62d68a58c4f97e3b7fbb894f862c5ca93f2": {
+    "cached_at": "2027-01-01T23:46:24.013078+00:00",
+    "venue": "الملحقة الإدارية للأكاديمية الجهوية للتربية والتكوين لجهة مراكش آسفي",
+    "locality": "مراكش",
+    "queries": [
+      "الملحقة الإدارية للأكاديمية الجهوية للتربية والتكوين لجهة مراكش آسفي, مراكش, Morocco",
+      "الأكاديمية الجهوية للتربية والتكوين لجهة مراكش آسفي, Morocco",
+      "الملحقة الإدارية للأكاديمية الجهوية للتربية والتكوين لجهة مراكش آسفي, Morocco"
+    ],
+    "geolocation": {
+      "status": "matches_found",
+      "query": "الملحقة الإدارية للأكاديمية الجهوية للتربية والتكوين لجهة مراكش آسفي, مراكش, Morocco",
+      "queries_attempted": [
+        "الملحقة الإدارية للأكاديمية الجهوية للتربية والتكوين لجهة مراكش آسفي, مراكش, Morocco",
+        "الأكاديمية الجهوية للتربية والتكوين لجهة مراكش آسفي, Morocco",
+        "الملحقة الإدارية للأكاديمية الجهوية للتربية والتكوين لجهة مراكش آسفي, Morocco"
+      ],
+      "providers_attempted": [
+        "Photon",
+        "Nominatim",
+        "Wikidata"
+      ],
+      "candidates": [
+        {
+          "lat": 30.4278022,
+          "lng": -9.5873307,
+          "display_name": "الأكاديمية الجهوية للتربية والتكوين لجهة سوس ماسة, Avenue Moulay Youssef شارع مولاي يوسف, Agadir, Souss-Massa, Morocco",
+          "provider": "Photon",
+          "matched_query": "الأكاديمية الجهوية للتربية والتكوين لجهة مراكش آسفي, Morocco",
+          "osm_type": "N",
+          "osm_id": 4510706961,
+          "category": "government",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon"
+          ]
+        },
+        {
+          "lat": 33.9602865,
+          "lng": -6.8786649,
+          "display_name": "الاكاديمية الجهوية للتربية والتكوين لجهة الرباط سلا القنيطرة, Avenue Kamal Zebdi شارع كمال الزبدي, Rabat, Rabat-Salé-Kénitra, Morocco",
+          "provider": "Photon",
+          "matched_query": "الأكاديمية الجهوية للتربية والتكوين لجهة مراكش آسفي, Morocco",
+          "osm_type": "N",
+          "osm_id": 6281555885,
+          "category": "government",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon"
+          ]
+        }
+      ],
+      "errors": [
+        {
+          "provider": "Wikidata",
+          "query": "الأكاديمية الجهوية للتربية والتكوين لجهة مراكش آسفي",
+          "language": "ar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "الأكاديمية الجهوية للتربية والتكوين لجهة مراكش آسفي",
+          "language": "en",
+          "error": "HTTP Error 429: Too Many Requests"
+        }
+      ],
+      "verification_required": true
+    },
+    "approved": false
+  },
+  "4056cdc6268c42a1b8c430d4099786b908445f701e479dfaae25ee2fc3966513": {
+    "cached_at": "2027-01-01T23:46:51.587716+00:00",
+    "venue": "مؤسسة JW3",
+    "locality": "Marrakesh",
+    "queries": [
+      "مؤسسة JW3, Marrakesh, Morocco",
+      "مؤسسة JW3, Morocco"
+    ],
+    "geolocation": {
+      "status": "matches_found",
+      "query": "مؤسسة JW3, Marrakesh, Morocco",
+      "queries_attempted": [
+        "مؤسسة JW3, Marrakesh, Morocco",
+        "مؤسسة JW3, Morocco"
+      ],
+      "providers_attempted": [
+        "Photon",
+        "Nominatim",
+        "Wikidata"
+      ],
+      "candidates": [
+        {
+          "lat": 33.9741261,
+          "lng": -6.825495,
+          "display_name": "Institut Henri Legrand مؤسسة هنري لوكرن, Rue Rais Cherkaoui, Rabat, Rabat-Salé-Kénitra, Morocco",
+          "provider": "Photon",
+          "matched_query": "مؤسسة JW3, Morocco",
+          "osm_type": "W",
+          "osm_id": 1104435119,
+          "category": "school",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon"
+          ]
+        },
+        {
+          "lat": 33.5603848,
+          "lng": -7.6709395,
+          "display_name": "Établissement d'Enseignement et École Le Paradis ⵜⵉⵏⵎⵍ ⵏ ⵜⵉⴳⵎⵎⵉ ⵏ ⵍⴼⵉⵔⴷⴰⵡⵙ مؤسسة تعليمية ومدرسة الفردوس, Rond Point Firdaouss دوار الفردوس, Casablanca, Casablanca-Settat, Morocco",
+          "provider": "Photon",
+          "matched_query": "مؤسسة JW3, Morocco",
+          "osm_type": "N",
+          "osm_id": 3907188202,
+          "category": "educational_institution",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon"
+          ]
+        },
+        {
+          "lat": 34.0062065,
+          "lng": -5.0336777,
+          "display_name": "مؤسسة الفوز, Rue 65, Fez, Fez-Meknès, Morocco",
+          "provider": "Photon",
+          "matched_query": "مؤسسة JW3, Morocco",
+          "osm_type": "N",
+          "osm_id": 4609455416,
+          "category": "school",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon"
+          ]
+        },
+        {
+          "lat": 34.6935421,
+          "lng": -1.8877849,
+          "display_name": "Fondation des agriculteurs pour l'éducation مؤسسة سبيل الفلاح للتعليم الخصوصي, Boulevard El Imam El Qurtubî, Oujda, Oriental, Morocco",
+          "provider": "Photon",
+          "matched_query": "مؤسسة JW3, Morocco",
+          "osm_type": "N",
+          "osm_id": 4687812477,
+          "category": "school",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon"
+          ]
+        },
+        {
+          "lat": 32.332677,
+          "lng": -6.361479,
+          "display_name": "مؤسسة رياض الاحمدين, Avenue Mohammed V, Beni Mellal, Béni Mellal-Khénifra, Morocco",
+          "provider": "Photon",
+          "matched_query": "مؤسسة JW3, Morocco",
+          "osm_type": "N",
+          "osm_id": 4230083463,
+          "category": "educational_institution",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon"
+          ]
+        }
+      ],
+      "errors": [
+        {
+          "provider": "Wikidata",
+          "query": "مؤسسة JW3",
+          "language": "fr",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "مؤسسة JW3",
+          "language": "ar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "مؤسسة JW3",
+          "language": "en",
+          "error": "HTTP Error 429: Too Many Requests"
+        }
+      ],
+      "verification_required": true
+    },
+    "approved": false
+  },
+  "1c129c8dab0a8e0f882335cb55e8665a696631226d192f151ae4a9bbdea349e9": {
+    "cached_at": "2027-01-01T23:52:36.379346+00:00",
+    "venue": "حي البدر",
+    "locality": "الدار البيضاء",
+    "queries": [
+      "حي البدر, الدار البيضاء, Morocco",
+      "حي البدر عين السبع الدار البيضاء, Morocco",
+      "حي البدر, Morocco"
+    ],
+    "geolocation": {
+      "status": "matches_found",
+      "query": "حي البدر, الدار البيضاء, Morocco",
+      "queries_attempted": [
+        "حي البدر, الدار البيضاء, Morocco",
+        "حي البدر عين السبع الدار البيضاء, Morocco",
+        "حي البدر, Morocco"
+      ],
+      "providers_attempted": [
+        "Photon",
+        "Nominatim",
+        "Wikidata"
+      ],
+      "candidates": [
+        {
+          "lat": 33.9674074,
+          "lng": -6.8861408,
+          "display_name": "الطريق السيار الرباط - الدار البيضاء, Rabat, Rabat-Salé-Kénitra, Morocco",
+          "provider": "Photon",
+          "matched_query": "حي البدر, الدار البيضاء, Morocco",
+          "osm_type": "W",
+          "osm_id": 871928461,
+          "category": "motorway",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon"
+          ]
+        },
+        {
+          "lat": 33.2678502,
+          "lng": -7.5794128,
+          "display_name": "Station de Taxi de Casablanca محطة طاكسي الدار البيضاء, Boulevard Mustapha El Maani, Berrechid, Casablanca-Settat, Morocco",
+          "provider": "Photon",
+          "matched_query": "حي البدر, الدار البيضاء, Morocco",
+          "osm_type": "W",
+          "osm_id": 1278175276,
+          "category": "taxi",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon"
+          ]
+        },
+        {
+          "lat": 33.5841444,
+          "lng": -7.5569559,
+          "display_name": "Hay Mohammadi, Casablanca, Casablanca-Settat, Morocco",
+          "provider": "Photon",
+          "matched_query": "حي البدر, الدار البيضاء, Morocco",
+          "osm_type": "N",
+          "osm_id": 2186592254,
+          "category": "suburb",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon"
+          ],
+          "provider_details": [
+            "Photon"
+          ]
+        },
+        {
+          "lat": 33.5545537,
+          "lng": -7.5979562,
+          "display_name": "Quartier Derb Lakdim حي الدرب القديم, Casablanca, Casablanca-Settat, Morocco",
+          "provider": "Photon",
+          "matched_query": "حي البدر, الدار البيضاء, Morocco",
+          "osm_type": "W",
+          "osm_id": 418059485,
+          "category": "administrative",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon"
+          ]
+        },
+        {
+          "lat": 33.5796898,
+          "lng": -7.5538346,
+          "display_name": "Autoroute Urbaine de Casablanca الطريق السيار الحضري للدار البيضاء, Casablanca, Casablanca-Settat, Morocco",
+          "provider": "Photon",
+          "matched_query": "حي البدر, الدار البيضاء, Morocco",
+          "osm_type": "W",
+          "osm_id": 423241634,
+          "category": "trunk",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon"
+          ],
+          "provider_details": [
+            "Photon"
+          ]
+        },
+        {
+          "lat": 33.6059943,
+          "lng": -7.5387936,
+          "display_name": "Aïn Sebaâ, Casablanca, Casablanca-Settat, Morocco",
+          "provider": "Photon",
+          "matched_query": "حي البدر عين السبع الدار البيضاء, Morocco",
+          "osm_type": "R",
+          "osm_id": 2801460,
+          "category": "suburb",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon"
+          ]
+        },
+        {
+          "lat": 33.5963517,
+          "lng": -7.5598836,
+          "display_name": "Préfecture d'arrondissements d'Aïn Sebaâ-Hay Mohammadi عمالة مقاطعات عين السبع الحي المحمدي, Casablanca, Casablanca-Settat, Morocco",
+          "provider": "Photon",
+          "matched_query": "حي البدر عين السبع الدار البيضاء, Morocco",
+          "osm_type": "R",
+          "osm_id": 4742974,
+          "category": "administrative",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon"
+          ]
+        },
+        {
+          "lat": 33.5825573,
+          "lng": -7.5482897,
+          "display_name": "Autoroute Urbaine de Casablanca الطريق السيار الحضري للدار البيضاء, Casablanca, Casablanca-Settat, Morocco",
+          "provider": "Photon",
+          "matched_query": "حي البدر عين السبع الدار البيضاء, Morocco",
+          "osm_type": "W",
+          "osm_id": 1117614476,
+          "category": "trunk",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon"
+          ]
+        }
+      ],
+      "errors": [
+        {
+          "provider": "Wikidata",
+          "query": "حي البدر",
+          "language": "ar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "حي البدر",
+          "language": "en",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "حي البدر عين السبع الدار البيضاء",
+          "language": "fr",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "حي البدر عين السبع الدار البيضاء",
+          "language": "ar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "حي البدر عين السبع الدار البيضاء",
+          "language": "en",
+          "error": "HTTP Error 429: Too Many Requests"
+        }
+      ],
+      "verification_required": true
+    },
+    "approved": false
+  },
+  "8c3c590e97e1ceb7ef5dc2207943a5ebe21b5b0872bbbfefda0d653effcc73c4": {
+    "cached_at": "2027-01-01T23:59:15.620591+00:00",
+    "venue": "ضيعة بأولاد ستوت",
+    "locality": "أولاد ستوت",
+    "queries": [
+      "ضيعة بأولاد ستوت, أولاد ستوت, Morocco",
+      "ضيعة أولاد ستوت الناظور, Morocco",
+      "ضيعة بأولاد ستوت, Morocco"
+    ],
+    "geolocation": {
+      "status": "matches_found",
+      "query": "ضيعة بأولاد ستوت, أولاد ستوت, Morocco",
+      "queries_attempted": [
+        "ضيعة بأولاد ستوت, أولاد ستوت, Morocco",
+        "ضيعة أولاد ستوت الناظور, Morocco",
+        "ضيعة بأولاد ستوت, Morocco"
+      ],
+      "providers_attempted": [
+        "Photon",
+        "Nominatim",
+        "Wikidata"
+      ],
+      "candidates": [
+        {
+          "lat": 34.9782573,
+          "lng": -2.8215815,
+          "display_name": "أولاد الشيخ, Oulad Settout ⵡⵍⴰⴷ ⵙⵜⵜⵓⵜ اولاد ستوت, Oriental, Morocco",
+          "provider": "Photon",
+          "matched_query": "ضيعة أولاد ستوت الناظور, Morocco",
+          "osm_type": "N",
+          "osm_id": 14148495714,
+          "category": "hamlet",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon"
+          ]
+        },
+        {
+          "lat": 34.952519,
+          "lng": -2.828588,
+          "display_name": "Oulad Bouihia أولاد بو يحيى, Oulad Settout ⵡⵍⴰⴷ ⵙⵜⵜⵓⵜ اولاد ستوت, Oriental, Morocco",
+          "provider": "Photon",
+          "matched_query": "ضيعة أولاد ستوت الناظور, Morocco",
+          "osm_type": "N",
+          "osm_id": 13609738747,
+          "category": "hamlet",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon"
+          ]
+        },
+        {
+          "lat": 34.892406,
+          "lng": -2.8307134,
+          "display_name": "Oulad M'Hand أولاد امحند, Oulad Settout ⵡⵍⴰⴷ ⵙⵜⵜⵓⵜ اولاد ستوت, Oriental, Morocco",
+          "provider": "Photon",
+          "matched_query": "ضيعة أولاد ستوت الناظور, Morocco",
+          "osm_type": "N",
+          "osm_id": 9118280523,
+          "category": "village",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon"
+          ]
+        },
+        {
+          "lat": 35.0200041,
+          "lng": -2.8406523,
+          "display_name": "أولاد عبد الله, Oulad Settout ⵡⵍⴰⴷ ⵙⵜⵜⵓⵜ اولاد ستوت, Oriental, Morocco",
+          "provider": "Photon",
+          "matched_query": "ضيعة أولاد ستوت الناظور, Morocco",
+          "osm_type": "N",
+          "osm_id": 14148495814,
+          "category": "hamlet",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon"
+          ]
+        },
+        {
+          "lat": 34.913787,
+          "lng": -2.758307,
+          "display_name": "Oulad Allal أولاد علال, Oulad Settout ⵡⵍⴰⴷ ⵙⵜⵜⵓⵜ اولاد ستوت, Oriental, Morocco",
+          "provider": "Photon",
+          "matched_query": "ضيعة أولاد ستوت الناظور, Morocco",
+          "osm_type": "N",
+          "osm_id": 13609738791,
+          "category": "hamlet",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon"
+          ]
+        }
+      ],
+      "errors": [],
+      "verification_required": true
+    },
+    "approved": false
+  },
+  "8acbbb2067b942d1ab32161e6b5c120cdca217022faf3855c1570a4569b621b3": {
+    "cached_at": "2027-01-01T23:59:43.121524+00:00",
+    "venue": "",
+    "locality": "فجيج",
+    "queries": [
+      "إعدادية فجيج, Morocco"
+    ],
+    "geolocation": {
+      "status": "matches_found",
+      "query": "إعدادية فجيج, Morocco",
+      "queries_attempted": [
+        "إعدادية فجيج, Morocco"
+      ],
+      "providers_attempted": [
+        "Photon",
+        "Nominatim",
+        "Wikidata"
+      ],
+      "candidates": [
+        {
+          "lat": 32.9213973,
+          "lng": -2.1307208,
+          "display_name": "Fikīk Circle, Oriental, Morocco",
+          "provider": "Photon",
+          "matched_query": "إعدادية فجيج, Morocco",
+          "osm_type": "R",
+          "osm_id": 4772495,
+          "category": "administrative",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon"
+          ]
+        },
+        {
+          "lat": 33.5428908,
+          "lng": -7.5973722,
+          "display_name": "collège elhoussna إعدادية الحسنى, Rue 14 زنقة, Casablanca, Casablanca-Settat, Morocco",
+          "provider": "Photon",
+          "matched_query": "إعدادية فجيج, Morocco",
+          "osm_type": "N",
+          "osm_id": 5044977923,
+          "category": "school",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon"
+          ]
+        },
+        {
+          "lat": 33.6013099,
+          "lng": -7.6477544,
+          "display_name": "Collège Al Bayrouni إعدادية البيروني, Rue Abdellah Al Hadaoui, Casablanca, Casablanca-Settat, Morocco",
+          "provider": "Photon",
+          "matched_query": "إعدادية فجيج, Morocco",
+          "osm_type": "W",
+          "osm_id": 1360373460,
+          "category": "school",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon"
+          ]
+        },
+        {
+          "lat": 34.0623762,
+          "lng": -4.9639632,
+          "display_name": "Collège Al Amal إعدادية الامل, Derb Lhoussine, Fez, Fez-Meknès, Morocco",
+          "provider": "Photon",
+          "matched_query": "إعدادية فجيج, Morocco",
+          "osm_type": "N",
+          "osm_id": 13171906766,
+          "category": "school",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon"
+          ]
+        },
+        {
+          "lat": 34.0669525,
+          "lng": -6.7798899,
+          "display_name": "Collège Sayeda Elhorra إعدادية السيدة الحرة, Rue Lybie زنقة ليبيا, Salé, Rabat-Salé-Kénitra, Morocco",
+          "provider": "Photon",
+          "matched_query": "إعدادية فجيج, Morocco",
+          "osm_type": "W",
+          "osm_id": 291688457,
+          "category": "school",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon"
+          ]
+        }
+      ],
+      "errors": [
+        {
+          "provider": "Wikidata",
+          "query": "إعدادية فجيج",
+          "language": "fr",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "إعدادية فجيج",
+          "language": "ar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "provider": "Wikidata",
+          "query": "إعدادية فجيج",
+          "language": "en",
+          "error": "HTTP Error 429: Too Many Requests"
+        }
+      ],
+      "verification_required": true
+    },
+    "approved": false
+  },
+  "1e6cd703cf35b7dfd7a27f1ddc90a8f8dc5e41423b8e62782814dee80868d6bf": {
+    "cached_at": "2027-01-02T00:16:11.969082+00:00",
+    "venue": "Stade Al Inbiaâte",
+    "locality": "Agadir",
+    "queries": [
+      "Stade Al Inbiaâte, Agadir, Morocco",
+      "Stade Al Inbiaâte Agadir, Morocco",
+      "Stade Al Inbiaâte, Morocco"
+    ],
+    "geolocation": {
+      "status": "matches_found",
+      "query": "Stade Al Inbiaâte, Agadir, Morocco",
+      "queries_attempted": [
+        "Stade Al Inbiaâte, Agadir, Morocco",
+        "Stade Al Inbiaâte Agadir, Morocco",
+        "Stade Al Inbiaâte, Morocco"
+      ],
+      "providers_attempted": [
+        "Photon",
+        "Nominatim",
+        "Wikidata"
+      ],
+      "candidates": [
+        {
+          "lat": 30.4147436,
+          "lng": -9.5962082,
+          "display_name": "Stade Al Inbiâate, Avenue Mohammed V شارع محمد الخامس, Agadir, Souss-Massa, Morocco",
+          "provider": "Photon",
+          "matched_query": "Stade Al Inbiaâte, Agadir, Morocco",
+          "osm_type": "W",
+          "osm_id": 180607606,
+          "category": "stadium",
+          "country": "Morocco",
+          "supporting_sources": [
+            "Photon",
+            "Nominatim"
+          ],
+          "provider_details": [
+            "Photon",
+            "Nominatim"
+          ]
+        },
+        {
+          "lat": 30.41497,
+          "lng": -9.5956,
+          "display_name": "stade Al Inbiâate",
+          "provider": "Wikidata",
+          "entity_id": "Q2162256",
+          "entity_description": "bâtiment en Afrique",
+          "matched_query": "Stade Al Inbiaâte",
+          "language": "fr",
+          "supporting_sources": [
+            "Wikidata"
+          ],
+          "provider_details": [
+            "Wikidata"
+          ]
+        }
+      ],
+      "errors": [],
       "verification_required": true
     },
     "approved": false
