@@ -1,6 +1,58 @@
 {
-  "last_updated": "2027-01-02T00:16:27.589471Z",
+  "last_updated": "2027-01-02T05:58:37.806021Z",
   "articles": [
+    {
+      "id": "auto-f8c6bcc27ddb64b8",
+      "title": "A visual journey: what do the images in the \"Marrakech–Timbuktu\" exhibition reveal about southern Morocco? - صوت الإمارات",
+      "summary": "An exhibition titled 'Marrakech–Timbuktu' showcases historical images of southern Morocco.",
+      "category": "Society",
+      "city": "Marrakech",
+      "lat": 31.62947,
+      "lng": -7.98108,
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T02:16:45Z",
+      "source_name": "صوت الإمارات",
+      "url": "https://www.voiceofemirates.com/en/lifestyle/2027/01/02/photo-a-visual-journey-into-a-bygone-era-what-do-the-images-in-the-marrakech-timbuktu-exhibition-reveal-about-southern-morocco/"
+    },
+    {
+      "id": "auto-3053b1c5057e2aca",
+      "title": "مباراة نهضة بركان ضد الوداد الرياضي بث مباشر – القنوات الناقلة ومشاهدة الدوري المغربي مجانًا HD | All Football",
+      "summary": "A Botola Pro football match between Renaissance Berkane and Wydad AC is scheduled for January 3, 2027.",
+      "category": "Sports",
+      "city": "Berkane",
+      "lat": 34.9272637,
+      "lng": -2.3261015,
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T00:20:04Z",
+      "source_name": "懂球帝",
+      "url": "https://m.dongqiudi.com/ar/live/4632928"
+    },
+    {
+      "id": "auto-9af17db8025cecb3",
+      "title": "صور| رحلة بصرية إلى زمن مضى.. ماذا تكشف صور معرض \"مراكش تمبكتو\" عن الجنوب المغربي؟ - صوت الإمارات",
+      "summary": "An exhibition titled 'Marrakech-Timbuktu' highlights visual heritage from southern Morocco.",
+      "category": "Society",
+      "city": "Marrakech",
+      "lat": 31.62947,
+      "lng": -7.98108,
+      "date": "2027-01-01",
+      "published_at": "2027-01-01T23:15:15Z",
+      "source_name": "صوت الإمارات",
+      "url": "https://www.voiceofemirates.com/lifestyle/2027/01/02/%D8%B1%D8%AD%D9%84%D8%A9-%D8%A8%D8%B5%D8%B1%D9%8A%D8%A9-%D8%B5%D9%88%D8%B1-%D9%85%D8%B9%D8%B1%D8%B6-%D9%85%D8%B1%D8%A7%D9%83%D8%B4-%D8%AA%D9%85%D8%A8%D9%83%D8%AA%D9%88-%D8%B9%D9%86-%D8%A7%D9%84%D8%AC/"
+    },
+    {
+      "id": "auto-5e851dab66df3273",
+      "title": "بث مباشر حسنية أكادير ضد أمل تزنيت – موعد المباراة والتشكيلة والنتيجة المباشرة (الدوري المغربي · 2 يناير, 19:00)",
+      "summary": "Hassania Agadir is scheduled to play against Amal Tiznit in the Moroccan League on January 2, 2027.",
+      "category": "Sports",
+      "city": "Agadir",
+      "lat": 30.42018,
+      "lng": -9.59815,
+      "date": "2027-01-01",
+      "published_at": "2027-01-01T22:59:19Z",
+      "source_name": "懂球帝",
+      "url": "https://m.dongqiudi.com/ar/live/hassania-agadir-vs-amal-tiznit/50002857-50028853"
+    },
     {
       "id": "auto-a514ad0b9b760e45",
       "title": "نهاية مباريات المغرب الفاسي بمكناس.. تضرر أرضية الملعب الشرفي يعجل برحيل الفريق نحو الدار البيضاء",
@@ -15,17 +67,82 @@
       "url": "http://www.meknespress.com/articles/details/26056/%D9%86%D9%87%D8%A7%D9%8A%D8%A9-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D8%A7%D9%84%D9%81%D8%A7%D8%B3%D9%8A-%D8%A8%D9%85%D9%83%D9%86%D8%A7%D8%B3...html"
     },
     {
-      "id": "auto-4ee1450624a49254",
-      "title": "أخبار المغرب العاجلة",
-      "summary": "سجلت مدينة مراكش الاحتفاء بالمسافر رقم 11 مليون القادم من دبلن في مطار مراكش المنارة، إلى جانب أنشطة أمنية ومحلية بمدن أخرى.",
-      "category": "Society",
-      "city": "مطار مراكش المنارة, مراكش",
-      "lat": 31.6007864,
-      "lng": -8.0259235,
+      "id": "auto-7c562565c863a6f4",
+      "title": "المغرب يوسع التنقيب عن المياه الجوفية ويستعد لإطلاق طلب عروض محطة تحلية بتزنيت | Attasiaa التاســــعة",
+      "summary": "Morocco progresses with groundwater exploration programs and plans to launch a call for bids in 2027 to construct a seawater desalination plant in Tiznit province.",
+      "category": "Economy",
+      "city": "Tiznit",
+      "lat": 29.69742,
+      "lng": -9.73162,
       "date": "2027-01-01",
-      "published_at": "2027-01-01T20:43:11Z",
+      "published_at": "2027-01-01T21:22:01Z",
+      "source_name": "Attasiaa",
+      "url": "https://www.attasiaa.com/%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d9%8a%d9%88%d8%b3%d8%b9-%d8%a7%d9%84%d8%aa%d9%86%d9%82%d9%8a%d8%a8-%d8%b9%d9%86-%d8%a7%d9%84%d9%85%d9%8a%d8%a7%d9%87-%d8%a7%d9%84%d8%ac%d9%88%d9%81%d9%8a%d8%a9/"
+    },
+    {
+      "id": "auto-108fee7218111560",
+      "title": "MINURSO seeks buyers for scrap vehicles in Laayoune",
+      "summary": "The United Nations invites licensed scrap dealers to submit expressions of interest for purchasing decommissioned MINURSO vehicles and equipment in Laayoune by January 14, 2027.",
+      "category": "Economy",
+      "city": "Avenue Abu Baker Essadik, Al Massira district, Laayoune",
+      "lat": 27.1550546,
+      "lng": -13.1874565,
+      "date": "2027-01-01",
+      "published_at": "2027-01-01T21:00:27Z",
+      "source_name": "H-NEWS",
+      "url": "https://hnews.ma/en/121388/"
+    },
+    {
+      "id": "auto-a47e7d3721efa7bc",
+      "title": "خلاف حول مقاعد المحاميات ينتهي بإبطال انتخابات هيئة سطات | Attasiaa التاســــعة",
+      "summary": "خلاف حول مقاعد المحاميات ينتهي بإبطال انتخابات هيئة سطات | Attasiaa التاســــعة",
+      "category": "Politics",
+      "city": "المحكمة الإدارية بالدار البيضاء, Settat",
+      "lat": 33.001,
+      "lng": -7.618,
+      "date": "2027-01-01",
+      "published_at": "2027-01-01T20:08:50Z",
+      "source_name": "Attasiaa",
+      "url": "https://www.attasiaa.com/%d8%ae%d9%84%d8%a7%d9%81-%d8%ad%d9%88%d9%84-%d9%85%d9%82%d8%a7%d8%b9%d8%af-%d8%a7%d9%84%d9%85%d8%ad%d8%a7%d9%85%d9%8a%d8%a7%d8%aa-%d9%8a%d9%86%d8%aa%d9%87%d9%8a/"
+    },
+    {
+      "id": "auto-d6f080775af58074",
+      "title": "رئيس السنغال يبرز التعاون مع المغرب في إعادة المهاجرين.. والداخلة في قلب العملية - العيون الآن",
+      "summary": "Senegal's president highlights cooperation with Morocco on migrant returns, with Dakhla-Oued Ed-Dahab serving as a central hub during December operations.",
+      "category": "Society",
+      "city": "المستشفى الجهوي بالداخلة, Dakhla",
+      "lat": 23.68477,
+      "lng": -15.95798,
+      "date": "2027-01-01",
+      "published_at": "2027-01-01T19:21:50Z",
+      "source_name": "العيون الآن",
+      "url": "https://laayounenow.com/رئيس-السنغال-يبرز-التعاون-مع-المغرب-في/"
+    },
+    {
+      "id": "auto-918fb9f91bcf96a6",
+      "title": "هجوم كلاب ضالة يصيب سبعينيا بجروح خطيرة في مراكش | Attasiaa التاســــعة",
+      "summary": "A septuagenarian man was seriously injured in the legs by a pack of stray dogs near the neighborhood sports fields in Socoma, Marrakech.",
+      "category": "Society",
+      "city": "ملاعب القرب بحي صوكوما, Marrakech",
+      "lat": 31.62947,
+      "lng": -7.98108,
+      "date": "2027-01-01",
+      "published_at": "2027-01-01T17:43:37Z",
+      "source_name": "Attasiaa",
+      "url": "https://www.attasiaa.com/%d9%83%d9%84%d8%a7%d8%a8-%d8%b6%d8%a7%d9%84%d8%a9-%d9%8a%d8%b5%d9%8a%d8%a8-%d8%b3%d8%a8%d8%b9%d9%8a%d9%86%d9%8a%d8%a7-%d8%a8%d8%ac%d8%b1%d9%88%d8%ad-%d8%ae%d8%b7%d9%8a%d8%b1%d8%a9-%d9%81%d9%8a-%d9%85/"
+    },
+    {
+      "id": "auto-2c5e0ff234e02d16",
+      "title": "أخبار المغرب العاجلة",
+      "summary": "Stray dogs attacked a septuagenarian man in the Socoma neighborhood of Marrakech, inflicting serious injuries.",
+      "category": "Society",
+      "city": "حي صوكوما, Marrakech",
+      "lat": 31.6189672,
+      "lng": -8.0584233,
+      "date": "2027-01-01",
+      "published_at": "2027-01-01T17:34:26Z",
       "source_name": "inews.ma",
-      "url": "https://inews.ma/news/8904056"
+      "url": "https://inews.ma/article/8903751-%D9%85%D8%B1%D8%A7%D9%83%D8%B4:%20%D9%83%D9%84%D8%A7%D8%A8%20%D8%B6%D8%A7%D9%84%D8%A9%20%D8%AA%D9%87%D8%A7%D8%AC%D9%85%20%D8%B3%D8%A8%D8%B9%D9%8A%D9%86%D9%8A%D8%A7%20%D8%A8%D8%AD%D9%8A%20%D8%B5%D9%88%D9%83%D9%88%D9%85%D8%A7%20%D9%88%D8%AA%D8%B5%D9%8A%D8%A8%D9%87%20%D8%A8%D8%AC%D8%B1%D9%88%D8%AD%20%D8%AE%D8%B7%D9%8A%D8%B1%D8%A9-%D8%A7%D9%84%D8%B9%D9%85%D9%82%20%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%D9%8A"
     },
     {
       "id": "auto-64810c4735842324",
@@ -39,6 +156,71 @@
       "published_at": "2027-01-01T17:19:41Z",
       "source_name": "Tu Futbolero",
       "url": "https://www.tufutbolero.com/partido/riadi-salmi-union-sportive-boujaad-botola-2-marruecos-2026-27-jornada-15"
+    },
+    {
+      "id": "auto-e59d3963706633b0",
+      "title": "أخبار المغرب العاجلة",
+      "summary": "زيادة درهم في سعر تذكرة الترامواي و20 درهما للاشتراك الشهري بالدار البيضاء مع بداية عام 2027.",
+      "category": "Economy",
+      "city": "ترامواي الدار البيضاء, الدار البيضاء",
+      "lat": 33.5785086,
+      "lng": -7.5168037,
+      "date": "2027-01-01",
+      "published_at": "2027-01-01T17:04:17Z",
+      "source_name": "Google News",
+      "url": "https://inews.ma/news/8903684"
+    },
+    {
+      "id": "auto-bbd8762f76d02452",
+      "title": "أخبار المغرب العاجلة",
+      "summary": "حدث مفاجئ يوقف قطار الأطلس ويُربك حركة القطارات بالدار البيضاء.",
+      "category": "Sports",
+      "city": "الدار البيضاء",
+      "lat": 33.5993825,
+      "lng": -7.6123131,
+      "date": "2027-01-01",
+      "published_at": "2027-01-01T16:59:36Z",
+      "source_name": "Google News",
+      "url": "https://inews.ma/news/8903679"
+    },
+    {
+      "id": "auto-4fe75d70defde41d",
+      "title": "في ذكرى اليوم الوطني لهجرة اليهود من المغرب.. لندن تستحضر ذاكرة ملاح مراكش - المراكشية",
+      "summary": "An event in London commemorated the national day of Jewish emigration from Morocco, focusing on the memory of the Mellah of Marrakech.",
+      "category": "Society",
+      "city": "Marrakech",
+      "lat": 31.62947,
+      "lng": -7.98108,
+      "date": "2027-01-01",
+      "published_at": "2027-01-01T16:31:57Z",
+      "source_name": "المراكشية",
+      "url": "https://www.almarrakchia.net/mellah-marrakech-jewish-emigration-london/"
+    },
+    {
+      "id": "auto-bcba6c2a2c9ebec5",
+      "title": "برد مراكش يدفع إلى تكثيف التدخلات الليلية لإيواء الأشخاص بدون مأوى",
+      "summary": "Social assistance teams in Marrakech intensified nighttime interventions to shelter homeless individuals amidst dropping temperatures.",
+      "category": "Society",
+      "city": "Marrakech",
+      "lat": 31.62947,
+      "lng": -7.98108,
+      "date": "2027-01-01",
+      "published_at": "2027-01-01T16:00:46Z",
+      "source_name": "مراكش الاخبارية",
+      "url": "https://marrakech7.com/%d8%a8%d8%b1%d8%af-%d9%85%d8%b1%d8%a7%d9%83%d8%b4-%d9%8a%d8%af%d9%81%d8%b9-%d8%a5%d9%84%d9%89-%d8%aa%d9%83%d8%ab%d9%8a%d9%81-%d8%a7%d9%84%d8%aa%d8%af%d8%ae%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d9%84%d9%8a/"
+    },
+    {
+      "id": "auto-fbbbf61c0ada4bb7",
+      "title": "أخبار المغرب العاجلة",
+      "summary": "تسجيل عدة حوادث متفرقة بمدينة مراكش تشمل هجوما للكلاب الضالة بسوكوما وإزالة عوارض إسمنتية بمحيط قنطرة المسار.",
+      "category": "Society",
+      "city": "سوكوما, مراكش",
+      "lat": 31.6189672,
+      "lng": -8.0584233,
+      "date": "2027-01-01",
+      "published_at": "2027-01-01T15:34:15Z",
+      "source_name": "Google News",
+      "url": "https://inews.ma/news/8903529"
     },
     {
       "id": "auto-f62ed92fe778d38d",
@@ -108,9 +290,9 @@
     {
       "id": "auto-d095918aa4c62059",
       "title": "أخبار المغرب العاجلة",
-      "summary": "The Court of First Instance in Inezgane issued its rulings in the case concerning spoiled meat in Dcheira.",
+      "summary": "The Court of First Instance in Inezgane issued its rulings in the rotten meat case in Dcheira.",
       "category": "Politics",
-      "city": "Tribunal de première instance d'Inezgane, Inezgane",
+      "city": "المحكمة الابتدائية لإنزكان, إنزكان",
       "lat": 30.3610237,
       "lng": -9.5329616,
       "date": "2027-01-01",
@@ -172,8 +354,8 @@
     },
     {
       "id": "auto-daddd139dafddb4f",
-      "title": "انطلاق أشغال تركيب السقف المعدني لتوسعة مطار مراكش المنارة",
-      "summary": "انطلاق أشغال تركيب السقف الفضائي المعدني الجديد بمطار مراكش المنارة الدولي ضمن مشروع توسعة المطار.",
+      "title": "انطلاق أشغال تركيب السقف المعدني لتوسعة مطار مراكش المنارة - المراكشية",
+      "summary": "Installation works for the metal roof of the Marrakech Menara Airport expansion have started.",
       "category": "Economy",
       "city": "مطار مراكش المنارة, مراكش",
       "lat": 31.6007864,
@@ -186,28 +368,15 @@
     {
       "id": "auto-5b0938e968937ab7",
       "title": "معرض الفن الرقمي بالرباط.. من اللوحة إلى الطباعة ثلاثية الأبعاد",
-      "summary": "The digital art exhibition 'Inc[L]assable' opens at the French Institute in Rabat on January 7, 2027, running through February 20, 2027.",
+      "summary": "A digital art exhibition titled 'Inc[L]assable' opens at the French Institute in Rabat, running from January 8 to February 20, 2027.",
       "category": "Society",
       "city": "رواق المعهد الفرنسي بالرباط, Rabat",
-      "lat": 34.0000773,
-      "lng": -6.854825,
+      "lat": 34.0175712,
+      "lng": -6.8320037,
       "date": "2027-01-01",
       "published_at": "2027-01-01T11:56:40Z",
       "source_name": "Achtari 24",
       "url": "https://achtari24.com/rabat-digital-art-exhibition-3d-printing-2027.html"
-    },
-    {
-      "id": "auto-16a90b78bb5eab8a",
-      "title": "أخبار المغرب العاجلة",
-      "summary": "Inspection committees visited the controlled landfill in Tetouan.",
-      "category": "Society",
-      "city": "المطرح المراقب بتطوان, Tetouan",
-      "lat": 35.57109,
-      "lng": -5.37242,
-      "date": "2027-01-01",
-      "published_at": "2027-01-01T11:22:00Z",
-      "source_name": "inews.ma",
-      "url": "https://inews.ma/article/8902976-%D9%84%D8%AC%D8%A7%D9%86%20%D8%AA%D9%81%D8%AA%D9%8A%D8%B4%20%D8%A8%D8%A7%D9%84%D9%85%D8%B7%D8%B1%D8%AD%20%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D9%82%D8%A8%20%D8%A8%D8%AA%D8%B7%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1"
     },
     {
       "id": "auto-2cefdfd6ef64a146",
@@ -249,19 +418,6 @@
       "url": "https://www.attasiaa.com/%d9%86%d9%87%d8%b6%d8%a9-%d8%a8%d8%b1%d9%83%d8%a7%d9%86/"
     },
     {
-      "id": "auto-9a6ff995d63c5af5",
-      "title": "أخبار المغرب العاجلة",
-      "summary": "Marrakech Menara Airport celebrated its 11 millionth passenger arriving from Dublin.",
-      "category": "Society",
-      "city": "مطار مراكش المنارة, مراكش",
-      "lat": 31.6007864,
-      "lng": -8.0259235,
-      "date": "2027-01-01",
-      "published_at": "2027-01-01T09:58:18Z",
-      "source_name": "Google News",
-      "url": "https://inews.ma/news/8902813"
-    },
-    {
       "id": "auto-f390b02002231691",
       "title": "خط سككي جديد يربط وجدة ببركان والناظور على مسافة 116 كيلومتراً",
       "summary": "Local authorities and ONCF officials held a meeting in Oujda to adopt the proposed 116-kilometer rail link route connecting Oujda, Berkane, and Nador.",
@@ -286,6 +442,19 @@
       "published_at": "2027-01-01T04:00:28Z",
       "source_name": "H-NEWS",
       "url": "https://hnews.ma/121182/"
+    },
+    {
+      "id": "auto-f9bf84fd0482b8fd",
+      "title": "العيون الآن تختار جمال الحيراش شخصية السنة 2026 بالأقاليم الجنوبية.. ابن طرفاية الذي وصل إلى لجنة التحكيم الوطنية لجائزة المغرب للشباب في سن مبكرة - العيون الآن",
+      "summary": "Jamal El Hirach is chosen as the 2026 personality of the year in the southern provinces by Laayoune Now.",
+      "category": "Society",
+      "city": "Laayoune",
+      "lat": 27.15337,
+      "lng": -13.20333,
+      "date": "2027-01-01",
+      "published_at": "2027-01-01T01:32:18Z",
+      "source_name": "العيون الآن",
+      "url": "https://laayounenow.com/%D8%A7%D9%84%D8%B9%D9%8A%D9%88%D9%86-%D8%A7%D9%84%D8%A2%D9%86-%D8%AA%D8%AE%D8%AA%D8%A7%D8%B1-%D8%AC%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D8%AD%D9%8A%D8%B1%D8%A7%D8%B4-%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9-%D8%A7/"
     },
     {
       "id": "auto-b7e54bbd81fceb21",
@@ -379,19 +548,6 @@
       "url": "https://anwarpress.com/752522/"
     },
     {
-      "id": "auto-6efaa47e04efb3b5",
-      "title": "ميدلت.. المدير العام للمجموعة الصحية الترابية لدرعة تافيلالت يضع المستشفى الإقليمي تحت مجهر التقييم الميداني ..اخبار محلية",
-      "summary": "The General Director of the Draâ-Tafilalet Territorial Health Group, Dr. Kamal El-Yansli, conducted a field evaluation visit to the Provincial Hospital in Midelt to assess healthcare services and infrastructure.",
-      "category": "Society",
-      "city": "المستشفى الإقليمي بميدلت, Midelt",
-      "lat": 32.6852,
-      "lng": -4.74512,
-      "date": "2026-12-31",
-      "published_at": "2026-12-31T22:29:37Z",
-      "source_name": "برس بي",
-      "url": "https://arabic.pressbee.net/show11206000.html?title=ميدلت-المدير-العام-للمجموعة-الصحية-الترابية-لدرعة-تافيلالت-يضع-ال"
-    },
-    {
       "id": "auto-f8e1f55b3e0723a0",
       "title": "الدار البيضاء.. ترتيبات أمنية مكثفة لمواكبة احتفالات رأس السنة الميلادية – المغرب الآن",
       "summary": "Casablanca authorities implemented intensive security arrangements and deployed response units across the city for New Year's Eve celebrations.",
@@ -403,19 +559,6 @@
       "published_at": "2026-12-31T22:15:26Z",
       "source_name": "المغرب الآن",
       "url": "https://alaan.ma/?p=94654"
-    },
-    {
-      "id": "auto-941c7ad305768d2c",
-      "title": "أخبار المغرب العاجلة",
-      "summary": "The Justice and Development Party council team in Témara held a press conference criticizing the municipal council's management and the TE 477 road project.",
-      "category": "Economy",
-      "city": "Témara",
-      "lat": 33.9278,
-      "lng": -6.906,
-      "date": "2026-12-31",
-      "published_at": "2026-12-31T22:06:49Z",
-      "source_name": "Google News",
-      "url": "https://inews.ma/news/8901996"
     },
     {
       "id": "auto-fd9fc48e2577ea7a",
@@ -457,19 +600,6 @@
       "url": "https://www.winwin.com/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%B6%D8%B1%D8%A8%D8%A9-%D9%85%D8%B2%D8%AF%D9%88%D8%AC%D8%A9-%D8%AA%D8%B1%D8%A8%D9%83-%D8%AD%D8%B3%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D9%88%D8%AF%D8%A7%D8%AF-%D9%82%D8%A8%D9%84-%D9%82%D9%85%D8%A9-%D9%86%D9%87%D8%B6%D8%A9-%D8%A8%D8%B1%D9%83%D8%A7%D9%86"
     },
     {
-      "id": "auto-d7b70ce95d2fb3cd",
-      "title": "مراكش تحتفل برأس السنة خلف الأبواب المغلقة",
-      "summary": "Marrakech experienced a paradox on New Year's Eve 2027 where hotels and restaurants hosted private celebrations while public streets and squares lacked open-air festivities for local residents.",
-      "category": "Society",
-      "city": "مطار مراكش المنارة, مراكش",
-      "lat": 31.6007864,
-      "lng": -8.0259235,
-      "date": "2026-12-31",
-      "published_at": "2026-12-31T21:12:24Z",
-      "source_name": "المراكشية",
-      "url": "https://www.almarrakchia.net/marrakech-new-year-celebrations-2027/"
-    },
-    {
       "id": "auto-2e6da699f558554a",
       "title": "Marrakech Menara Airport Roof Assembly Begins in Push to Double Capacity",
       "summary": "Ground assembly of the new terminal space frame roof has begun at Marrakech Menara International Airport as part of an expansion project to increase passenger capacity ahead of the 2030 World Cup.",
@@ -486,7 +616,7 @@
       "id": "auto-6c890ab28e4988b4",
       "title": "أخبار المغرب العاجلة",
       "summary": "مطار مراكش المنارة يتجاوز لأول مرة في تاريخه عتبة 11 مليون مسافر.",
-      "category": "Society",
+      "category": "Sports",
       "city": "مطار مراكش المنارة, مراكش",
       "lat": 31.6007864,
       "lng": -8.0259235,
@@ -494,6 +624,19 @@
       "published_at": "2026-12-31T20:41:38Z",
       "source_name": "Google News",
       "url": "https://inews.ma/news/8901834"
+    },
+    {
+      "id": "auto-f898593be15aa3b5",
+      "title": "أخبار المغرب العاجلة",
+      "summary": "ولاية أمن أكادير تستنفر مختلف وحداتها لتأمين احتفالات راس العام.",
+      "category": "Society",
+      "city": "ولاية أمن أكادير, أكادير",
+      "lat": 30.5026349,
+      "lng": -9.3336264,
+      "date": "2026-12-31",
+      "published_at": "2026-12-31T20:31:33Z",
+      "source_name": "Google News",
+      "url": "https://inews.ma/news/8901813"
     },
     {
       "id": "auto-ef8bf0edc76a0e75",
@@ -522,6 +665,19 @@
       "url": "https://www.hesport.com/المغرب-الفاسي-يستقبل-بمولاي-رشيد-465409.html"
     },
     {
+      "id": "auto-d1482fa9b7d51170",
+      "title": "أخبار المغرب العاجلة",
+      "summary": "استعرضت ولاية أمن أكادير ترتيباتها الأمنية بمناسبة احتفالات رأس السنة الميلادية.",
+      "category": "Society",
+      "city": "ولاية أمن أكادير, أكادير",
+      "lat": 30.5026349,
+      "lng": -9.3336264,
+      "date": "2026-12-31",
+      "published_at": "2026-12-31T19:46:58Z",
+      "source_name": "Google News",
+      "url": "https://inews.ma/news/8901746"
+    },
+    {
       "id": "auto-790ab5fdae50006b",
       "title": "Marrakech-Menara Airport Crosses 11 Mln Passenger Threshold in a Year For First Time Ever",
       "summary": "Marrakech-Menara International Airport crossed the 11 million passenger threshold in a single year for the first time.",
@@ -546,6 +702,19 @@
       "published_at": "2026-12-31T19:07:36Z",
       "source_name": "Morocco World News",
       "url": "https://www.moroccoworldnews.com/2026/12/353702/tanger-med-is-africas-best-connected-port-morocco-second-in-maritime-connectivity/"
+    },
+    {
+      "id": "auto-1c59d4848a3eb156",
+      "title": "أخبار المغرب العاجلة",
+      "summary": "انتقد فريق العدالة والتنمية بمجلس تمارة في ندوة صحفية تدبير المجلس وميزانيته، معتبرا إياها تفتقر إلى المصداقية.",
+      "category": "Society",
+      "city": "مجلس تمارة, تمارة",
+      "lat": 33.9075201,
+      "lng": -6.9018483,
+      "date": "2026-12-31",
+      "published_at": "2026-12-31T19:06:50Z",
+      "source_name": "Google News",
+      "url": "https://inews.ma/news/8901674"
     },
     {
       "id": "auto-0ddf4b034fdebfc0",
@@ -587,23 +756,23 @@
       "url": "https://ar.lesiteinfo.com/maroc/%D9%88%D9%84%D8%A7%D9%8A%D8%A9-%D8%A3%D9%85%D9%86-%D9%85%D8%B1%D8%A7%D9%83%D8%B4-%D8%AA%D8%B3%D8%AA%D9%86%D9%81%D8%B1-%D9%85%D8%B5%D8%A7%D9%84%D8%AD%D9%87%D8%A7-%D9%84%D8%AA%D8%A3%D9%85%D9%8A%D9%86-1042052.html"
     },
     {
-      "id": "auto-b0a15523882c28f9",
-      "title": "أخبار المغرب العاجلة",
-      "summary": "استنفار أمني بحي البدر في عين السبع بالدار البيضاء ينتهي بتوقيف فتاتين داخل شقة سكنية.",
-      "category": "Society",
-      "city": "حي البدر, الدار البيضاء",
-      "lat": 33.9674074,
-      "lng": -6.8861408,
+      "id": "auto-a6a33088965ad262",
+      "title": "Fin d’année à Marrakech: la diaspora juive marocaine retrouve ses racines",
+      "summary": "Members of the Moroccan Jewish diaspora and international visitors arrived in Marrakech to celebrate the end of the year and reconnect with their roots.",
+      "category": "Economy",
+      "city": "Synagogue Slat Al Azama, Marrakech",
+      "lat": 31.6200729,
+      "lng": -7.9823034,
       "date": "2026-12-31",
-      "published_at": "2026-12-31T17:36:40Z",
-      "source_name": "Google News",
-      "url": "https://inews.ma/news/8901521"
+      "published_at": "2026-12-31T18:43:11.764000Z",
+      "source_name": "Le360 - Le média des actualités du Maroc",
+      "url": "https://fr.le360.ma/societe/fin-dannee-a-marrakech-la-diaspora-juive-marocaine-retrouve-ses-racines_EVFS7RNM5ZD33GSRUEVAOGMYME/"
     },
     {
       "id": "auto-3771ab4731684b9a",
       "title": "أخبار المغرب العاجلة",
-      "summary": "The Wali of Fès validated the 2027 budget and launched an 11.5 billion dirham water and electricity plan.",
-      "category": "Economy",
+      "summary": "Le wali de Fès valide le budget 2027 et lance un plan pour l’eau et l’électricité.",
+      "category": "Society",
       "city": "Fès",
       "lat": 34.03313,
       "lng": -5.00028,
@@ -626,17 +795,17 @@
       "url": "https://barlamane.com/%D9%85%D8%B7%D8%A7%D8%B1-%D9%85%D8%B1%D8%A7%D9%83%D8%B4-%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B1%D8%A9-%D9%8A%D8%AA%D8%AC%D8%A7%D9%88%D8%B2-%D9%84%D8%A3%D9%88%D9%84-%D9%85%D8%B1%D8%A9-%D9%81%D9%8A-%D8%AA/"
     },
     {
-      "id": "auto-c632ab65a69eddf9",
-      "title": "Marrakech Menara Airport Surpasses 11 Million Passengers for First Time in Its History",
-      "summary": "Marrakech Menara Airport surpassed 11 million passengers for the first time in its history in 2026.",
+      "id": "auto-7266408320f19ddc",
+      "title": "أخبار المغرب العاجلة",
+      "summary": "Security forces in Marrakech are preparing security measures to safeguard New Year's Eve celebrations.",
       "category": "Society",
-      "city": "Marrakech Menara Airport, Marrakech",
-      "lat": 31.6058729,
-      "lng": -8.0324568,
+      "city": "Marrakech",
+      "lat": 31.62947,
+      "lng": -7.98108,
       "date": "2026-12-31",
-      "published_at": "2026-12-31T16:51:51Z",
-      "source_name": "Morocco World News",
-      "url": "https://www.moroccoworldnews.com/2026/12/353670/marrakech-menara-airport-surpasses-11-million-passengers-for-first-time-in-its-history/"
+      "published_at": "2026-12-31T16:56:05Z",
+      "source_name": "Google News",
+      "url": "https://inews.ma/news/8901436"
     },
     {
       "id": "auto-f43d0daf81307b0c",
@@ -652,6 +821,19 @@
       "url": "https://www.mapnews.ma/ar/actualites/%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9/%D8%A7%D9%84%D8%B5%D9%88%D9%8A%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D9%8A%D8%AF-%D8%A8%D8%A7%D8%B1%D9%88-%D9%8A%D8%B4%D9%8A%D8%AF-%D8%A8%D8%A7%D9%84%D8%AA%D8%AC%D8%B1%D8%A8%D8%A9-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%D9%8A%D8%A9-%D9%81%D9%8A-%D9%85%D8%AC%D8%A7%D9%84-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%8A%D8%B4-%D9%88%D8%A7%D9%84%D8%AD%D9%88%D8%A7%D8%B1-%D9%85%D9%86-%D8%A3%D8%AC%D9%84-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85?page=3202"
     },
     {
+      "id": "auto-5103bedf292263d9",
+      "title": "أخبار المغرب العاجلة",
+      "summary": "The Professional League rejected Hassania Agadir's request to postpone the Souss derby against Amal Tiznit.",
+      "category": "Sports",
+      "city": "Agadir",
+      "lat": 30.42018,
+      "lng": -9.59815,
+      "date": "2026-12-31",
+      "published_at": "2026-12-31T16:41:17Z",
+      "source_name": "Google News",
+      "url": "https://inews.ma/news/8901407"
+    },
+    {
       "id": "auto-15cdb5e5fdf4b8ca",
       "title": "مطار مراكش المنارة يستقبل المسافر رقم 11 مليون ويختتم 2026 برقم قياسي - Medi1 News",
       "summary": "مطار مراكش المنارة يستقبل المسافر رقم 11 مليون ويختتم سنة 2026 برقم قياسي.",
@@ -663,19 +845,6 @@
       "published_at": "2026-12-31T16:15:12Z",
       "source_name": "Medi1 News",
       "url": "https://www.medi1news.com/ar/article/421553.html"
-    },
-    {
-      "id": "auto-d2e44ee949d685a3",
-      "title": "WFL Is Taking Kickboxing To Casablanca On February 6",
-      "summary": "The WFL kickboxing event is scheduled to take place at the Mohammed V Sports Complex in Casablanca on February 6, 2027.",
-      "category": "Sports",
-      "city": "Mohammed V Sports Complex, Casablanca",
-      "lat": 33.5801739,
-      "lng": -7.6461467,
-      "date": "2026-12-31",
-      "published_at": "2026-12-31T16:11:40Z",
-      "source_name": "LowKickMMA.com",
-      "url": "https://www.lowkickmma.com/wfl-is-taking-kickboxing-to-casablanca-on-february-6/"
     },
     {
       "id": "auto-ac046b560e6e9568",
@@ -743,6 +912,19 @@
       "url": "https://www.maroc24.com/232989-%D9%85%D8%B7%D8%A7%D8%B1-%D9%85%D8%B1%D8%A7%D9%83%D8%B4-%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B1%D8%A9-%D9%8A%D8%AA%D8%AC%D8%A7%D9%88%D8%B2-%D9%84%D8%A7%D9%94%D9%88%D9%84-%D9%85%D8%B1%D8%A9-%D9%81%D9%8A-%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%87-%D8%B9%D8%AA%D8%A8%D8%A9-11-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D9%85%D8%B3%D8%A7%D9%81%D8%B1/"
     },
     {
+      "id": "auto-91dcc33a47b71258",
+      "title": "أخبار المغرب العاجلة",
+      "summary": "مطار مراكش المنارة يحقق رقماً قياسياً باستقباله 11 مليون مسافر خلال سنة 2026.",
+      "category": "Sports",
+      "city": "مطار مراكش المنارة, مراكش",
+      "lat": 31.6007864,
+      "lng": -8.0259235,
+      "date": "2026-12-31",
+      "published_at": "2026-12-31T15:16:43Z",
+      "source_name": "inews.ma",
+      "url": "https://inews.ma/article/8901230-%D9%85%D8%B7%D8%A7%D8%B1%20%D9%85%D8%B1%D8%A7%D9%83%D8%B4%20%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B1%D8%A9%20%D9%8A%D8%AD%D9%82%D9%82%20%D8%B1%D9%82%D9%85%D8%A7%D9%8B%20%D9%82%D9%8A%D8%A7%D8%B3%D9%8A%D8%A7%D9%8B%20%D8%A8%D8%A7%D8%B3%D8%AA%D9%82%D8%A8%D8%A7%D9%84%D9%87%2011%20%D9%85%D9%84%D9%8A%D9%88%D9%86%20%D9%85%D8%B3%D8%A7%D9%81%D8%B1%20%D8%AE%D9%84%D8%A7%D9%84%20%D8%B3%D9%86%D8%A9%202026-%D9%85%D9%85%D9%84%D9%83%D8%A9%20%D8%A8%D8%B1%D9%8A%D8%B3"
+    },
+    {
       "id": "auto-a81d8dc420ade003",
       "title": "الوداد يستعيد ثنائيًا مهمًا قبل قمة نهضة بركان بالدوري المغربي - 365Scores",
       "summary": "نادي الوداد الرياضي يستعيد خدمات ثنائية لاعبيه صلاح الدين كوفي ويحيى عطية الله استعداداً لمواجهة نهضة بركان بالبطولة الاحترافية.",
@@ -758,8 +940,8 @@
     {
       "id": "auto-41f5cac3b55ba6dd",
       "title": "أخبار المغرب العاجلة",
-      "summary": "تم العثور على جثمان مدير الديوان السابق لعمالة طانطان بعد أيام من اختفائه.",
-      "category": "Politics",
+      "summary": "العثور على جثمان مدير الديوان السابق لعمالة طانطان بعد أيام من اختفائه.",
+      "category": "Society",
       "city": "عمالة طانطان, طانطان",
       "lat": 28.4429684,
       "lng": -11.1103628,
@@ -767,6 +949,19 @@
       "published_at": "2026-12-31T14:21:09Z",
       "source_name": "Google News",
       "url": "https://inews.ma/news/8901113"
+    },
+    {
+      "id": "auto-ffe6904f3d98e9c4",
+      "title": "أخبار المغرب العاجلة",
+      "summary": "إتلاف 17 هكتاراً من محصول الدلاح بإقليم زاكورة.",
+      "category": "Society",
+      "city": "زاكورة",
+      "lat": 30.1017204,
+      "lng": -5.7969168,
+      "date": "2026-12-31",
+      "published_at": "2026-12-31T13:40:31Z",
+      "source_name": "Google News",
+      "url": "https://inews.ma/news/8901010"
     },
     {
       "id": "auto-f040dbe742574a05",
@@ -806,6 +1001,32 @@
       "published_at": "2026-12-31T12:24:42Z",
       "source_name": "La Razón",
       "url": "https://www.larazon.es/sociedad/golpe-silencioso-marruecos-campo-espanol-nueva-ruta-directa-record-historico-supermercados_202612316b36498a187d0d4959c54e70.html"
+    },
+    {
+      "id": "auto-b7adfc3ea7953dbc",
+      "title": "أخبار المغرب العاجلة",
+      "summary": "مواجهات قمة بركان والوداد وديربي العاصمة تتصدر مباريات الدورة الـ13 من البطولة الاحترافية لكرة القدم.",
+      "category": "Sports",
+      "city": "بركان",
+      "lat": 34.9272637,
+      "lng": -2.3261015,
+      "date": "2026-12-31",
+      "published_at": "2026-12-31T12:10:40Z",
+      "source_name": "Google News",
+      "url": "https://inews.ma/news/8900784"
+    },
+    {
+      "id": "auto-d47339f62a66eec8",
+      "title": "أخبار المغرب العاجلة",
+      "summary": "An ongoing field campaign was launched in Zagora to protect homeless individuals from the cold wave.",
+      "category": "Society",
+      "city": "Zagora",
+      "lat": 30.33025,
+      "lng": -5.83856,
+      "date": "2026-12-31",
+      "published_at": "2026-12-31T11:40:58Z",
+      "source_name": "Google News",
+      "url": "https://inews.ma/news/8900327"
     },
     {
       "id": "auto-9ee265a4f2afd376",
@@ -977,82 +1198,17 @@
       "url": "https://inews.ma/news/8900377"
     },
     {
-      "id": "auto-753cfe077ee623a1",
-      "title": "مجلس مراكش يصادق على تمويل وإنجاز نظام الحماية بالكاميرات بقيمة 1.5 مليار سنتيم - المراكشية ..أول إخبارية في المغرب",
-      "summary": "The Marrakech communal council approved a partnership agreement worth 150 million dirhams to finance and install a camera surveillance system across Greater Marrakech.",
-      "category": "Economy",
-      "city": "Marrakech",
-      "lat": 31.62947,
-      "lng": -7.98108,
-      "date": "2026-12-31",
-      "published_at": "2026-12-31T08:53:36Z",
-      "source_name": "المراكشية",
-      "url": "https://www.almarrakchia.net/%d9%85%d8%ac%d9%84%d8%b3-%d9%85%d8%b1%d8%a7%d9%83%d8%b4-%d9%8a%d8%b5%d8%a7%d8%af%d9%82-%d8%b9%d9%84%d9%89-%d8%aa%d9%85%d9%88%d9%8a%d9%84-%d9%88%d8%a5%d9%86%d8%ac%d8%a7%d8%b2-%d9%86%d8%b8%d8%a7%d9%85/"
-    },
-    {
-      "id": "auto-147be43c91f873d3",
-      "title": "À Tétouan, FutPai mise sur une IA made in Morocco",
-      "summary": "The Tetouan-based technology company FutPai is developing local artificial intelligence solutions for agriculture, water management, healthcare, and cybersecurity.",
-      "category": "Tech",
-      "city": "Tétouan",
-      "lat": 35.57109,
-      "lng": -5.37242,
-      "date": "2026-12-31",
-      "published_at": "2026-12-31T08:05:48Z",
-      "source_name": "H-NEWS",
-      "url": "https://hnews.ma/fr/121108/"
-    },
-    {
       "id": "auto-7ee96b0bdb08f6ca",
       "title": "المغرب على وقع فضيحة جديدة.. ماذا حدث لرئيس أساقفة الرباط؟ – الشروق أونلاين",
-      "summary": "The Vatican accepted the resignation of the Archbishop of Rabat, Cristóbal López Romero, following canonical investigations into misconduct allegations.",
+      "summary": "أعلن الفاتيكان قبول استقالة الكاردينال كريستوبال لوبيز روميرو، رئيس أساقفة الرباط، على خلفية اتهامات تتعلق بسلوكيات غير لائقة.",
       "category": "Society",
-      "city": "القاصدية الرسولية بالرباط, الرباط",
+      "city": "السفارة البابوية بالرباط, الرباط",
       "lat": 33.9676686,
       "lng": -6.8606551,
       "date": "2026-12-31",
       "published_at": "2026-12-31T07:56:22Z",
       "source_name": "الشروق أونلاين",
       "url": "https://www.echoroukonline.com/المغرب-على-وقع-فضيحة-جديدة-ماذا-حدث-لر"
-    },
-    {
-      "id": "auto-56735071499897cb",
-      "title": "\"نشاز\" لرشيد زكي يفوز بالجائزة الكبرى لمهرجان سيدي قاسم للفيلم المغربي القصير | Page 1430 | MAP - | MapNews",
-      "summary": "فيلم 'نشاز' للمخرج رشيد زكي يفوز بالجائزة الكبرى لمهرجان سيدي قاسم للفيلم المغربي القصير.",
-      "category": "Society",
-      "city": "سيدي قاسم",
-      "lat": 33.2766194,
-      "lng": -7.872549,
-      "date": "2026-12-31",
-      "published_at": "2026-12-31T04:49:36Z",
-      "source_name": "| MapNews",
-      "url": "https://www.mapnews.ma/ar/actualites/%D8%AB%D9%82%D8%A7%D9%81%D8%A9/%D9%86%D8%B4%D8%A7%D8%B2-%D9%84%D8%B1%D8%B4%D9%8A%D8%AF-%D8%B2%D9%83%D9%8A-%D9%8A%D9%81%D9%88%D8%B2-%D8%A8%D8%A7%D9%84%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86-%D8%B3%D9%8A%D8%AF%D9%8A-%D9%82%D8%A7%D8%B3%D9%85-%D9%84%D9%84%D9%81%D9%8A%D9%84%D9%85-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%D9%8A-%D8%A7%D9%84%D9%82%D8%B5%D9%8A%D8%B1?page=1429"
-    },
-    {
-      "id": "auto-330e51fcf1e30187",
-      "title": "جرسيف/ تنمية بشرية.. تسليم حافلات للنقل المدرسي وسيارة إسعاف مجهزة بغلاف مالي يناهز 9,1 ملايين درهم - | MapNews",
-      "summary": "Delivery of school transport buses and an equipped ambulance with a budget of nearly 9.1 million dirhams in Guercif.",
-      "category": "Society",
-      "city": "Guercif",
-      "lat": 34.1413307,
-      "lng": -3.4515534,
-      "date": "2026-12-31",
-      "published_at": "2026-12-31T03:50:59Z",
-      "source_name": "| MapNews",
-      "url": "https://www.mapnews.ma/ar/actualites/%D8%AC%D9%87%D8%A7%D8%AA/%D8%AC%D8%B1%D8%B3%D9%8A%D9%81-%D8%AA%D9%86%D9%85%D9%8A%D8%A9-%D8%A8%D8%B4%D8%B1%D9%8A%D8%A9-%D8%AA%D8%B3%D9%84%D9%8A%D9%85-%D8%AD%D8%A7%D9%81%D9%84%D8%A7%D8%AA-%D9%84%D9%84%D9%86%D9%82%D9%84-%D8%A7%D9%84%D9%85%D8%AF%D8%B1%D8%B3%D9%8A-%D9%88%D8%B3%D9%8A%D8%A7%D8%B1%D8%A9-%D8%A5%D8%B3%D8%B9%D8%A7%D9%81-%D9%85%D8%AC%D9%87%D8%B2%D8%A9-%D8%A8%D8%BA%D9%84%D8%A7%D9%81-%D9%85%D8%A7%D9%84%D9%8A-%D9%8A%D9%86%D8%A7%D9%87%D8%B2-91?page=12"
-    },
-    {
-      "id": "auto-b910c05f0b154a1e",
-      "title": "La police de Marrakech arrête une «tatoueuse» ayant escroqué une touriste étrangère - Hibapress",
-      "summary": "Marrakech police arrested a female tattoo artist suspected of scamming a foreign tourist.",
-      "category": "Society",
-      "city": "مراكش",
-      "lat": 31.6265121,
-      "lng": -8.0030195,
-      "date": "2026-12-31",
-      "published_at": "2026-12-31T01:20:24Z",
-      "source_name": "Hibapress",
-      "url": "https://fr.hibapress.ma/news-295009.html"
     }
   ]
 }
